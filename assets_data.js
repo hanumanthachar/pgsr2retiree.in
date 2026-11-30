@@ -1,8 +1,26 @@
 const COMPENDIUM_DATA = {
-  "generated": "as on 30-06-2026",
+  "generated": "as on 30-11-2026",
   "circulars": [
     {
       "sl": 1,
+      "subject": "Modification in PRMB Rules – Retention of Medical Claim Records / Time Limit",
+      "highlight": null,
+      "note": "Inserts Clause 13.0 (iv) & (v) under Chapter-8 of PRMB Rules; retired employee must retain original bills/prescriptions till 30th Sept of next FY; penalty of 2x (non-production within 21 working days) or 4x (false claim) of the claimed amount, recoverable from dues payable.",
+      "ref": "Corporate HR Circular No. 692/2026 (Ref: CC/HR/Policy/5.2/2026)",
+      "date": "03-Nov-2026",
+      "pages": 2,
+      "type": "MAT rules",
+      "section": "MAT",
+      "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
+      "color": "#1a4a7a",
+      "pdf": "circular_34.pdf",
+      "pageInFullCompendium": null,
+      "region": "SR2",
+      "recentUpdate": true,
+      "tickerExtra": "New: Modification in PRMB Rules – retention of medical claim records & time limit for producing originals."
+    },
+    {
+      "sl": 2,
       "subject": "Medical Attendance and Treatment Rules - 26-12-2023",
       "highlight": null,
       "note": null,
@@ -18,7 +36,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 2,
+      "sl": 3,
       "subject": "Rules of POWERGRID Employees Post-Retirement Medical Benefit (PRMB) Trust",
       "highlight": null,
       "note": null,
@@ -34,7 +52,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 3,
+      "sl": 4,
       "subject": "Guidelines for Preventive Health Check-up Scheme (Published as Medical Attendance Rules)",
       "highlight": null,
       "note": null,
@@ -50,7 +68,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 4,
+      "sl": 5,
       "subject": "Rationalization of Medical Attendance & Treatment Rules - Vaccination/Physiotherapy/Chronic Ailments-6 Months Medicines",
       "highlight": null,
       "note": null,
@@ -66,9 +84,9 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 5,
-      "subject": "Holy Family Hospital, New Delhi \u2014 Schedule of Charges 2026-28 (Effective from 01-04-2026 to 31-03-2028) (Superseding the Circular Sl No 9)",
-      "highlight": "(Superseding the Circular Sl No 9)",
+      "sl": 6,
+      "subject": "Holy Family Hospital, New Delhi — Schedule of Charges 2026-28 (Effective from 01-04-2026 to 31-03-2028) (Superseding the Circular Sl No 9)",
+      "highlight": "(Superseding the Circular Sl No 10)",
       "note": null,
       "ref": "H-2014-0208",
       "date": "29-Jul-2026",
@@ -81,10 +99,10 @@ const COMPENDIUM_DATA = {
       "pageInFullCompendium": 97,
       "region": "SR2",
       "recentUpdate": true,
-      "tickerExtra": "Holy Family Hospital rates revised for 2026-28 \u2014 the earlier Sl No 9 circular now stands superseded."
+      "tickerExtra": "Holy Family Hospital rates revised for 2026-28 — the earlier Sl No 9 circular now stands superseded."
     },
     {
-      "sl": 6,
+      "sl": 7,
       "subject": "Rationalization of Medical Attendance and Treatment Rules - Ayurveda treatment",
       "highlight": null,
       "note": null,
@@ -100,7 +118,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 7,
+      "sl": 8,
       "subject": "Revision of lists and rates of artificial appliances for CGHS/CS(MA) beneficiaries and general guidelines for eligibility criteria therefor",
       "highlight": null,
       "note": null,
@@ -116,7 +134,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 8,
+      "sl": 9,
       "subject": "Memorandum of Understanding with M/s Manipal Health Enterprises Pvt. Ltd. - Empanelment of Manipal Hospitals, Bangalore",
       "highlight": null,
       "note": null,
@@ -132,7 +150,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 9,
+      "sl": 10,
       "subject": "Empanelment of M/s Holy Family Hospital, Okhla Road, New Delhi - reg (09-09-2024 to 08-09-2026)",
       "highlight": null,
       "note": null,
@@ -147,11 +165,11 @@ const COMPENDIUM_DATA = {
       "pageInFullCompendium": 265,
       "region": "SR2",
       "struckThrough": true,
-      "supersededNote": "(Superseded by Circular at Sl No 5)",
+      "supersededNote": "(Superseded by Circular at Sl No 6)",
       "recentUpdate": false
     },
     {
-      "sl": 10,
+      "sl": 11,
       "subject": "Empanelment of M/s Lal Path Lab - Rate Revision thereof",
       "highlight": null,
       "note": null,
@@ -167,7 +185,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 11,
+      "sl": 12,
       "subject": "Dr. Lal PathLabs Limited - Test Rate List (LPL Price List 2023-24)",
       "highlight": null,
       "note": null,
@@ -183,7 +201,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 12,
+      "sl": 13,
       "subject": "Approved Dental Rates of Batra Hospital, New Delhi",
       "highlight": null,
       "note": null,
@@ -199,7 +217,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 13,
+      "sl": 14,
       "subject": "SOC of Batra Hospital (Rates effective from 01-02-2019)",
       "highlight": null,
       "note": null,
@@ -215,7 +233,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 14,
+      "sl": 15,
       "subject": "Reimbursement of cost of Hearing Aid",
       "highlight": null,
       "note": null,
@@ -231,7 +249,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 15,
+      "sl": 16,
       "subject": "Discount facility by M/s Dr Lal Path Lab owned Diagnostic Centres",
       "highlight": null,
       "note": null,
@@ -247,7 +265,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 16,
+      "sl": 17,
       "subject": "Modification/amendment in the ceiling limit of the cost of lens used in Cataract surgery",
       "highlight": null,
       "note": null,
@@ -263,7 +281,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 17,
+      "sl": 18,
       "subject": "Circular regarding Clarification on reimbursement of charges towards pathological services availed from non-empanelled hospitals and centres / labs.",
       "highlight": null,
       "note": null,
@@ -279,9 +297,27 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 18,
+      "sl": 19,
+      "subject": "Inclusion of Additional Cancer-Screening Tests under ‘Preventive Health Check-up Scheme’",
+      "highlight": null,
+      "note": "Adds CEA (Carcinoembryonic Antigen), CA-125 and AFP (Alpha-Fetoprotein) to the existing list of tests under the Preventive Health Check-up Scheme; also applicable to retired employees, spouse and dependent parents within the annual OPD limit. Revised package rates to be negotiated with empanelled hospitals; existing packages continue till then.",
+      "ref": "Corporate HR Circular No. 684/2026 (Ref: CC/HR/Policy/5.3/2026)",
+      "date": "31-Jul-2026",
+      "pages": 1,
+      "type": "Health Checkup",
+      "section": "HEALTH",
+      "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
+      "color": "#128089",
+      "pdf": "circular_31.pdf",
+      "pageInFullCompendium": null,
+      "region": "SR2",
+      "recentUpdate": true,
+      "tickerExtra": "New: Cancer-screening tests (CEA, CA-125, AFP) added to the Preventive Health Check-up Scheme."
+    },
+    {
+      "sl": 20,
       "subject": "Revision in the \"Employees Medical Health Check-up Scheme (Same at Sl No: 3 but issued as CC:HR:Circular)",
-      "highlight": "(Same at Sl No: 3 but issued as CC:HR:Circular)",
+      "highlight": "(Same at Sl No: 4 but issued as CC:HR:Circular)",
       "note": null,
       "ref": "591/2023 dt: 05-12-23",
       "date": "05-Dec-2023",
@@ -295,7 +331,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 19,
+      "sl": 21,
       "subject": "Rate Contract for Preventive Health Check-Up of employees posted at RHQ-Bangalore, Bidadi, Kolar, Somanahalli, Tumkur & Yelahanka SS with M/s Aster CMI Hospital",
       "highlight": null,
       "note": null,
@@ -311,11 +347,11 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 20,
+      "sl": 22,
       "subject": "Medical Checkup of employees in M/s Aster CMI Hospital, Hebbal, Bangalore",
       "highlight": null,
-      "note": "This circular is superseded by circular at Sl No 19 - Ref SRTS-II/C&M/WC-3753/LOA-3434/2023 dt. 16-11-2023",
-      "ref": "\u0926\u0915\u094d\u0937\u0947\u092a\u093e\u092a\u094d\u0930-2/\u092e\u093e\u0938\u0902 \u092a\u094d\u0930\u0938\u093e\u0936\u0928/2021/",
+      "note": "This circular is superseded by circular at Sl No 21 - Ref SRTS-II/C&M/WC-3753/LOA-3434/2023 dt. 16-11-2023",
+      "ref": "दक्षेपाप्र-2/मासं प्रसाशन/2021/",
       "date": "12-Oct-2021",
       "pages": 1,
       "type": "Health Checkup",
@@ -327,7 +363,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 21,
+      "sl": 23,
       "subject": "Coverage of Retired Employees & Spouse and Dependent Parents under the Perview of Company's Preventive Health Check-up Scheme",
       "highlight": null,
       "note": null,
@@ -343,7 +379,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 22,
+      "sl": 24,
       "subject": "Modification in Medical Rules - Addition of day care procedures",
       "highlight": null,
       "note": null,
@@ -359,7 +395,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 23,
+      "sl": 25,
       "subject": "Contributory Scheme of Post-Retirement Medical Facilities - Modification thereof (Indoor Treatment of certain procedures)",
       "highlight": null,
       "note": null,
@@ -375,7 +411,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 24,
+      "sl": 26,
       "subject": "Addition/Updation of dependent children of superannuated employees as per the revised POWERGRID Post-Retirement Medical (PRMB) Scheme in 'Power Setu' Portal",
       "highlight": null,
       "note": null,
@@ -391,7 +427,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 25,
+      "sl": 27,
       "subject": "Scheme for Medical facilities to Dependents of deceased employees",
       "highlight": null,
       "note": null,
@@ -407,7 +443,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 26,
+      "sl": 28,
       "subject": "OPD Medical Treatment of Dependent Parents of Retired Employees to be included under PRMB Scheme",
       "highlight": null,
       "note": null,
@@ -423,7 +459,43 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 27,
+      "sl": 29,
+      "subject": "SOP – Travel Advance / Wellness Assistance Claim via ESS Portal",
+      "highlight": null,
+      "note": "Step-by-step SOP for raising a Transfer Travel Advance & Claim / Wellness Assistance request through ESS: Employee Self Service > Reimbursement Module – Claims/Advances > Create > select Reimbursement Type > Transfer Travel Advance & Claim > add line details > Review & Submit.",
+      "ref": "SOP – TA / Wellness Assistance Claim via ESS",
+      "date": "09-Oct-2026",
+      "pages": 4,
+      "type": "Systems",
+      "section": "SYS",
+      "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
+      "color": "#5c3d99",
+      "pdf": "circular_32.pdf",
+      "pageInFullCompendium": null,
+      "region": "SR2",
+      "recentUpdate": true,
+      "tickerExtra": "New: SOP for filing a Travel Advance / Wellness Assistance claim through the ESS Portal."
+    },
+    {
+      "sl": 30,
+      "subject": "SOP – Access to ESS Portal by Retired Users Post-Retirement",
+      "highlight": null,
+      "note": "Post-retirement, ESS access is only through the InstaSafe Application. Covers requesting InstaSafe credentials (email to urvashichauhan@powergrid.in, rudreshwar@powergrid.in, ztnasupport@powergrid.in with Name/Mobile No./Date of Retirement), setting the InstaSafe password, installing the InstaSafe app and connecting before accessing ESS.",
+      "ref": "SOP – Access to ESS Portal by Retired Users Post-Retirement",
+      "date": "07-Oct-2026",
+      "pages": 4,
+      "type": "Systems",
+      "section": "SYS",
+      "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
+      "color": "#5c3d99",
+      "pdf": "circular_33.pdf",
+      "pageInFullCompendium": null,
+      "region": "SR2",
+      "recentUpdate": true,
+      "tickerExtra": "New: SOP for retired employees to access the ESS Portal via InstaSafe after retirement."
+    },
+    {
+      "sl": 31,
       "subject": "System Generation of IPD Letter for admission in empanelled hospitals across POWERGRID",
       "highlight": null,
       "note": null,
@@ -439,11 +511,11 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 28,
+      "sl": 32,
       "subject": "Circular on \" POWER SETU\" - Mobile App for availing reimbursement of Medical Claims.",
       "highlight": null,
       "note": null,
-      "ref": "\u0938\u0902\u0926\u0930\u094d\u092d \u0938\u0902.\u0915\u0947./\u092e\u093e.\u0938\u0902./\u092a\u09400\u090f\u092b",
+      "ref": "संदर्भ सं.के./मा.सं./पी0एफ",
       "date": "23-Oct-2018",
       "pages": 2,
       "type": "Systems",
@@ -455,7 +527,7 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 29,
+      "sl": 33,
       "subject": "Submission of Life Certificate for availing medical facility under POWERGRID Post-Retirement Medical Benefit Scheme (PRMBS)",
       "highlight": null,
       "note": null,
@@ -471,11 +543,11 @@ const COMPENDIUM_DATA = {
       "region": "SR2"
     },
     {
-      "sl": 30,
+      "sl": 34,
       "subject": "Extension of healthcare facilities on discounted rates in POWERGRID empanelled hospitals (that agree to extend this facility) to non-dependent family members of employees",
       "highlight": null,
       "note": null,
-      "ref": "CC/HR/Policy/5.0/2026 \u2014 Corporate HR Circular No. 683/2026 dt. 14-07-2026",
+      "ref": "CC/HR/Policy/5.0/2026 — Corporate HR Circular No. 683/2026 dt. 14-07-2026",
       "date": "14-Jul-2026",
       "pages": 2,
       "type": "NonDep-Extension of Healthcare Facilities",
@@ -521,367 +593,377 @@ const COMPENDIUM_DATA = {
   "hospitals": [
     {
       "sl": 1,
-      "portal": 320,
+      "portal": 327,
       "name": "Manipal Hospital",
       "city": "Bangalore",
       "addr": "Airport Road, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 2,
-      "portal": 321,
+      "portal": 328,
       "name": "Baptist Hospital",
       "city": "Bangalore",
       "addr": "Bangalore Baptist Hospital, Bellary Road, Hebbal, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 3,
-      "portal": 322,
+      "portal": 329,
       "name": "Narayana Hrudayalaya Hospitals & Heath City",
       "city": "Bangalore",
       "addr": "# 258/a, Bommasandra Indusrtrial Area, Anekal Taluk, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 4,
-      "portal": 323,
+      "portal": 330,
       "name": "Apollo Hospital",
       "city": "Bangalore",
       "addr": "154/11, Opp.I.I.M, Bannerghatta Road, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 5,
-      "portal": 324,
+      "portal": 331,
       "name": "HCG Hospital",
       "city": "Bangalore",
       "addr": "Healthcare Global Enterprises Ltd., Hcg Tower #8, P Kalinga Rao Road, Sampangi Ram Nagar, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 6,
-      "portal": 325,
+      "portal": 332,
       "name": "Aster Medicity",
       "city": "Bangalore",
       "addr": "M/S. Aster Cmi Hospital, #43/2, New Airport Road, Nh-7, Sahakara Nagar, Hebbal, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 7,
-      "portal": 328,
+      "portal": 335,
       "name": "Narayana Nethralaya",
       "city": "Bangalore",
       "addr": "121/C, Chord Road, Rajajinagar 1st R Block, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 8,
-      "portal": 329,
+      "portal": 336,
       "name": "Sparsh Hospital",
       "city": "Bangalore",
-      "addr": "Ideal Homes Hbcs Layout, 8, 4th Cross Rd, Javarandoddi, Rr Nagar, Bengaluru, Karnataka-560098",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "#4/1, Tumkur Main Rd, Yeshwanthpur Industrial Area, Phase 1, Yeswanthpur, Bengaluru",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 9,
-      "portal": 330,
-      "name": "Sparsh Hospital",
+      "portal": 353,
+      "name": "Narayana Nethralaya",
       "city": "Bangalore",
-      "addr": "#4/1, Tumkur Main Rd, Yeshwanthpur Industrial Area, Phase 1, Yeswanthpur, Bengaluru",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Nh Health City, # 258/a, Bommasandra, Hosur Road, Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 10,
-      "portal": 348,
-      "name": "Narayana Nethralaya",
+      "portal": 354,
+      "name": "Manipal Hospital,Hebbal",
       "city": "Bangalore",
-      "addr": "Nh Health City, # 258/a, Bommasandra, Hosur Road, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Kirloskar Business Park, Bellary Road, Hebbal, Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 11,
-      "portal": 349,
-      "name": "Manipal Hospital,Hebbal",
+      "portal": 355,
+      "name": "Manipal Hospital,Yeshwantpur",
       "city": "Bangalore",
-      "addr": "Kirloskar Business Park, Bellary Road, Hebbal, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "26/4, Brigade Gateway, Beside Metro, Malleswaram West, Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 12,
-      "portal": 350,
-      "name": "Manipal Hospital,Yeshwantpur",
+      "portal": 356,
+      "name": "Manipal Hospital, Varthur",
       "city": "Bangalore",
-      "addr": "26/4, Brigade Gateway, Beside Metro, Malleswaram West, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Survey No. 10p &, 12p, Whitefield Rd, Varthur Kodi, Palm Meadows, Ramagondanahalli, Bengaluru",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 13,
-      "portal": 351,
-      "name": "Manipal Hospital, Varthur",
+      "portal": 357,
+      "name": "Manipal Hospital,Sarjapur",
       "city": "Bangalore",
-      "addr": "Survey No. 10p &, 12p, Whitefield Rd, Varthur Kodi, Palm Meadows, Ramagondanahalli, Bengaluru",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Survey No 45/2 Ward No – 150, Ambalipura, Sarjapura Main Road (Opposite Iblur), Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 14,
-      "portal": 352,
-      "name": "Manipal Hospital,Sarjapur",
+      "portal": 358,
+      "name": "Manipal Hospital,Doddaballapur",
       "city": "Bangalore",
-      "addr": "Survey No 45/2 Ward No \u2013 150, Ambalipura, Sarjapura Main Road (Opposite Iblur), Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Bashettihalli, Doddaballapur Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 15,
-      "portal": 353,
-      "name": "Manipal Hospital,Doddaballapur",
+      "portal": 369,
+      "name": "Fortis Hospital",
       "city": "Bangalore",
-      "addr": "Bashettihalli, Doddaballapur Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "154/4, Bannerghatta Road, Opp Iim, Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 16,
-      "portal": 364,
+      "portal": 370,
       "name": "Fortis Hospital",
       "city": "Bangalore",
-      "addr": "154/4, Bannerghatta Road, Opp Iim, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "No. 14, Cunnigham Road, Bangalore",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 17,
-      "portal": 365,
-      "name": "Fortis Hospital",
+      "portal": 383,
+      "name": "Institute of Ayurveda and Integrative Medicine(I-Aim) Healthcare Center",
       "city": "Bangalore",
-      "addr": "No. 14, Cunnigham Road, Bangalore",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "#74/2, Jarakbandekaval Post Attur via Yelahanka Bangalore-560064",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 18,
-      "portal": 378,
-      "name": "Institute of Ayurveda and Integrative Medicine(I-Aim) Healthcare Center",
+      "portal": 385,
+      "name": "Ramaiah Memorial Hospital",
       "city": "Bangalore",
-      "addr": "#74/2, Jarakbandekaval Post Attur via Yelahanka Bangalore-560064",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "New Bel Road, M S Ramaiah Nagar, Msrit Post Mathikere Bangalore - 560054",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 19,
-      "portal": 380,
-      "name": "Ramaiah Memorial Hospital",
+      "portal": 386,
+      "name": "Cytecare Hospital Pvt. Ltd.",
       "city": "Bangalore",
-      "addr": "New Bel Road, M S Ramaiah Nagar, Msrit Post Mathikere Bangalore - 560054",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Venkatala, Near Bagalur Cross, Yelahanka, Bangalore - 560064",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 20,
-      "portal": 381,
-      "name": "Cytecare Hospital Pvt. Ltd.",
+      "portal": 387,
+      "name": "Aster Rv Hospital",
       "city": "Bangalore",
-      "addr": "Venkatala, Near Bagalur Cross, Yelahanka, Bangalore - 560064",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Ca 37, 24th Main Rd, Iti Layout, 1st Phase, J.P. Nagar, Bengaluru, Karnataka- 560078",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 21,
-      "portal": 382,
-      "name": "Aster Rv Hospital",
+      "portal": 391,
+      "name": "Manipal Hospital, Millers Road, Bangalore",
       "city": "Bangalore",
-      "addr": "Ca 37, 24th Main Rd, Iti Layout, 1st Phase, J.P. Nagar, Bengaluru, Karnataka- 560078",
-      "group": "Bangalore (23 Hospitals)",
+      "addr": "Manipal Hospital Millers Road. 71/1, Millers Road, Opposite to St. Annes College, Vasanth Nagar, Bengaluru, Karnataka 560052",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 22,
-      "portal": 386,
-      "name": "Manipal Hospital, Millers Road, Bangalore",
-      "city": "Bangalore",
-      "addr": "Manipal Hospital Millers Road. 71/1, Millers Road, Opposite to St. Annes College, Vasanth Nagar, Bengaluru, Karnataka 560052",
-      "group": "Bangalore (23 Hospitals)",
-      "region": "SR2",
-      "state": "Karnataka"
-    },
-    {
-      "sl": 23,
-      "portal": 388,
+      "portal": 393,
       "name": "Manipal Hospital",
       "city": "Bangalore",
       "addr": "Venkatala Village, Yelahanka, Bangalore,560064",
-      "group": "Bangalore (23 Hospitals)",
+      "group": "Bangalore (22 Hospitals)",
       "region": "SR2",
       "state": "Karnataka"
     },
     {
       "sl": 1,
-      "portal": 314,
+      "portal": 321,
       "name": "Sri Ramachandra Medical Centre",
       "city": "Chennai",
       "addr": "Porur, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 2,
-      "portal": 315,
+      "portal": 322,
       "name": "Apollo Hospital",
       "city": "Chennai",
       "addr": "Greams Road, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 3,
-      "portal": 318,
+      "portal": 325,
       "name": "Bilroth Hsopital",
       "city": "Chennai",
       "addr": "Lakshmi Talkies Rd, Shenoy Nagar, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 4,
-      "portal": 319,
+      "portal": 326,
       "name": "Miot Hospital",
       "city": "Chennai",
       "addr": "Mount Poonamalle High Rd, Manapakkam, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 5,
-      "portal": 354,
+      "portal": 359,
       "name": "Apollo Vanagaram Unit",
       "city": "Chennai",
       "addr": "Ayanambakkam, Thiruverkadu, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 6,
-      "portal": 355,
+      "portal": 360,
       "name": "Apollo Cancer Unit",
       "city": "Chennai",
       "addr": "320, Anna Salai, Nandanam, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 7,
-      "portal": 356,
+      "portal": 361,
       "name": "Apollo Omr Unit",
       "city": "Chennai",
       "addr": "Perungudi, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 8,
-      "portal": 357,
+      "portal": 362,
       "name": "Apollo Childrens' Unit",
       "city": "Chennai",
       "addr": "15, Safi Mahammed Street, Greams Road, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 9,
-      "portal": 358,
+      "portal": 363,
       "name": "Apollo Women & Cradle Unit",
       "city": "Chennai",
       "addr": "Shafee Mohammed Road, Thousand Lights, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 10,
-      "portal": 359,
+      "portal": 364,
       "name": "Apollo Proton Cancer Centre",
       "city": "Chennai",
       "addr": "Tharamani, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 11,
-      "portal": 360,
+      "portal": 365,
       "name": "Dr.Mohan's Diabets Specialities Centre",
       "city": "Chennai",
       "addr": "35 Conran Smith Road, Gopalapuram, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 12,
-      "portal": 368,
+      "portal": 373,
       "name": "Dr Agarwals Eye Hospital Ltd",
       "city": "Chennai",
       "addr": "No.222, Ttk Road, Alwarpet, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 13,
-      "portal": 374,
+      "portal": 379,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Chennai",
       "addr": "No 6, Tdk Tower, Duraiswamy Reddy St, Near Tambaram, Tambaram West, Chennai",
-      "group": "Chennai (13 Hospitals)",
+      "group": "Chennai (15 Hospitals)",
+      "region": "SR2",
+      "state": "Tamil Nadu"
+    },
+    {
+      "sl": 14,
+      "portal": 395,
+      "name": "M/S S R M Global Hospitals",
+      "city": "Chennai",
+      "addr": "Kattankullathur, Chennai, Tamil Nadu",
+      "group": "Chennai (15 Hospitals)",
+      "region": "SR2",
+      "state": "Tamil Nadu"
+    },
+    {
+      "sl": 15,
+      "portal": 396,
+      "name": "Aravind Eye Hospital",
+      "city": "Chennai",
+      "addr": "Poonamallee High Road, Noombal, Chennai - 600077",
+      "group": "Chennai (15 Hospitals)",
       "region": "SR2",
       "state": "Tamil Nadu"
     },
     {
       "sl": 1,
-      "portal": 316,
+      "portal": 323,
       "name": "Kg Hospital",
       "city": "Coimbatore",
       "addr": "5, Government Arts College Rd, Opposite Court, Gopalapuram, Coimbatore",
@@ -891,7 +973,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 317,
+      "portal": 324,
       "name": "Aravind Eye Hospital",
       "city": "Coimbatore",
       "addr": "Avinashi Road, Coimbatore",
@@ -901,7 +983,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 372,
+      "portal": 377,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Coimbatore",
       "addr": "#1091, Sakthi Arcade, Mettupalayam Road, R.S Puram, Coimbatore",
@@ -911,7 +993,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 389,
+      "portal": 394,
       "name": "Royalcare Super Speciality Hospital Limited",
       "city": "Coimbatore",
       "addr": "Sf No. 554/555, Neelambur Village Coimbatore, 641062",
@@ -921,7 +1003,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 327,
+      "portal": 334,
       "name": "Sdm College of Medical Science and Hospital",
       "city": "Dharwad",
       "addr": "Manjushree Nagar, Sattur, Dharwad",
@@ -931,7 +1013,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 362,
+      "portal": 367,
       "name": "Kauvery Hospital Medical Services Pvt Ltd.",
       "city": "Hosur",
       "addr": "35,Shanthi Nagar, Opposite to Csi Church, Hosur-635 109",
@@ -941,7 +1023,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 376,
+      "portal": 381,
       "name": "Km Cherian Institute of Medical Sciences Hospital",
       "city": "Kallisserry",
       "addr": "Kallisserry, Chengannur, Alappuzha Dist., Kerala",
@@ -951,7 +1033,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 346,
+      "portal": 351,
       "name": "Aster Mims Hospital",
       "city": "Kannur",
       "addr": "Chala East Kannur, Kannur",
@@ -961,7 +1043,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 387,
+      "portal": 392,
       "name": "Baby Memorial Hospital ( a Unit of Genesis Institute of Medical Science Pvt Ltd.)",
       "city": "Kannur",
       "addr": "Near Chala Bypass, Kannur, Kerela, 670007",
@@ -971,7 +1053,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 334,
+      "portal": 340,
       "name": "Lakeshore Hospital and Research Centre",
       "city": "Kochi",
       "addr": "Nh Bypass, Nettoor, Maradu, Kochi",
@@ -981,7 +1063,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 335,
+      "portal": 341,
       "name": "Rajagiri Health Care and Education Trust",
       "city": "Kochi",
       "addr": "Near Gtn Junction, Chunagamvely, Aluwa, Kochi",
@@ -991,7 +1073,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 336,
+      "portal": 342,
       "name": "Amrita Institute of Medical Science and Research Centre",
       "city": "Kochi",
       "addr": "Aims, Ponnekkara-P.O, Edappally, Kochi",
@@ -1001,7 +1083,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 337,
+      "portal": 343,
       "name": "The Medical Trust Hospital",
       "city": "Kochi",
       "addr": "M. G. Road, Pallimukku, Kochi",
@@ -1011,7 +1093,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 344,
+      "portal": 349,
       "name": "Apollo Adlux Hospital",
       "city": "Kochi",
       "addr": "Angamaly, Kochi",
@@ -1021,7 +1103,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 363,
+      "portal": 368,
       "name": "Aster Medcity Hospital",
       "city": "Kochi",
       "addr": "Cheranelloor, Kochi, Ernakulam Dist -682027, Kerala",
@@ -1031,7 +1113,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 379,
+      "portal": 384,
       "name": "K S Health Care Hospital",
       "city": "Koppal",
       "addr": "#9-13-1270, Hosapete Road, Koppal - Karnataka 583231",
@@ -1041,7 +1123,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 331,
+      "portal": 337,
       "name": "Baby Memorial Hospital",
       "city": "Kozhikode",
       "addr": "Ariyadathupalam,Indira Gandhi Road, Kozhikode",
@@ -1051,7 +1133,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 347,
+      "portal": 352,
       "name": "Aster Mims Hospital",
       "city": "Kozhikode",
       "addr": "Mini Bypass Rd, Govindapuram, Kozhikode",
@@ -1061,7 +1143,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 383,
+      "portal": 388,
       "name": "Meitra Hospital",
       "city": "Kozhikode",
       "addr": "38/2208, B Karaparamba, Mini Bypass Rd, Kunduparampa,Edakkad, Kozhikode, Kerala - 673005",
@@ -1071,7 +1153,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 310,
+      "portal": 317,
       "name": "Meenakshi Mission Hospital & Research Centre",
       "city": "Madurai",
       "addr": "Lake Area, Melur Road, Madurai",
@@ -1081,7 +1163,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 311,
+      "portal": 318,
       "name": "Apollo Hospital",
       "city": "Madurai",
       "addr": "Lake View Road, Kk Nagar, Madurai",
@@ -1091,7 +1173,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 312,
+      "portal": 319,
       "name": "Aravind Eye Hospital",
       "city": "Madurai",
       "addr": "1, Anna Nagar, Madurai",
@@ -1101,7 +1183,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 366,
+      "portal": 371,
       "name": "Velammal Medical College Hospital & Research Institute",
       "city": "Madurai",
       "addr": "Vellammal Village, Madurai Tuticorin Ring Road, Anupanadi, Madurai",
@@ -1111,7 +1193,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 385,
+      "portal": 390,
       "name": "M/S Aster Mother Hospital, Areekode, Run by M/S Malabar Institute of Medical Science",
       "city": "Malappuram",
       "addr": "Vazhakad Road, Ugrapuram (Po), Malappuram , Kerala- 673639",
@@ -1121,7 +1203,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 326,
+      "portal": 333,
       "name": "Apollo Bgs Hospitals",
       "city": "Mysore",
       "addr": "Adichunchanagiri Road, Kuvempunagar Mysore",
@@ -1131,7 +1213,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 338,
+      "portal": 344,
       "name": "Lakshmi Hospital, Chittur",
       "city": "Palakkad",
       "addr": "Lakshmi Hospital No. 17/751, Chittur Road, Palakkad",
@@ -1141,7 +1223,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 384,
+      "portal": 389,
       "name": "M/S Thangam Hospitals of Palakkad Medical and Research Centre Ltd",
       "city": "Palakkad",
       "addr": "Chadanamkurussi, West Yakkara, Palakkad, Kerala, 678004",
@@ -1151,7 +1233,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 339,
+      "portal": 345,
       "name": "Aravind Eye Hospital",
       "city": "Puducherry",
       "addr": "Thavalakuppam, Puducherry",
@@ -1161,7 +1243,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 373,
+      "portal": 378,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Puducherry",
       "addr": "Nsj Avenue, 601 Kamarajar Salai, Rajiv Gandhi Square, Puducherry",
@@ -1171,7 +1253,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 309,
+      "portal": 316,
       "name": "Manipal Hospital",
       "city": "Salem",
       "addr": "Dalmia Board, Salem - Bangalore Highway, Salem",
@@ -1181,7 +1263,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 367,
+      "portal": 372,
       "name": "Dharan Hospital",
       "city": "Salem",
       "addr": "Seelanaickenpatti by-Pass, Salem",
@@ -1191,7 +1273,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 369,
+      "portal": 374,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Thanjavur",
       "addr": "No. 2851/30a,V O C Nagar, Trichy Main Road, Thanjavur",
@@ -1201,37 +1283,27 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 332,
+      "portal": 338,
       "name": "Sree Uthradom Thirunal Hospital Pattom",
       "city": "Thiruvananthapuram",
       "addr": "Pattom Palace View Road,Thiruvananthapuram",
-      "group": "Thiruvananthapuram (3 Hospitals)",
+      "group": "Thiruvananthapuram (2 Hospitals)",
       "region": "SR2",
       "state": "Kerala"
     },
     {
       "sl": 2,
-      "portal": 333,
+      "portal": 339,
       "name": "Kerala Institute of Medical Science",
       "city": "Thiruvananthapuram",
       "addr": "Kerala Institute of Medical Science, P.B.No.1, Anayara P.O, Trivandrum",
-      "group": "Thiruvananthapuram (3 Hospitals)",
-      "region": "SR2",
-      "state": "Kerala"
-    },
-    {
-      "sl": 3,
-      "portal": 343,
-      "name": "Ananthapuri Hospitals and Research Institute",
-      "city": "Thiruvananthapuram",
-      "addr": "Chacka Nh Bypass, Thiruvananthapuram-695024, Kerala",
-      "group": "Thiruvananthapuram (3 Hospitals)",
+      "group": "Thiruvananthapuram (2 Hospitals)",
       "region": "SR2",
       "state": "Kerala"
     },
     {
       "sl": 1,
-      "portal": 345,
+      "portal": 350,
       "name": "Daya General Hospital",
       "city": "Thrissur",
       "addr": "Shornur Road, Thrissur",
@@ -1241,7 +1313,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 377,
+      "portal": 382,
       "name": "Atreya Hospital (a Unit of Dmri)",
       "city": "Thrissur",
       "addr": "Thrissur, Kerela",
@@ -1251,7 +1323,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 341,
+      "portal": 347,
       "name": "Galaxy Hospital",
       "city": "Tirunelveli",
       "addr": "110 E/20/1, North Bypass Road, Vannarpet, Tirunelveli",
@@ -1261,7 +1333,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 361,
+      "portal": 366,
       "name": "Aravind Eye Hospital, Tirunelveli",
       "city": "Tirunelveli",
       "addr": "S.N. High Road, Tirunelveli - 627001",
@@ -1271,7 +1343,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 371,
+      "portal": 376,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Tirunelveli",
       "addr": "No: 10/1/1-5, Land Mark Towers, South Bye Pass,Opp to Bsnl, Vannarpet, Tirunelveli",
@@ -1281,7 +1353,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 375,
+      "portal": 380,
       "name": "Sri Kauvery Medical Care (India) Ltd",
       "city": "Tirunelveli",
       "addr": "Door No. 110 E/20/1, North Bypass Road, Vannarpet, Tirunelveli",
@@ -1291,7 +1363,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 340,
+      "portal": 346,
       "name": "Kauvery Hospital",
       "city": "Trichy",
       "addr": "6, Royal Road, Cantonment, Trichy",
@@ -1301,7 +1373,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 342,
+      "portal": 348,
       "name": "Apollo Hospital",
       "city": "Trichy",
       "addr": "Chennai Bypass Road, Ariyamangalam Area, Old Palpannai, Trichy-620010",
@@ -1311,7 +1383,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 370,
+      "portal": 375,
       "name": "Dr Agarwals Healthcare Ltd",
       "city": "Trichy",
       "addr": "Saroj, B 31, Shastri Road, Thillai Nagar, Trichy",
@@ -1321,7 +1393,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 313,
+      "portal": 320,
       "name": "CMC-Vellore",
       "city": "Vellore",
       "addr": "Ida Scudder Road, Vellore",
@@ -1331,7 +1403,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 23,
+      "portal": 24,
       "name": "Fortis-Escorts",
       "city": "Faridabad",
       "addr": "Neelam Bata Road, Faridabad",
@@ -1341,7 +1413,77 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 12,
+      "portal": 137,
+      "name": "Asian Institute of Medical Sciences",
+      "city": "Faridabad",
+      "addr": "Sector 21a, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 2,
+      "portal": 138,
+      "name": "Metro Heart Institute",
+      "city": "Faridabad",
+      "addr": "Sector 16 a, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 3,
+      "portal": 139,
+      "name": "Sarvodaya Hospital",
+      "city": "Faridabad",
+      "addr": "Sector 8, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 4,
+      "portal": 140,
+      "name": "Qrg Medicare Limited (Qrg Health City Hospital)",
+      "city": "Faridabad",
+      "addr": "Sector-16, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 5,
+      "portal": 167,
+      "name": "Accord Superspeciality Hospital",
+      "city": "Faridabad",
+      "addr": "Sector 86, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 6,
+      "portal": 168,
+      "name": "Amrita Hospital",
+      "city": "Faridabad",
+      "addr": "Sector 88, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 7,
+      "portal": 174,
+      "name": "Yatharth Super Specialty Hospital",
+      "city": "Faridabad",
+      "addr": "Rps City, Sector-88, Faridabad",
+      "group": "Faridabad (7 Hospitals)",
+      "region": "NR-I",
+      "state": "Haryana"
+    },
+    {
+      "sl": 1,
+      "portal": 13,
       "name": "Max Hospital",
       "city": "Ghaziabad",
       "addr": "Vaishali, Ghaziabad",
@@ -1351,7 +1493,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 33,
+      "portal": 35,
       "name": "Shroff Eye Centre",
       "city": "Ghaziabad",
       "addr": "Kaushambi, Ghaziabad",
@@ -1361,7 +1503,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 130,
+      "portal": 134,
       "name": "Manipal Hospital",
       "city": "Ghaziabad",
       "addr": "Nh-24, Ghaziabad",
@@ -1371,7 +1513,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 150,
+      "portal": 154,
       "name": "Yashoda Hospital & Research Centre",
       "city": "Ghaziabad",
       "addr": "Nehru Nagar, Ghaziabad",
@@ -1381,7 +1523,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 151,
+      "portal": 155,
       "name": "Yashoda Super Specialty Hospitals",
       "city": "Ghaziabad",
       "addr": "Kaushambi, Ghaziabad",
@@ -1391,7 +1533,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 179,
+      "portal": 183,
       "name": "Yashoda Medicity",
       "city": "Ghaziabad",
       "addr": "Shakti Khand-2, Indirapuram, Ghaziabad, up",
@@ -1401,7 +1543,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 24,
+      "portal": 25,
       "name": "Artemis Hospital",
       "city": "Gurgaon",
       "addr": "Sec 51, Gurgaon",
@@ -1411,7 +1553,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 25,
+      "portal": 26,
       "name": "Fortis Hospotel Limited",
       "city": "Gurgaon",
       "addr": "Sector-44, Near Huda City Centre, Gurgaon",
@@ -1421,17 +1563,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 26,
+      "portal": 27,
       "name": "Max Hospital",
       "city": "Gurgaon",
-      "addr": "B Block, Sushant Lok 1, Near Huda City Centre,\u00a0Gurgaon",
+      "addr": "B Block, Sushant Lok 1, Near Huda City Centre, Gurgaon",
       "group": "Gurgaon (13 Hospitals)",
       "region": "CC",
       "state": "Haryana"
     },
     {
       "sl": 4,
-      "portal": 27,
+      "portal": 28,
       "name": "Medanta Hospital",
       "city": "Gurgaon",
       "addr": "Sector-38, Rajiv Chowk, Gurgaon",
@@ -1441,7 +1583,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 28,
+      "portal": 29,
       "name": "Paras Hospital",
       "city": "Gurgaon",
       "addr": "Phase- I, Paras Hospitals, C-1, Sushant Lok Rd, Sector 43, Gurgaon",
@@ -1451,7 +1593,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 29,
+      "portal": 30,
       "name": "Shroff Eye Centre",
       "city": "Gurgaon",
       "addr": "110 Bestech Chambers Radisson Suites, Block B, Sector 27, Gurgaon",
@@ -1461,7 +1603,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 34,
+      "portal": 31,
+      "name": "Marengo Asia Hospitals",
+      "city": "Gurgaon",
+      "addr": "Golf Course Ext Rd, Sushant Lok-Ii, Shushant Lok 2, Sector 56, Gurgaon",
+      "group": "Gurgaon (13 Hospitals)",
+      "region": "CC",
+      "state": "Haryana"
+    },
+    {
+      "sl": 8,
+      "portal": 36,
       "name": "Viaan Eye & Retina Centre",
       "city": "Gurgaon",
       "addr": "Plot No, 2227, Near Wazirabad Crossing, Sector 57, Gurgaon",
@@ -1470,8 +1622,8 @@ const COMPENDIUM_DATA = {
       "state": "Haryana"
     },
     {
-      "sl": 8,
-      "portal": 35,
+      "sl": 9,
+      "portal": 37,
       "name": "Cloudnine Hospital",
       "city": "Gurgaon",
       "addr": "Msj House, Plot No. a-2, Vikas Marg, Beside Ss Plaza, Mayfield Garden, Sector 47, Gurgaon",
@@ -1480,18 +1632,8 @@ const COMPENDIUM_DATA = {
       "state": "Haryana"
     },
     {
-      "sl": 9,
-      "portal": 36,
-      "name": "Narayana Superspeciality Hospital",
-      "city": "Gurgaon",
-      "addr": "Plot - 3201, Block - V, Dlf Phase - Iii, Nathupur, Sector 24, Gurgaon",
-      "group": "Gurgaon (13 Hospitals)",
-      "region": "CC",
-      "state": "Haryana"
-    },
-    {
       "sl": 10,
-      "portal": 38,
+      "portal": 39,
       "name": "Ck Birla Hospital",
       "city": "Gurgaon",
       "addr": "Sector 51, Gurgaon",
@@ -1501,7 +1643,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 11,
-      "portal": 41,
+      "portal": 42,
       "name": "Aarvy Hospital",
       "city": "Gurgaon",
       "addr": "Sector 90, Gurugram",
@@ -1511,7 +1653,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 12,
-      "portal": 43,
+      "portal": 44,
       "name": "Fortis Hospital",
       "city": "Gurgaon",
       "addr": "Plot No. 2, Sector- 5, Imt Manesar, Gurugram, Haryana,122052",
@@ -1521,7 +1663,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 13,
-      "portal": 46,
+      "portal": 48,
       "name": "Government Hospital",
       "city": "Gurgaon",
       "addr": "Government Hospital",
@@ -1535,7 +1677,7 @@ const COMPENDIUM_DATA = {
       "name": "Aakash Hospital",
       "city": "New Delhi",
       "addr": "Hospital Plot, Road No 201, Sec 3, Dwarka, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1545,7 +1687,7 @@ const COMPENDIUM_DATA = {
       "name": "Apollo Hospital",
       "city": "New Delhi",
       "addr": "Sarita Vihar, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1555,7 +1697,7 @@ const COMPENDIUM_DATA = {
       "name": "Ayushman Hospital",
       "city": "New Delhi",
       "addr": "Dwarka Sec 10, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1565,7 +1707,7 @@ const COMPENDIUM_DATA = {
       "name": "B L Kapur Hospital",
       "city": "New Delhi",
       "addr": "Pusa Rd, Radha Soami Satsang, Rajendra Place,",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1575,7 +1717,7 @@ const COMPENDIUM_DATA = {
       "name": "Batra Hospital",
       "city": "New Delhi",
       "addr": "Tughlakabad Institutional Area, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1585,7 +1727,7 @@ const COMPENDIUM_DATA = {
       "name": "Dharamshila Cancer Hospital",
       "city": "New Delhi",
       "addr": "Vasundhara Enclave, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1595,7 +1737,7 @@ const COMPENDIUM_DATA = {
       "name": "Fortis Escorts Heart Hospital",
       "city": "New Delhi",
       "addr": "Okhla, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1605,7 +1747,7 @@ const COMPENDIUM_DATA = {
       "name": "Fortis Hospital",
       "city": "New Delhi",
       "addr": "Shalimar Bagh, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1615,167 +1757,167 @@ const COMPENDIUM_DATA = {
       "name": "Manipal Hospital",
       "city": "New Delhi",
       "addr": "Main Road, Sector-6, Dwarka, Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 10,
       "portal": 10,
-      "name": "Holy Family Hospital",
+      "name": "Max Hospital",
       "city": "New Delhi",
-      "addr": "Okhla Road, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Shalimar Bagh, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 11,
       "portal": 11,
-      "name": "Max Balaji Hospital",
+      "name": "Holy Family Hospital",
       "city": "New Delhi",
-      "addr": "Patparganj, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Okhla Road, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 12,
-      "portal": 13,
-      "name": "Max Super Specialty Hospital Saket- East",
+      "portal": 12,
+      "name": "Max Balaji Hospital",
       "city": "New Delhi",
-      "addr": "1, 2, Press Enclave Marg, Saket Institutional Area, Saket,\u00a0delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Patparganj, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 13,
       "portal": 14,
-      "name": "Max Super Specialty Hospital Saket- West",
+      "name": "Max Super Specialty Hospital Saket- East",
       "city": "New Delhi",
-      "addr": "1, 2, Press Enclave Marg, Saket Institutional Area, Saket,\u00a0delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "1, 2, Press Enclave Marg, Saket Institutional Area, Saket, delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 14,
       "portal": 15,
-      "name": "Max Smart Super Specialty",
+      "name": "Max Super Specialty Hospital Saket- West",
       "city": "New Delhi",
-      "addr": "Press Enclave Marg, Saket District Centre, Saket, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "1, 2, Press Enclave Marg, Saket Institutional Area, Saket, delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 15,
       "portal": 16,
-      "name": "Mool Chand Hospital",
+      "name": "Max Smart Super Specialty",
       "city": "New Delhi",
-      "addr": "Lajpat Nagar- Iii, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Press Enclave Marg, Saket District Centre, Saket, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 16,
       "portal": 17,
-      "name": "Pushpawati Singhania Institute",
+      "name": "National Heart Institute",
       "city": "New Delhi",
-      "addr": "Press Enclave Marg, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "49-50, Community, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 17,
       "portal": 18,
-      "name": "Rajan Dhall-Fortis Hospital",
+      "name": "Pushpawati Singhania Institute",
       "city": "New Delhi",
-      "addr": "Vasant Kunj, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Press Enclave Marg, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 18,
       "portal": 19,
-      "name": "Shroff Eye Centre",
+      "name": "Rajan Dhall-Fortis Hospital",
       "city": "New Delhi",
-      "addr": "Kailash Colony, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Vasant Kunj, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 19,
       "portal": 20,
-      "name": "Sir Ganga Ram Hospital",
+      "name": "Shroff Eye Centre",
       "city": "New Delhi",
-      "addr": "Rajinder Nagar, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Kailash Colony, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 20,
       "portal": 21,
-      "name": "Sita Ram Bhartia Hospital",
+      "name": "Sir Ganga Ram Hospital",
       "city": "New Delhi",
-      "addr": "Qutab Institutional Area, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Rajinder Nagar, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 21,
       "portal": 22,
-      "name": "Venkateshwar Hospital",
+      "name": "Sita Ram Bhartia Hospital",
       "city": "New Delhi",
-      "addr": "Sector 18, Sector 18a Dwarka, Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Qutab Institutional Area, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 22,
-      "portal": 37,
-      "name": "M/S Centre for Sight",
+      "portal": 23,
+      "name": "Venkateshwar Hospital",
       "city": "New Delhi",
-      "addr": "Plot No 9, Sector 9, Dwarka, New Delhi-110077",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Sector 18, Sector 18a Dwarka, Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 23,
-      "portal": 40,
-      "name": "Kailash Deepak Hospital",
+      "portal": 38,
+      "name": "M/S Centre for Sight",
       "city": "New Delhi",
-      "addr": "Vikas Marg Extn, Industrial Area Ii, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Plot No 9, Sector 9, Dwarka, New Delhi-110077",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 24,
-      "portal": 42,
-      "name": "Max, Dwarka",
+      "portal": 41,
+      "name": "Kailash Deepak Hospital",
       "city": "New Delhi",
-      "addr": "Max Super-Specialty Hospital, Plot No. 1, Sector 10 Dwarka, Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Vikas Marg Extn, Industrial Area Ii, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 25,
-      "portal": 44,
-      "name": "Rajiv Gandhi Cancer Institute and Research Centre",
+      "portal": 43,
+      "name": "Max, Dwarka",
       "city": "New Delhi",
-      "addr": "Mahendra Kumar Jain Marg, Niti Bagh, New Delhi-110049",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Max Super-Specialty Hospital, Plot No. 1, Sector 10 Dwarka, Delhi",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
@@ -1784,44 +1926,64 @@ const COMPENDIUM_DATA = {
       "portal": 45,
       "name": "Rajiv Gandhi Cancer Institute and Research Centre",
       "city": "New Delhi",
-      "addr": "Rohini, New Delhi",
-      "group": "New Delhi (29 Hospitals)",
+      "addr": "Mahendra Kumar Jain Marg, Niti Bagh, New Delhi-110049",
+      "group": "New Delhi (31 Hospitals)",
       "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 27,
-      "portal": 128,
-      "name": "Rg Stone Institute",
+      "portal": 46,
+      "name": "Rajiv Gandhi Cancer Institute and Research Centre",
       "city": "New Delhi",
-      "addr": "East of Kailash, Delhi",
-      "group": "New Delhi (29 Hospitals)",
-      "region": "NR-I",
+      "addr": "Rohini, New Delhi",
+      "group": "New Delhi (31 Hospitals)",
+      "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 28,
-      "portal": 129,
-      "name": "Venu Eye Institute",
+      "portal": 47,
+      "name": "Max Hospital",
       "city": "New Delhi",
-      "addr": "Sheikh Sarai, Delhi",
-      "group": "New Delhi (29 Hospitals)",
-      "region": "NR-I",
+      "addr": "Block N, Panchsheel Park North, Panchsheel Park, New Delhi-110017",
+      "group": "New Delhi (31 Hospitals)",
+      "region": "CC",
       "state": "Delhi"
     },
     {
       "sl": 29,
-      "portal": 169,
+      "portal": 132,
+      "name": "Rg Stone Institute",
+      "city": "New Delhi",
+      "addr": "East of Kailash, Delhi",
+      "group": "New Delhi (31 Hospitals)",
+      "region": "NR-I",
+      "state": "Delhi"
+    },
+    {
+      "sl": 30,
+      "portal": 133,
+      "name": "Venu Eye Institute",
+      "city": "New Delhi",
+      "addr": "Sheikh Sarai, Delhi",
+      "group": "New Delhi (31 Hospitals)",
+      "region": "NR-I",
+      "state": "Delhi"
+    },
+    {
+      "sl": 31,
+      "portal": 173,
       "name": "Indian Spinal Injuries Centre",
       "city": "New Delhi",
       "addr": "Sector-C, Vasant Kunj, New Delhi-110070",
-      "group": "New Delhi (29 Hospitals)",
+      "group": "New Delhi (31 Hospitals)",
       "region": "NR-I",
       "state": "Delhi"
     },
     {
       "sl": 1,
-      "portal": 30,
+      "portal": 32,
       "name": "Apollo Hospital",
       "city": "Noida",
       "addr": "E-2, Sector - 26, Noida",
@@ -1831,7 +1993,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 31,
+      "portal": 33,
       "name": "Fortis Hospital",
       "city": "Noida",
       "addr": "Sector 62, Gautam Buddh, Noida",
@@ -1841,8 +2003,8 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 32,
-      "name": "Kailash Hospital",
+      "portal": 34,
+      "name": "Kailash Hospital & Heart Institute",
       "city": "Noida",
       "addr": "H-33, Sector-27, Noida",
       "group": "Noida (8 Hospitals)",
@@ -1851,7 +2013,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 39,
+      "portal": 40,
       "name": "Kailash Hospital & Neuro Institute",
       "city": "Noida",
       "addr": "Sector 71, Noida",
@@ -1861,7 +2023,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 131,
+      "portal": 135,
       "name": "Icare Eye Hospitals & Pg Institute",
       "city": "Noida",
       "addr": "Sector 26, Noida",
@@ -1871,7 +2033,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 153,
+      "portal": 157,
       "name": "Yatharth Wellness, Super Specialty Hospital & Heart Centre",
       "city": "Noida",
       "addr": "Nh-01, Sector-110, Noida",
@@ -1881,7 +2043,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 178,
+      "portal": 182,
       "name": "Medanta Hospital, Noida",
       "city": "Noida",
       "addr": "Sector-50, Noida",
@@ -1891,7 +2053,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 8,
-      "portal": 180,
+      "portal": 184,
       "name": "Max Super Speciality Hospital",
       "city": "Noida",
       "addr": "Sector-128, Noida",
@@ -1901,7 +2063,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 160,
+      "portal": 164,
       "name": "Brahm Shakti Sanjivani Super Speciality Hospital",
       "city": "Bahadurgarh",
       "addr": "Delhi Road, Bahadurgarh",
@@ -1911,7 +2073,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 145,
+      "portal": 149,
       "name": "Max Super Specialty Hospital",
       "city": "Dehradun",
       "addr": "Malsi, Mussoorie Diversion Road, Dehradun",
@@ -1921,7 +2083,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 148,
+      "portal": 152,
       "name": "Synergy Institute of Medical Science",
       "city": "Dehradun",
       "addr": "Ballupur-Canal Road, Dehradun",
@@ -1931,7 +2093,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 149,
+      "portal": 153,
       "name": "Himalyan Hospital",
       "city": "Dehradun",
       "addr": "Swami Rama Nagar (Jolly Grant), Po-Doiwala, Distt- Dehradun",
@@ -1941,77 +2103,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 133,
-      "name": "Asian Institute of Medical Sciences",
-      "city": "Faridabad",
-      "addr": "Sector 21a, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 2,
-      "portal": 134,
-      "name": "Metro Heart Institute",
-      "city": "Faridabad",
-      "addr": "Sector 16 a, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 3,
-      "portal": 135,
-      "name": "Sarvodaya Hospital",
-      "city": "Faridabad",
-      "addr": "Sector 8, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 4,
       "portal": 136,
-      "name": "Qrg Medicare Limited (Qrg Health City Hospital)",
-      "city": "Faridabad",
-      "addr": "Sector-16, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 5,
-      "portal": 163,
-      "name": "Accord Superspeciality Hospital",
-      "city": "Faridabad",
-      "addr": "Sector 86, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 6,
-      "portal": 164,
-      "name": "Amrita Hospital",
-      "city": "Faridabad",
-      "addr": "Sector 88, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 7,
-      "portal": 170,
-      "name": "Yatharth Super Specialty Hospital",
-      "city": "Faridabad",
-      "addr": "Rps City, Sector-88, Faridabad",
-      "group": "Faridabad (7 Hospitals)",
-      "region": "NR-I",
-      "state": "Haryana"
-    },
-    {
-      "sl": 1,
-      "portal": 132,
       "name": "Yatharth Wellness",
       "city": "Greater Noida",
       "addr": "Greater Noida",
@@ -2021,7 +2113,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 154,
+      "portal": 158,
       "name": "Yatharth Super Specialty Hospital",
       "city": "Greater Noida",
       "addr": "Ho-01, Sector-1, Greater Noida West",
@@ -2031,7 +2123,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 156,
+      "portal": 160,
       "name": "Cygnus Superspeciality Hospital",
       "city": "Kurukshetra",
       "addr": "Kurukshetra",
@@ -2041,7 +2133,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 147,
+      "portal": 151,
       "name": "Jaswant Rai Spatiality Hospital",
       "city": "Meerut",
       "addr": "Opp. Sport Stadium, Mawana Road, Meerut",
@@ -2051,7 +2143,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 155,
+      "portal": 159,
       "name": "Kailashi Super Speciality Hospital",
       "city": "Meerut",
       "addr": "C2, Shradha Puri Phase-Ii, Near Bsnl Office, Kankar Khera, Meerut",
@@ -2061,7 +2153,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 146,
+      "portal": 150,
       "name": "Medigram, the Super Specialty Hospital",
       "city": "Saharanpur",
       "addr": "7th Km Mile Stone, Chunhaiti, Delhi Road, Saharanpur",
@@ -2071,7 +2163,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 196,
+      "portal": 199,
       "name": "Fortis Escorts Hospital",
       "city": "Amritsar",
       "addr": "Majitha-Verka Bypass Road, Amritsar",
@@ -2081,7 +2173,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 215,
+      "portal": 218,
       "name": "M/S Fortis Hospital (an Undertaking of International Hospital Limited)",
       "city": "Amritsar",
       "addr": "Majitha-Verka Bypass Road, Amritsar",
@@ -2091,7 +2183,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 204,
+      "portal": 207,
       "name": "Sadbhavna Hospital",
       "city": "Fatehabad",
       "addr": "Sco 176-181p, Sector 3, Huda, Fatehabad",
@@ -2101,147 +2193,147 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 190,
+      "portal": 194,
       "name": "Sacred Heart Hospital",
       "city": "Jalandhar",
       "addr": "Grand Trunk Road, Maqsudan, Near Petrol Pump, Jalandhar",
-      "group": "Jalandhar (6 Hospitals)",
+      "group": "Jalandhar (5 Hospitals)",
       "region": "NR-II",
       "state": "Punjab"
     },
     {
       "sl": 2,
-      "portal": 191,
+      "portal": 195,
       "name": "Tagore Hospital & Heart Care Centre (P) Limited",
       "city": "Jalandhar",
       "addr": "91, Mahavir Marg, Banda Bahadur Nagar, Jalandhar",
-      "group": "Jalandhar (6 Hospitals)",
+      "group": "Jalandhar (5 Hospitals)",
       "region": "NR-II",
       "state": "Punjab"
     },
     {
       "sl": 3,
-      "portal": 192,
-      "name": "Capitol Hospital",
+      "portal": 196,
+      "name": "Patel Hospital",
       "city": "Jalandhar",
-      "addr": "Nh-44, Jalandhar - Pathankot Road, Near Reru Chowk, Jalandhar",
-      "group": "Jalandhar (6 Hospitals)",
+      "addr": "Civil Lines, Jalandhar",
+      "group": "Jalandhar (5 Hospitals)",
       "region": "NR-II",
       "state": "Punjab"
     },
     {
       "sl": 4,
-      "portal": 193,
-      "name": "Patel Hospital",
+      "portal": 197,
+      "name": "Akal Eye Hospital",
       "city": "Jalandhar",
-      "addr": "Civil Lines, Jalandhar",
-      "group": "Jalandhar (6 Hospitals)",
+      "addr": "606 R, Mall Rd, Abadpura, Model Town, Jalandhar",
+      "group": "Jalandhar (5 Hospitals)",
       "region": "NR-II",
       "state": "Punjab"
     },
     {
       "sl": 5,
-      "portal": 194,
-      "name": "Akal Eye Hospital",
-      "city": "Jalandhar",
-      "addr": "606 R, Mall Rd, Abadpura, Model Town, Jalandhar",
-      "group": "Jalandhar (6 Hospitals)",
-      "region": "NR-II",
-      "state": "Punjab"
-    },
-    {
-      "sl": 6,
-      "portal": 200,
+      "portal": 203,
       "name": "Nhs Hospital (a Unit of Nasa Brain and Spine Center)",
       "city": "Jalandhar",
       "addr": "Opp Sports College, Kapurthala Road, Jallandhar City-144001",
-      "group": "Jalandhar (6 Hospitals)",
+      "group": "Jalandhar (5 Hospitals)",
       "region": "NR-II",
       "state": "Punjab"
     },
     {
       "sl": 1,
-      "portal": 181,
+      "portal": 185,
       "name": "Bee Enn General Hospital",
       "city": "Jammu",
       "addr": "147, Lane Number 16, Talab Tillo Road, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 2,
-      "portal": 182,
+      "portal": 186,
       "name": "Care and Cure Nursing Home",
       "city": "Jammu",
       "addr": "Near Tawi Railway Station, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 3,
-      "portal": 184,
+      "portal": 188,
       "name": "Sddm Hospital",
       "city": "Jammu",
       "addr": "Plot : Nh, Sector-2, Channi Himmat, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 4,
-      "portal": 185,
+      "portal": 189,
       "name": "Medicare Nursing Home",
       "city": "Jammu",
       "addr": "39 B/C, Gandhi Nagar, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 5,
-      "portal": 186,
+      "portal": 190,
       "name": "Acharya Shree Chander Medical College & Hospital (Ascoms)",
       "city": "Jammu",
       "addr": "Bye Pass Road, Sidhra, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 6,
-      "portal": 187,
+      "portal": 191,
       "name": "Jk Medicity",
       "city": "Jammu",
       "addr": "Narwal Bypass Road, Channi Himmat, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 7,
-      "portal": 203,
+      "portal": 206,
       "name": "Ankur Maitrika Hospital Pvt. Ltd.",
       "city": "Jammu",
       "addr": "Ward No. 55, Channi by Pass, Jammu",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 8,
-      "portal": 214,
+      "portal": 217,
       "name": "Ujala Cgynus Jk Medicity Hospital",
       "city": "Jammu",
       "addr": "Nh-1, Narwal Bypass Road, Channi Himmat, Jammu-180015, J&K",
-      "group": "Jammu (8 Hospitals)",
+      "group": "Jammu (9 Hospitals)",
+      "region": "NR-II",
+      "state": "Jammu & Kashmir"
+    },
+    {
+      "sl": 9,
+      "portal": 219,
+      "name": "Sharp Sight Eye Hospital, Jammu (Run by Sharp Sight Laser Centre Pvt Ltd.)",
+      "city": "Jammu",
+      "addr": "23 Ac, Opposite Women’s College, Gandhi Nagar, Jammu – 180004",
+      "group": "Jammu (9 Hospitals)",
       "region": "NR-II",
       "state": "Jammu & Kashmir"
     },
     {
       "sl": 1,
-      "portal": 206,
+      "portal": 209,
       "name": "M/S Shah Hospital",
       "city": "Kaithal",
       "addr": "Near Old Bus Stand, Kaithal, Haryana-136027",
@@ -2251,7 +2343,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 207,
+      "portal": 210,
       "name": "Cygnus Super Speciality Hospital",
       "city": "Kaithal",
       "addr": "By Pass Road, Huda Sec-20, Kaithal, Haryana-136027",
@@ -2261,7 +2353,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 183,
+      "portal": 187,
       "name": "Shri Mata Viashno Devi Naryana Superspeciality Hospital",
       "city": "Katra",
       "addr": "Kakryal (Village & Post) Katra Tehsil Reasi District",
@@ -2271,7 +2363,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 197,
+      "portal": 200,
       "name": "Dayanand Medical College & Hospital (Dmc)",
       "city": "Ludhiana",
       "addr": "Civil Lines, Tagore Nagar, Ludhiana",
@@ -2281,7 +2373,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 199,
+      "portal": 202,
       "name": "Satguru Pratap Singh Hospital",
       "city": "Ludhiana",
       "addr": "Sherpur Chowk, Gt Road, Ludhiana-141003",
@@ -2291,7 +2383,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 210,
+      "portal": 213,
       "name": "Dmch Cancer Care Centre",
       "city": "Ludhiana",
       "addr": "Civil Lines, Tagore Nagar, Ludhiana",
@@ -2301,7 +2393,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 211,
+      "portal": 214,
       "name": "Hero Dmc Heart Institute",
       "city": "Ludhiana",
       "addr": "Civil Lines, Tagore Nagar, Ludhiana",
@@ -2311,7 +2403,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 189,
+      "portal": 193,
       "name": "Max Super Speciality Hopsital",
       "city": "Mohali",
       "addr": "Near Civil Hospital, Phase Vi, Mohali",
@@ -2321,7 +2413,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 205,
+      "portal": 208,
       "name": "Tata Memorial Center, Homi Bhabha Cancer Hospital and Research Centre, Mohali",
       "city": "Mohali",
       "addr": "Multanpur Medicity, Mohali, Punjab - 140901",
@@ -2331,7 +2423,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 209,
+      "portal": 212,
       "name": "Livasa Hospital, a Unit of Ivy Health and Life Sciences Private Limited",
       "city": "Mohali",
       "addr": "Sector 71, Sas Nagar, Mohali, Punjab-160071",
@@ -2341,7 +2433,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 198,
+      "portal": 201,
       "name": "Alchemist Hospital",
       "city": "Panchkula",
       "addr": "Sector 21, Budanpur, Panchkula",
@@ -2351,7 +2443,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 201,
+      "portal": 204,
       "name": "Paras Healthcare Private Ltd",
       "city": "Panchkula",
       "addr": "Plot H-2, Hsiidc Technology Park, Sector 22, Panchkula",
@@ -2361,7 +2453,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 213,
+      "portal": 216,
       "name": "M/S Chauhan Multispeciality & Trauma Centre",
       "city": "Pathankot",
       "addr": "Village Kotli Muglan, Post Office Jhakolari, Pathankot-145025 (Punjab)",
@@ -2371,7 +2463,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 195,
+      "portal": 198,
       "name": "Manipal Hospital",
       "city": "Patiala",
       "addr": "Bhupindra Road Near 22 Number Phatak, Patiala",
@@ -2381,7 +2473,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 212,
+      "portal": 215,
       "name": "Shri Mata Vaishno Devi Narayana Hospital(an Undertaking of Shri Mata Vaishno Devi Charitable Society",
       "city": "Reasi",
       "addr": "Kakryal, Katra, Reasi-182320",
@@ -2391,7 +2483,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 188,
+      "portal": 192,
       "name": "Fortis Super Speciality Hospital",
       "city": "Sas Nagar",
       "addr": "Sector 62, Phase 8, Sas Nagar (Mohali)",
@@ -2401,7 +2493,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 208,
+      "portal": 211,
       "name": "M/S Paras Hospital, Srinagar",
       "city": "Srinagar",
       "addr": "Durganag Dalgate, Equinox Real Estate Private Ltd, Srinagar",
@@ -2411,17 +2503,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 220,
-      "name": "Upadhyay Hospital",
-      "city": "Agra",
-      "addr": "Upadhyay Hospital, Near Shaheed Nagar Crossing, Agra",
-      "group": "Agra (3 Hospitals)",
-      "region": "NR-III",
-      "state": "Uttar Pradesh"
-    },
-    {
-      "sl": 2,
-      "portal": 221,
+      "portal": 224,
       "name": "Pushpanjali Hospital & Research",
       "city": "Agra",
       "addr": "Pushpanjali Hospital & Research Centre, Pushpanjali Palace, Delhi Gate, Agra",
@@ -2430,8 +2512,18 @@ const COMPENDIUM_DATA = {
       "state": "Uttar Pradesh"
     },
     {
+      "sl": 2,
+      "portal": 229,
+      "name": "Amit Jaggi Memorial Hospital",
+      "city": "Agra",
+      "addr": "Sector-1, Vibhav Nagar, Tajganj, Agra",
+      "group": "Agra (3 Hospitals)",
+      "region": "NR-III",
+      "state": "Uttar Pradesh"
+    },
+    {
       "sl": 3,
-      "portal": 234,
+      "portal": 236,
       "name": "K P Institute of Medical Science",
       "city": "Agra",
       "addr": "Near St.Johns Crossing,Bagh Muzaffar Khan Road,Agra,up",
@@ -2441,27 +2533,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 222,
-      "name": "Gangasheel Hospital",
-      "city": "Bareilly",
-      "addr": "C-17, D. D. Puram, Bareilly",
-      "group": "Bareilly (1 Hospital)",
-      "region": "NR-III",
-      "state": "Uttar Pradesh"
-    },
-    {
-      "sl": 1,
-      "portal": 232,
-      "name": "Brijlal Hospital & Research Center Pvt. Ltd.",
-      "city": "Haldwani",
-      "addr": "Anandi Tower, Nanital Road, Nh-87, Haldwani, Uttarkhand",
-      "group": "Haldwani (1 Hospital)",
-      "region": "NR-III",
-      "state": "Uttarakhand"
-    },
-    {
-      "sl": 1,
-      "portal": 229,
+      "portal": 231,
       "name": "Kailash Hospital",
       "city": "Jewar",
       "addr": "Tappal Road, Jewar (Gautam Budh Nagar)",
@@ -2471,7 +2543,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 223,
+      "portal": 225,
       "name": "Kanpur Medical Center",
       "city": "Kanpur",
       "addr": "120/500 (24) Lajpat Nagar, Kanpur",
@@ -2481,7 +2553,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 224,
+      "portal": 226,
       "name": "Regency Hospital",
       "city": "Kanpur",
       "addr": "A2, Sarvodaya Nagar, Kanpur",
@@ -2491,77 +2563,77 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 216,
+      "portal": 220,
       "name": "Shekhar Hospital (P) Ltd",
       "city": "Lucknow",
       "addr": "B Block, Church Road, Indira Nagar, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 2,
-      "portal": 217,
+      "portal": 221,
       "name": "Prakash Netra Kendra Eye Hospital",
       "city": "Lucknow",
       "addr": "Nh-Ii, Vipul Khand-Iv, Gomtinagar, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 3,
-      "portal": 218,
+      "portal": 222,
       "name": "Apollo Hospitals",
       "city": "Lucknow",
       "addr": "Kbc-31, Sector B Lda Colony, Kanpur Road, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 4,
-      "portal": 225,
+      "portal": 227,
       "name": "Chandan Hospital",
       "city": "Lucknow",
       "addr": "Near Chinhat Flyover, Vijayant Khand, Gomtinagar, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 5,
-      "portal": 226,
+      "portal": 228,
       "name": "Medanta Hospital",
       "city": "Lucknow",
       "addr": "Plot Ssh, Sector a, Shushant Golf City, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 6,
-      "portal": 228,
-      "name": "Regency Hospital",
+      "portal": 234,
+      "name": "Max Hospital",
       "city": "Lucknow",
-      "addr": "Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "addr": "1, Viraj Khand, Gomtinagar, Lucknow",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
-      "sl": 9,
-      "portal": 239,
+      "sl": 7,
+      "portal": 241,
       "name": "Health City Vistaar Super Speciality Hospital & Trauma Centre",
       "city": "Lucknow",
       "addr": "Sector 4, Vasant Khand Yojna, Opp. Amar Shaheed Path, Lucknow",
-      "group": "Lucknow (9 Hospitals)",
+      "group": "Lucknow (7 Hospitals)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
     },
     {
       "sl": 1,
-      "portal": 227,
+      "portal": 230,
       "name": "Nazareth Hospital",
       "city": "Prayagraj",
       "addr": "13-a, Kamla Nehru Road, Prayagraj",
@@ -2571,7 +2643,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 238,
+      "portal": 240,
       "name": "Shanti Vilas Hospital",
       "city": "Prayagraj",
       "addr": "9/5, Amarnath Jha Marg, George Town, Prayagraj, U.P.",
@@ -2581,7 +2653,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 219,
+      "portal": 223,
       "name": "Heritage Hospital",
       "city": "Varanasi",
       "addr": "Heritage Hospitals Ltd. Lanka, Varanasi",
@@ -2591,7 +2663,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 230,
+      "portal": 232,
       "name": "Infinity Care Hospital (a Unit of Saraswati Trust)",
       "city": "Varanasi",
       "addr": "92-93, Taigor Town, Orderly Bazar, Varanasi",
@@ -2601,7 +2673,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 231,
+      "portal": 233,
       "name": "Apex Hospital",
       "city": "Varanasi",
       "addr": "Dlw Hydle Road Varanasi",
@@ -2611,7 +2683,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 233,
+      "portal": 235,
       "name": "Sas (Society of Advanced Studies) Hospital",
       "city": "Varanasi",
       "addr": "Rameshwar Road, Harahua, Varanasi-221105, up",
@@ -2621,7 +2693,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 235,
+      "portal": 237,
       "name": "Heritage Institute of Medical Science (a Unit of Heritage Hospitals Ltd.)",
       "city": "Varanasi",
       "addr": "Nh-2, Gt Road Bypass, Bhadwar, Mohansarai, Varanasi-221311, up",
@@ -2631,7 +2703,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 236,
+      "portal": 238,
       "name": "Surya Super Speciality Hospital ( a Unit of G V Meditech Pvt Ltd)",
       "city": "Varanasi",
       "addr": "D-63/11-a-B-R, Dayal Enclave, Mahmoorganj, Varanasi-221010, up",
@@ -2641,7 +2713,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 237,
+      "portal": 239,
       "name": "Surya Heart Centre ( a Unit of G V Meditech Pvt Ltd)",
       "city": "Varanasi",
       "addr": "B-38/46, Raman Niwas, Mahmoorganj, Varanasi-221010, up",
@@ -2651,7 +2723,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 142,
+      "portal": 146,
       "name": "Gheesibai Memorial Mittal Hospital & Research Centre",
       "city": "Ajmer",
       "addr": "Pushkar Rd, Near Regional College, Haribhau Upadhyay Nagar, Ajmer",
@@ -2661,7 +2733,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 161,
+      "portal": 165,
       "name": "Kshetrapal Hospital",
       "city": "Ajmer",
       "addr": "Sector-C, Panchsheel Nagar, Ajmer",
@@ -2671,7 +2743,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 162,
+      "portal": 166,
       "name": "Kothari Medical & Research Institute",
       "city": "Bikaner",
       "addr": "Nh 15, Jaisalmer Road, Bikaner",
@@ -2681,7 +2753,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 166,
+      "portal": 170,
       "name": "M P Birla Hospital",
       "city": "Chittorgarh",
       "addr": "Birla Hospital Road, Senthi, Chittorgarh",
@@ -2691,7 +2763,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 137,
+      "portal": 141,
       "name": "Fortis Escorts Hospital",
       "city": "Jaipur",
       "addr": "Jawahar Lal Nehru Marg, Sector 5, Malviya Nagar, Jaipur",
@@ -2701,7 +2773,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 138,
+      "portal": 142,
       "name": "Narayana Multispeciality Hospital",
       "city": "Jaipur",
       "addr": "Kumbha Marg, Rana Sanga Marg, Sector 28, Sanganer, Pratap Nagar, Jaipur",
@@ -2711,7 +2783,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 139,
+      "portal": 143,
       "name": "Ck Birla Rukmani Hospital",
       "city": "Jaipur",
       "addr": "Bhawaninear Triveni Flyover, Gopalpura Bypass Rd, Shanthi Nagar, Jaipur",
@@ -2721,7 +2793,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 157,
+      "portal": 161,
       "name": "Eternal Hospital",
       "city": "Jaipur",
       "addr": "3a, Jagatpura Road, Near Jawahar Circle, Chainpura, Malviya Nagar, Jaipur",
@@ -2731,7 +2803,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 158,
+      "portal": 162,
       "name": "Manipal Hospital",
       "city": "Jaipur",
       "addr": "Sikar Rd, Sectoe-2, Vidyadhar Nagar, Jaipur",
@@ -2741,7 +2813,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 159,
+      "portal": 163,
       "name": "Santokba Durlabji Memorial Hospital",
       "city": "Jaipur",
       "addr": "Near Bhawani Singh Road, Rambagh, Jaipur",
@@ -2751,7 +2823,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 165,
+      "portal": 169,
       "name": "Amar Medical and Research Centre (Amrc)",
       "city": "Jaipur",
       "addr": "Kiran Path, Mansarovar Sector 3, Mansarovar, Jaipur",
@@ -2761,7 +2833,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 8,
-      "portal": 171,
+      "portal": 175,
       "name": "Shalby Multi-Specialty Hospital",
       "city": "Jaipur",
       "addr": "Sector-3, Near Gandhi Path Underpass, 200 Ft Bypass, Chitrakoot, Vaishali Nagar, Jaipur-302021",
@@ -2771,7 +2843,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 9,
-      "portal": 172,
+      "portal": 176,
       "name": "Anand Hospital & Eye Centre",
       "city": "Jaipur",
       "addr": "21, Bharat Mata Lane, Jamnalal Bajaj Marg, C-Scheme, Jaipur",
@@ -2781,7 +2853,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 10,
-      "portal": 173,
+      "portal": 177,
       "name": "Hcg Hospital (a Unit of Health Care Global Enterprises Limited)",
       "city": "Jaipur",
       "addr": "Sector-5, Shipra Path, Mansarovar, Jaipur",
@@ -2791,7 +2863,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 11,
-      "portal": 174,
+      "portal": 178,
       "name": "Mahatma Gandhi Medical College & Hospital",
       "city": "Jaipur",
       "addr": "Riico Industrial Area, Sitapura, Tonk Road, Jaipur-302022",
@@ -2801,7 +2873,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 12,
-      "portal": 176,
+      "portal": 180,
       "name": "Apex Hospitals Pvt. Ltd.",
       "city": "Jaipur",
       "addr": "Sp 4 & 6, Malviya Nagar, Jaipur-302017",
@@ -2811,7 +2883,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 13,
-      "portal": 177,
+      "portal": 181,
       "name": "Bhagwan Mahaveer Cancer Hospital & Research Center",
       "city": "Jaipur",
       "addr": "Jawahar Lal Nehru Marg, Jaipur - 302017",
@@ -2821,7 +2893,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 175,
+      "portal": 179,
       "name": "Priya Hospital & Research Center",
       "city": "Jaisalmer",
       "addr": "Plot No. 116-117, Cvs Colony, Ramgarh Road, Jaisalmer",
@@ -2831,17 +2903,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 140,
+      "portal": 144,
       "name": "Goyal Hospital & Research Centre",
       "city": "Jodhpur",
-      "addr": "961/3, Residency Road, Opposite Caf\u00e9 Coffee Day, Sardarpura, Jodhpur",
+      "addr": "961/3, Residency Road, Opposite Café Coffee Day, Sardarpura, Jodhpur",
       "group": "Jodhpur (1 Hospital)",
       "region": "NWR",
       "state": "Rajasthan"
     },
     {
       "sl": 1,
-      "portal": 143,
+      "portal": 147,
       "name": "Kota Heart Institute and General Hospital",
       "city": "Kota",
       "addr": "10-a, Talwandi, Nh-12, New Rajeev Gandhi Nagar, Sector - a, Talwandi, Kota",
@@ -2851,7 +2923,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 144,
+      "portal": 148,
       "name": "Sudha Hospital & Medical Research Centre",
       "city": "Kota",
       "addr": "11-a, Jhalawar Road, New Rajeev Gandhi Nagar, Vip Colony, Talwandi, Kota",
@@ -2861,7 +2933,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 167,
+      "portal": 171,
       "name": "S.B. Mittal Memorial Heart & Critical Care Hospital",
       "city": "Sikar",
       "addr": "Opp. S.K.School, Silver Jubliee Road, Sikar, Rajasthan",
@@ -2871,7 +2943,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 141,
+      "portal": 145,
       "name": "Gbh American Hospital",
       "city": "Udaipur",
       "addr": "Meera Girls, 20-Bhatt Ji Ki Bari, 101, College Road, Kothi Bagh, Udaipur",
@@ -2881,7 +2953,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 152,
+      "portal": 156,
       "name": "Geetanjali Medical College & Hospital",
       "city": "Udaipur",
       "addr": "Geetanjali Medicity, Hiran Magri Extn., Eklingpura Chouraha, Udaipur",
@@ -2891,7 +2963,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 168,
+      "portal": 172,
       "name": "Alakh Nayan Mandir Hospital",
       "city": "Udaipur",
       "addr": "Alakh Nayan Mandir, Pratap Nagar Extn., Airport Road, Udaipur",
@@ -2901,7 +2973,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 59,
+      "portal": 61,
       "name": "Glocal Hospital Bhagalpur",
       "city": "Bhagalpur",
       "addr": "Bansitikar Maa Kamakhya City, Near Airport, Bhagalpur,Bihar,813210",
@@ -2911,7 +2983,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 51,
+      "portal": 53,
       "name": "Brahmananda Narayana Multispeciality Hospital",
       "city": "Jamshedpur",
       "addr": "Near Pardhi Chowk,Tamolia,Nh-33, Jamshedpur",
@@ -2921,77 +2993,87 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 47,
+      "portal": 49,
       "name": "Paras Hmri Hospital",
       "city": "Patna",
       "addr": "Raja Bazar, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 2,
-      "portal": 48,
+      "portal": 50,
       "name": "Sri Sai Hospital",
       "city": "Patna",
       "addr": "Kankarbagh, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 3,
-      "portal": 52,
+      "portal": 54,
       "name": "Jyoti Punj Hospital",
       "city": "Patna",
       "addr": "Boring Road, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 4,
-      "portal": 53,
+      "portal": 55,
       "name": "Mediversal Multi Super Speciality Hospital",
       "city": "Patna",
       "addr": "Kanakarbagh, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 5,
-      "portal": 54,
+      "portal": 56,
       "name": "Jay Prabha Medanta Super-Specialty Hospital",
       "city": "Patna",
       "addr": "Kankarbagh, Patrakar Nagar, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 6,
-      "portal": 55,
+      "portal": 57,
       "name": "Sarvadrishti Eye Hospital",
       "city": "Patna",
       "addr": "Deepayan Near Ic Honda, Rukanpura ,Bailey Road, Patna",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 7,
-      "portal": 58,
+      "portal": 60,
       "name": "Ford Hospital and Research Centre Pvt. Ltd.",
       "city": "Patna",
       "addr": "New Bypass Nh 30), Khemani Chak Ramkrishna Nagar Patna Bihar 800027",
-      "group": "Patna (7 Hospitals)",
+      "group": "Patna (8 Hospitals)",
+      "region": "ER-I",
+      "state": "Bihar"
+    },
+    {
+      "sl": 8,
+      "portal": 62,
+      "name": "Ruban Memorial Hospital",
+      "city": "Patna",
+      "addr": "Patliputra Colony, Near Patliputra Golambar, Patna- 800013",
+      "group": "Patna (8 Hospitals)",
       "region": "ER-I",
       "state": "Bihar"
     },
     {
       "sl": 1,
-      "portal": 49,
+      "portal": 51,
       "name": "Santevita Hospital",
       "city": "Ranchi",
       "addr": "Old Hazaribagh Road(Near Firayalal Chowk), Ranchi",
@@ -3001,7 +3083,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 50,
+      "portal": 52,
       "name": "Bhagwan Mahavir Manipal Hospital(a Unit of Manipal Hospitals Eastern India Pvt Ltd)",
       "city": "Ranchi",
       "addr": "Bariyatu Road, Near Booty More Ranchi-834009",
@@ -3011,7 +3093,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 56,
+      "portal": 58,
       "name": "Global Health Limited Medanta the Medicity",
       "city": "Ranchi",
       "addr": "P.O: Irba, P.S: Ormanjhi, Nh33, Ranchi, Jharkhand 835217",
@@ -3021,7 +3103,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 57,
+      "portal": 59,
       "name": "Paras Hec Hospitals, Ranchi",
       "city": "Ranchi",
       "addr": "Near Prabhat Tara School, Khataal, Dhurwa, Ranchi, Jharkhand 834004",
@@ -3031,7 +3113,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 102,
+      "portal": 104,
       "name": "Vikash Multi Speciality Hospital (a Unit of Vikash Residential Institutions Pvt. Ltd.)",
       "city": "Bargarh",
       "addr": "Canal Chowk, Bargarh, Odisha-768028",
@@ -3041,7 +3123,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 77,
+      "portal": 80,
       "name": "Apollo Hospital",
       "city": "Bhubaneswar",
       "addr": "Plot No. 251, Sainik School Road, Unit-15, Bhubaneswar",
@@ -3051,7 +3133,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 78,
+      "portal": 81,
       "name": "Kalinga Hospital",
       "city": "Bhubaneswar",
       "addr": "Chandrasekharpur, Bhubaenswar",
@@ -3061,7 +3143,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 79,
+      "portal": 82,
       "name": "Care Hospital",
       "city": "Bhubaneswar",
       "addr": "Plot No. 324 (P), Prachi Enclave, Chandrasekharpur, Bhubaenswar",
@@ -3071,7 +3153,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 80,
+      "portal": 83,
       "name": "L V Prasad Eye Institute",
       "city": "Bhubaneswar",
       "addr": "Patia, Bhubaenswar",
@@ -3081,7 +3163,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 82,
+      "portal": 85,
       "name": "Utkal Health Care Private Limited",
       "city": "Bhubaneswar",
       "addr": "Plot No. C-3, Niladri Vihar, Chandrasekharpur, Bhubaneswar",
@@ -3091,7 +3173,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 94,
+      "portal": 97,
       "name": "Sum Ultimate Medicare",
       "city": "Bhubaneswar",
       "addr": "Plot No. C/6, K-8, Kalinga Nagar, Bhubaneswar",
@@ -3101,7 +3183,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 101,
+      "portal": 103,
       "name": "M/S Manipal Hospitals (East) India Private Limited",
       "city": "Bhubaneswar",
       "addr": "Plot No: 1, Besides Satya Sai Enclave, Khandagiri, Bhubaneswar-751030",
@@ -3111,7 +3193,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 76,
+      "portal": 79,
       "name": "The Mission Hospital",
       "city": "Durgapur",
       "addr": "219p, Immon Kalyan, Saptarshi Sarani, Sector Iic, Bidhannagar, Durgapur",
@@ -3121,7 +3203,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 93,
+      "portal": 96,
       "name": "The Health World Hospital",
       "city": "Durgapur",
       "addr": "C/49, Commercial Area, City Center, Durgapur",
@@ -3131,7 +3213,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 86,
+      "portal": 89,
       "name": "Susrut Eye Foundation & Research Centre (Salkia)",
       "city": "Howrah",
       "addr": "21/3,Aurobindo Road, Po- Salkia, Ps- Malipanchghora, Howrah",
@@ -3141,7 +3223,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 98,
+      "portal": 100,
       "name": "Narayana Multispeciality Hospital (Nmh- Hawrah )",
       "city": "Howrah",
       "addr": "Andul Road, Hawrah Wb- 711109",
@@ -3151,7 +3233,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 100,
+      "portal": 102,
       "name": "Narayana Super Specility Hospital (Nsh- Hawrah)",
       "city": "Howrah",
       "addr": "120/1, Andul Road, Near Nabanna, Hawrah, Wb 711103",
@@ -3161,7 +3243,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 60,
+      "portal": 63,
       "name": "Peerless Hospital",
       "city": "Kolkata",
       "addr": "360, Pancha Sayar Rd, Sahid Smirity Colony, Pancha Sayar, Kolkata",
@@ -3171,7 +3253,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 61,
+      "portal": 64,
       "name": "Apollo Hospital",
       "city": "Kolkata",
       "addr": "58, Canal Circular Road, Kadapara, Phool Bagan, Kankurgachi, Kolkata",
@@ -3181,7 +3263,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 62,
+      "portal": 65,
       "name": "C.M.R.I. Hospital",
       "city": "Kolkata",
       "addr": "7, 2, Diamond Harbour Rd, New Alipore, Kolkata",
@@ -3191,7 +3273,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 63,
+      "portal": 66,
       "name": "Manipal Hospital Broadway (Salt Lake)",
       "city": "Kolkata",
       "addr": "16 17, Jc Block Lane, Broadway Rd, Sector Iii, Bidhannagar, Kolkata",
@@ -3201,7 +3283,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 64,
+      "portal": 67,
       "name": "Manipal Hospital (Mukundpur), Kolkata",
       "city": "Kolkata",
       "addr": "230 Barakhola Lane, Behind Metro Cash N Carry, Purba Jadavpur, Mukundapur, Kolkata",
@@ -3211,7 +3293,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 65,
+      "portal": 68,
       "name": "Manipal Hospital (Dhakuria), Kolkata",
       "city": "Kolkata",
       "addr": "Block-a, Scheme-L11 P-4&5, Gariahat Rd, Dhakuria, Kolkata",
@@ -3221,7 +3303,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 66,
+      "portal": 69,
       "name": "Manipal Hospital",
       "city": "Kolkata",
       "addr": "Ib-193, Broadway Rd, Sector Iii, Bidhannagar, Kolkata",
@@ -3231,7 +3313,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 8,
-      "portal": 67,
+      "portal": 70,
       "name": "B M Birla Hearth Research Center",
       "city": "Kolkata",
       "addr": "1, 1, National Library Ave, Alipore, Kolkata",
@@ -3241,7 +3323,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 9,
-      "portal": 68,
+      "portal": 71,
       "name": "Manipal Hospital (E M Bypass), Kolkata",
       "city": "Kolkata",
       "addr": "127, Eastern Metropolitan Bypass, Nitai Nagar, Mukundapur, Kolkata",
@@ -3251,7 +3333,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 10,
-      "portal": 69,
+      "portal": 72,
       "name": "Desun Hospital & Heart Institute",
       "city": "Kolkata",
       "addr": "Desun More, 720, Eastern Metropolitan Bypass, Golpark, Sector I, Kasba, Kolkata",
@@ -3261,7 +3343,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 11,
-      "portal": 70,
+      "portal": 73,
       "name": "Kothari Medical Centre",
       "city": "Kolkata",
       "addr": "8/3, Alipore Rd, Alipore, Kolkata",
@@ -3271,7 +3353,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 12,
-      "portal": 71,
+      "portal": 74,
       "name": "Asg Eye Hospital",
       "city": "Kolkata",
       "addr": "Near, 403/1, Alcove Gloria, Above Big Bazaar, Dakhin Dari Road, Vip Rd, Sreebhumi, Lake Town, Kolkata",
@@ -3281,7 +3363,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 13,
-      "portal": 72,
+      "portal": 75,
       "name": "Woodlands Multi Speciality Hospital Ltd.",
       "city": "Kolkata",
       "addr": "8/5, Alipore Rd, Alipore, Kolkata",
@@ -3291,7 +3373,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 14,
-      "portal": 83,
+      "portal": 86,
       "name": "Susrut Eye Foundation & Research Centre (Salt Lake)",
       "city": "Kolkata",
       "addr": "Hb-36/a/1, Sec-Iii, Salt Lake City, Kolkata",
@@ -3301,17 +3383,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 15,
-      "portal": 84,
+      "portal": 87,
       "name": "Susrut Eye Foundation & Research Centre (Kamalgazi)",
       "city": "Kolkata",
-      "addr": "201, Kumrakhali, Em Bypass, Ward No \u2013 027, Ps Sonarpur, Kolkata",
+      "addr": "201, Kumrakhali, Em Bypass, Ward No – 027, Ps Sonarpur, Kolkata",
       "group": "Kolkata (26 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 16,
-      "portal": 85,
+      "portal": 88,
       "name": "Susrut Eye Foundation & Research Centre (Metiabruz)",
       "city": "Kolkata",
       "addr": "P-132/1, Mudiali Road, Po-Garden Reach, Kolkata",
@@ -3321,7 +3403,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 17,
-      "portal": 88,
+      "portal": 91,
       "name": "Institute of Neuroscience",
       "city": "Kolkata",
       "addr": "185, Acharya Jagadish Chandra Bose Rd, Elgin, Kolkata",
@@ -3331,7 +3413,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 18,
-      "portal": 89,
+      "portal": 92,
       "name": "Fortis Hospitals Limited",
       "city": "Kolkata",
       "addr": "E M Bypass, Anandapur, Kolkata",
@@ -3341,7 +3423,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 19,
-      "portal": 90,
+      "portal": 93,
       "name": "Tata Medical Centre",
       "city": "Kolkata",
       "addr": "14, Major Arterial Road (Ew), New Town, Kolkata",
@@ -3351,7 +3433,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 20,
-      "portal": 91,
+      "portal": 94,
       "name": "Sankara Nethralaya",
       "city": "Kolkata",
       "addr": "Premises No 25-3333, Plot No Dj/16 New Town, Kolkata",
@@ -3361,7 +3443,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 21,
-      "portal": 95,
+      "portal": 98,
       "name": "Ils Hospital (a Unit of Gpt Health Care Pvt Ltd)",
       "city": "Kolkata",
       "addr": "1 Mall Road (Khudiram Bose Sarani) Kolkata",
@@ -3371,7 +3453,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 22,
-      "portal": 97,
+      "portal": 99,
       "name": "Rabindranath Tagore International Institute of Cardiac Science (Rtiics)",
       "city": "Kolkata",
       "addr": "124, Mukundpur, Em Bypass Kolakata 700099",
@@ -3381,7 +3463,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 23,
-      "portal": 99,
+      "portal": 101,
       "name": "Narayana Multispeciality Hospital (Nmh- Barasat)",
       "city": "Kolkata",
       "addr": "78, Jessore Road, Barasat, Kolkata 700127",
@@ -3391,7 +3473,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 24,
-      "portal": 103,
+      "portal": 105,
       "name": "M/S Sankara Nethralaya",
       "city": "Kolkata",
       "addr": "147/1,Mukundpur, E M Bypass, Kolkata 700099",
@@ -3401,18 +3483,18 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 25,
-      "portal": 106,
-      "name": "Ruby General Hospital Ltd",
+      "portal": 108,
+      "name": "Ruby General Hospital Limited",
       "city": "Kolkata",
-      "addr": "576, Anandpur, E M Bypass, Anandapur, Kolkata-700107",
+      "addr": "576, Anandapur, Em Bypass, Kolkata-700107",
       "group": "Kolkata (26 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 26,
-      "portal": 107,
-      "name": "M/S Neotia Bhagirathi Women & Child Care Centre",
+      "portal": 109,
+      "name": "Neotia Bhagirathi Women & Child Care Centre",
       "city": "Kolkata",
       "addr": "New Town, Kolkata - 700156",
       "group": "Kolkata (26 Hospitals)",
@@ -3421,7 +3503,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 104,
+      "portal": 106,
       "name": "M/S Deblakshmi Healthcare Private Limited",
       "city": "Malda",
       "addr": "Malda Medical College Road, Malda , 732101",
@@ -3431,7 +3513,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 87,
+      "portal": 90,
       "name": "Susrut Eye Foundation & Research Centre (Berhampore)",
       "city": "Murshidabad",
       "addr": "25/1, Kalikapur Road, Berhampore, Murshidabad",
@@ -3441,7 +3523,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 81,
+      "portal": 84,
       "name": "Jaiprakash Hospital and Research Center Pvt. Ltd.",
       "city": "Rourkela",
       "addr": "Plot No. 2013/2349, Dayanand Nagar, Dandiapalli, Rourkela",
@@ -3451,57 +3533,47 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 73,
+      "portal": 76,
       "name": "Desun Hospital",
       "city": "Siliguri",
       "addr": "Beside Medical College, Siliguri",
-      "group": "Siliguri (5 Hospitals)",
+      "group": "Siliguri (4 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 2,
-      "portal": 74,
+      "portal": 77,
       "name": "Neotia Getwel Helthcare",
       "city": "Siliguri",
       "addr": "Inside Uttorayon Township, National Highway 31 Behind City Center, Matigara, Siliguri",
-      "group": "Siliguri (5 Hospitals)",
+      "group": "Siliguri (4 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 3,
-      "portal": 75,
+      "portal": 78,
       "name": "Medica North Bengal Clinic",
       "city": "Siliguri",
       "addr": "Meghnad Saha Sarani, Ward 2, Pradhan Nagar, Siliguri",
-      "group": "Siliguri (5 Hospitals)",
+      "group": "Siliguri (4 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 4,
-      "portal": 92,
+      "portal": 95,
       "name": "Anandaloke Multi Speciality Hospital",
       "city": "Siliguri",
       "addr": "2nd Mile Sevoke Road, Siliguri",
-      "group": "Siliguri (5 Hospitals)",
-      "region": "ER-II",
-      "state": "West Bengal"
-    },
-    {
-      "sl": 5,
-      "portal": 96,
-      "name": "Asg Hospital Private Limited",
-      "city": "Siliguri",
-      "addr": "Parnami Mandir, Ward 40, Haidar Para, Siliguri",
-      "group": "Siliguri (5 Hospitals)",
+      "group": "Siliguri (4 Hospitals)",
       "region": "ER-II",
       "state": "West Bengal"
     },
     {
       "sl": 1,
-      "portal": 105,
+      "portal": 107,
       "name": "M/S Central Referral Hospital(Crh)",
       "city": "Gangtok",
       "addr": "5th Mile, Tadong Gangtok, Sikkim",
@@ -3511,17 +3583,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 123,
+      "portal": 126,
       "name": "Jeevan Jyoti Health Care and Research Centre",
       "city": "Cachar",
-      "addr": "Madam Mohan Lane, Meherpur, \u00a0silchar, Cachar, Assam-788015",
+      "addr": "Madam Mohan Lane, Meherpur,  silchar, Cachar, Assam-788015",
       "group": "Cachar (1 Hospital)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 1,
-      "portal": 119,
+      "portal": 122,
       "name": "Aditya Diagnostics & Hospitals",
       "city": "Dibrugarh",
       "addr": "Bordoloi Avenue, Dibrugarh, Assam",
@@ -3531,7 +3603,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 126,
+      "portal": 129,
       "name": "M/S Aditya Superspeciality Hospital",
       "city": "Dibrugarh",
       "addr": "Satsang Vihar, Jyotinagar, Dibrugarh-786005",
@@ -3541,77 +3613,97 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 109,
+      "portal": 111,
       "name": "Apollo Hospital",
       "city": "Guwahati",
       "addr": "Lotus Tower, G.S.Road, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 2,
-      "portal": 110,
+      "portal": 112,
       "name": "Down Town Hospital",
       "city": "Guwahati",
       "addr": "Dispur, G.S.Road, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 3,
-      "portal": 111,
+      "portal": 113,
       "name": "GNRC Hospital",
       "city": "Guwahati",
       "addr": "Dispur, G.S.Road, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 4,
-      "portal": 112,
+      "portal": 114,
       "name": "Sri Sankardeva Nethralaya Hospital",
       "city": "Guwahati",
       "addr": "96, Basistha Rd, Beltola Tiniali, Saurabh Nagar, Beltola Tiniali, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 5,
-      "portal": 116,
-      "name": "Health City Hospital",
+      "portal": 118,
+      "name": "Hayat Hospital",
       "city": "Guwahati",
-      "addr": "Nh-37, Uday Nagar, Khanapara, Opp Bodoland Guest House, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "addr": "Kahilipara Main Road, Lalganesh, Odalbakra, Guwahati",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 6,
-      "portal": 117,
-      "name": "Nemcare Heart Institute & Research Centre and Super Specialty Hospital",
+      "portal": 119,
+      "name": "Health City Hospital",
       "city": "Guwahati",
-      "addr": "Gmc Hospital Road, Bhangagarh, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "addr": "Nh-37, Uday Nagar, Khanapara, Opp Bodoland Guest House, Guwahati",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 7,
-      "portal": 121,
+      "portal": 120,
+      "name": "Nemcare Heart Institute & Research Centre and Super Specialty Hospital",
+      "city": "Guwahati",
+      "addr": "Gmc Hospital Road, Bhangagarh, Guwahati",
+      "group": "Guwahati (9 Hospitals)",
+      "region": "NER",
+      "state": "Assam"
+    },
+    {
+      "sl": 8,
+      "portal": 124,
       "name": "Apollo Excelcare Hospital",
       "city": "Guwahati",
       "addr": "Nh-37 Highway, Paschim, Near Ganesh Mandir, Boragaon, Guwahati",
-      "group": "Guwahati (7 Hospitals)",
+      "group": "Guwahati (9 Hospitals)",
+      "region": "NER",
+      "state": "Assam"
+    },
+    {
+      "sl": 9,
+      "portal": 131,
+      "name": "M/S Coras Pratiksha Orthopedic Hospital",
+      "city": "Guwahati",
+      "addr": "Pratiksha Hospital Compound, Barbari, Hengrabari, Vip Road, Guwahati – 781036, Assam, India",
+      "group": "Guwahati (9 Hospitals)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 1,
-      "portal": 114,
+      "portal": 116,
       "name": "Shija Hospital & Research Institute",
       "city": "Imphal",
       "addr": "Langol Lamphelpat, Imphal",
@@ -3621,7 +3713,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 127,
+      "portal": 130,
       "name": "G.D. Hospital & Research Centre",
       "city": "Nagaon",
       "addr": "Nh-37, Khutikatia, Haibargaon, Nagaon, Assam - 782002",
@@ -3631,7 +3723,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 125,
+      "portal": 128,
       "name": "M/S Niba Hospital",
       "city": "Naharlugun",
       "addr": "Pappunallah, Naharlugun, Arunachal Pradesh-791110, India",
@@ -3641,17 +3733,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 124,
+      "portal": 127,
       "name": "Lower Assam Hospital & Research Centre",
       "city": "North Bongaigaon",
-      "addr": "Bongaigaon Chapaguri Road,\u00a0North Bongaigaon, Assam-783380",
+      "addr": "Bongaigaon Chapaguri Road, North Bongaigaon, Assam-783380",
       "group": "North Bongaigaon (1 Hospital)",
       "region": "NER",
       "state": "Assam"
     },
     {
       "sl": 1,
-      "portal": 108,
+      "portal": 110,
       "name": "Woodland Hospital",
       "city": "Shillong",
       "addr": "Dhankheti, Shillong",
@@ -3661,7 +3753,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 120,
+      "portal": 123,
       "name": "Supercare Hospital",
       "city": "Shillong",
       "addr": "Sawlad, Demthring, East Khasi Hills, Shillong",
@@ -3671,7 +3763,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 113,
+      "portal": 115,
       "name": "Valley Hospital & Research Centre",
       "city": "Silchar",
       "addr": "Meherpur, Silchar",
@@ -3681,7 +3773,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 115,
+      "portal": 117,
       "name": "Green Heals Hospital Pvt Ltd.",
       "city": "Silchar",
       "addr": "Beltala Meherpur, Silchar",
@@ -3691,7 +3783,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 122,
+      "portal": 125,
       "name": "Tezpur Institute of Medical Sciences Pvt Ltd",
       "city": "Tezpur",
       "addr": "Mission Chariali, Deurigaon, Tezpur, Distt: Sonitpur, Assam",
@@ -3701,7 +3793,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 118,
+      "portal": 121,
       "name": "Ils Hospital",
       "city": "Tripura West",
       "addr": "Capital Complex Extension, Po New Secretariat, Agartala, Tripura West",
@@ -3711,7 +3803,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 418,
+      "portal": 426,
       "name": "Medicover Hospital",
       "city": "Aurangabad",
       "addr": "Near Chistiya Police Chowk, N-6 Cidco Aurangabad",
@@ -3720,8 +3812,18 @@ const COMPENDIUM_DATA = {
       "state": "Maharashtra"
     },
     {
+      "sl": 2,
+      "portal": 427,
+      "name": "United Ciigma Institute of Medical Science Pvt. Ltd",
+      "city": "Aurangabad",
+      "addr": "Shahanoorwadi, Darga Road, Aurangabad",
+      "group": "Aurangabad (2 Hospitals)",
+      "region": "WR-I",
+      "state": "Maharashtra"
+    },
+    {
       "sl": 1,
-      "portal": 399,
+      "portal": 406,
       "name": "Chandulal Chandrakar Memorial Hospital",
       "city": "Bhilai",
       "addr": "Nehru Nagar Chowk, Ge Road, Bhilai",
@@ -3731,7 +3833,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 417,
+      "portal": 425,
       "name": "Hi-Tek Super Speciality Hospital",
       "city": "Bhilai",
       "addr": "Junwani Road, Near Surya Ti Mall, Smriti Nagar, Bhilai",
@@ -3741,7 +3843,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 420,
+      "portal": 430,
       "name": "Aarogyam Superspeciality Hospital",
       "city": "Bhilai",
       "addr": "Nh53, Opp, Toyota Showroom, Durg Bypassroad, Kadambari Nagar, Bhilai Durg, Chattishgarh",
@@ -3751,7 +3853,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 413,
+      "portal": 420,
       "name": "Apollo Hospitals",
       "city": "Bilaspur",
       "addr": "Rajkishor Nagar, Bilaspur",
@@ -3761,7 +3863,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 422,
+      "portal": 432,
       "name": "Elite (Arpa) Medcity Hospital & Research Institute",
       "city": "Bilaspur",
       "addr": "Vyapar Vihar Rd, Talapara, Bilaspur, Chhattisgarh 495001",
@@ -3771,7 +3873,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 395,
+      "portal": 402,
       "name": "Forties Hospital",
       "city": "Kalyan",
       "addr": "Bail Bazar, Kalyan",
@@ -3781,17 +3883,17 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 393,
+      "portal": 400,
       "name": "Aster Aadhar Hospital (Prerana Hospital Ltd)",
       "city": "Kolhapur",
-      "addr": "R S No 628 , \u2018b\u2019 Ward, Near Shastri Nagar, Kolhapur",
+      "addr": "R S No 628 , ‘b’ Ward, Near Shastri Nagar, Kolhapur",
       "group": "Kolhapur (1 Hospital)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 1,
-      "portal": 416,
+      "portal": 424,
       "name": "Shetye Vision Hospital Pvt. Ltd.",
       "city": "Mapusa",
       "addr": "Duler Ground Rd, Karaswada, Mapusa, Goa",
@@ -3801,177 +3903,197 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 403,
+      "portal": 410,
       "name": "Dr. Balabhai Nanavati Hospital",
       "city": "Mumbai",
       "addr": "S.V. Road, Vileparle, West- Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 2,
-      "portal": 404,
+      "portal": 411,
       "name": "Holy Spirit Hospital",
       "city": "Mumbai",
       "addr": "Mahakali Caves Rd., Andheri East, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 3,
-      "portal": 405,
+      "portal": 412,
       "name": "P.D. Hinduja Hospital",
       "city": "Mumbai",
       "addr": "Veer Savarkar Marg, Mahim West, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 4,
-      "portal": 406,
+      "portal": 413,
       "name": "L.H. Hiranandani, Hospital",
       "city": "Mumbai",
       "addr": "Hiranandani Garden, Powai, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 5,
-      "portal": 407,
+      "portal": 414,
       "name": "Fortis Hospital Ltd",
       "city": "Mumbai",
       "addr": "Mulund Goregaon, Link Road, Bhandup, West, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 6,
-      "portal": 408,
+      "portal": 415,
       "name": "Kokilaben Dhirubhai Ambani Hospital",
       "city": "Mumbai",
       "addr": "Four Bungalows, Andheri West, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 7,
-      "portal": 409,
+      "portal": 416,
       "name": "Tata Memorial, Hospital",
       "city": "Mumbai",
       "addr": "Dr.Earnest Borges, Marg, Parel, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 8,
-      "portal": 410,
+      "portal": 417,
       "name": "Jaslok Hospital and Research Centre",
       "city": "Mumbai",
       "addr": "15, Pedder Rd, It Colony, Tardeo, Mumbai",
-      "group": "Mumbai (9 Hospitals)",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 9,
-      "portal": 425,
+      "portal": 435,
       "name": "Sir H. N. Reliance Foundation Hospital and Research Centre",
       "city": "Mumbai",
-      "addr": "Girgaum, Mumbai \u2013 400004, Maharashtra",
-      "group": "Mumbai (9 Hospitals)",
+      "addr": "Girgaum, Mumbai – 400004, Maharashtra",
+      "group": "Mumbai (10 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
+      "sl": 10,
+      "portal": 455,
+      "name": "Lilavati Hospital and Research Centre",
+      "city": "Mumbai",
+      "addr": "A-791, Bandra Reclamation, Bandra(W) Mumbai",
+      "group": "Mumbai (10 Hospitals)",
+      "region": "WR-II",
+      "state": "Maharashtra"
+    },
+    {
       "sl": 1,
-      "portal": 390,
+      "portal": 397,
       "name": "Wockhardt Superspeciality Hospital",
       "city": "Nagpur",
       "addr": "1643, North Ambazari Road, Nagpur",
-      "group": "Nagpur (8 Hospitals)",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 2,
-      "portal": 391,
+      "portal": 398,
       "name": "Orange City Hospital & Research Institute",
       "city": "Nagpur",
       "addr": "19, Khamla Road Veer Sawarkar Square Opposite to Jupiter College, Nagpur",
-      "group": "Nagpur (8 Hospitals)",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 3,
-      "portal": 392,
+      "portal": 399,
       "name": "Evista Eye Care Centre",
       "city": "Nagpur",
       "addr": "14, 1, W Park Rd, Dhantoli, Nagpur",
-      "group": "Nagpur (8 Hospitals)",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 4,
-      "portal": 414,
-      "name": "Kims Kingsway Hospital (a Unit of Spanv Medisearch Lifesciences Pvt. Ltd.)",
+      "portal": 421,
+      "name": "Hcg Nchri Cancer Centre",
       "city": "Nagpur",
-      "addr": "44, Parwana Bhawan, Kingsway, Nagpur - 440001, Maharashtra",
-      "group": "Nagpur (8 Hospitals)",
+      "addr": "Khasra No. 50, 51, Mouja Wanjri, Bande Nawaz Nagar, Near Automotive Square, Kalamna Ring Road, Nagpur-440026",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 5,
-      "portal": 415,
-      "name": "Platina Heart Hospital",
+      "portal": 422,
+      "name": "Kims Kingsway Hospital (a Unit of Spanv Medisearch Lifesciences Pvt. Ltd.)",
       "city": "Nagpur",
-      "addr": "Dhanashree Commercial Complex, Near Hotel Hardeo, Sitabuldi, Nagpur - 440012",
-      "group": "Nagpur (8 Hospitals)",
+      "addr": "44, Parwana Bhawan, Kingsway, Nagpur - 440001, Maharashtra",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 6,
       "portal": 423,
-      "name": "Khare Dental & Implant Centre",
+      "name": "Platina Heart Hospital",
       "city": "Nagpur",
-      "addr": "289, Prakash Bhawan, Near Coffee House Square, Dharampeth, Nagpur, Maharashtra, 440010",
-      "group": "Nagpur (8 Hospitals)",
+      "addr": "Dhanashree Commercial Complex, Near Hotel Hardeo, Sitabuldi, Nagpur - 440012",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 7,
-      "portal": 424,
-      "name": "Max Super Speciality Hospital",
+      "portal": 433,
+      "name": "Khare Dental & Implant Centre",
       "city": "Nagpur",
-      "addr": "Survey No. 232, House No. 1313, Mankapur Square, Koradi Road, Nagpur - 440030, Maharashtra",
-      "group": "Nagpur (8 Hospitals)",
+      "addr": "289, Prakash Bhawan, Near Coffee House Square, Dharampeth, Nagpur, Maharashtra, 440010",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 8,
-      "portal": 426,
+      "portal": 434,
+      "name": "Max Super Speciality Hospital",
+      "city": "Nagpur",
+      "addr": "Survey No. 232, House No. 1313, Mankapur Square, Koradi Road, Nagpur - 440030, Maharashtra",
+      "group": "Nagpur (9 Hospitals)",
+      "region": "WR-I",
+      "state": "Maharashtra"
+    },
+    {
+      "sl": 9,
+      "portal": 436,
       "name": "Midas Hospital, Nagpur",
       "city": "Nagpur",
       "addr": "(A Unit of Midas Multispeciality Hospital Pvt. Ltd.), 392, Khasra No. 10/3, Village Parsodi, Wardha Road, Nagpur Rural, Nagpur",
-      "group": "Nagpur (8 Hospitals)",
+      "group": "Nagpur (9 Hospitals)",
       "region": "WR-I",
       "state": "Maharashtra"
     },
     {
       "sl": 1,
-      "portal": 394,
+      "portal": 401,
       "name": "Manipal Hospital",
       "city": "Panaji",
       "addr": "Dr. E Borge Road, Dona Paula, Panaji, Goa",
@@ -3981,7 +4103,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 396,
+      "portal": 403,
       "name": "Aditya Birla Memorial Hospital",
       "city": "Pune",
       "addr": "Aditya Birla Hospital Marg, Po Chinchwad, Pune",
@@ -3991,7 +4113,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 397,
+      "portal": 404,
       "name": "Manipal Hospital",
       "city": "Pune",
       "addr": "#22/2a, Near Nyati Empire, Kharadi Bypass Road, Kharadi, Pune",
@@ -4001,7 +4123,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 398,
+      "portal": 405,
       "name": "Jehangir Hospital",
       "city": "Pune",
       "addr": "32, Sassoon Road, Pune",
@@ -4011,7 +4133,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 421,
+      "portal": 431,
       "name": "Lifeline Hospital",
       "city": "Raigad (Panvel)",
       "addr": "Raigad (Panvel), Maharashtra",
@@ -4021,7 +4143,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 400,
+      "portal": 407,
       "name": "Ramkrishna Care Hospitals",
       "city": "Raipur",
       "addr": "Aurobindo Enclave, Pachpedi Naka, Dhamtari Road, Raipur",
@@ -4031,7 +4153,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 401,
+      "portal": 408,
       "name": "Narayana Hrudalaya Mmi Hospital",
       "city": "Raipur",
       "addr": "Dhamtari Road, Lalpur, Raipur",
@@ -4041,7 +4163,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 402,
+      "portal": 409,
       "name": "Mgm Eye Institute",
       "city": "Raipur",
       "addr": "Mgm Eye Institute, 5th Mile Vidhan Sabha Road, Raipur",
@@ -4051,7 +4173,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 411,
+      "portal": 418,
       "name": "Yashodhara Super Speciality Hospital",
       "city": "Solapur",
       "addr": "Sidheshwar Peth, Near Zilla Parishad, Solapur",
@@ -4061,7 +4183,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 412,
+      "portal": 419,
       "name": "Ashwini Sahakari Rugnalay",
       "city": "Solapur",
       "addr": "Sanshodhan Kendra, Survey No. 7107/1, Tank Plot, Solapur",
@@ -4071,7 +4193,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 428,
+      "portal": 438,
       "name": "Apollo Hospitals",
       "city": "Ahmedabad",
       "addr": "Plot No. 1a, Gidc, Bhat, Gandhinagar, Ahmedabad",
@@ -4081,7 +4203,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 439,
+      "portal": 448,
       "name": "Shalby Hospital",
       "city": "Ahmedabad",
       "addr": "Scheme No. 69, Nr. Haridarshan Cross Road, Kathwada Road, Naroda, Ahmedabad",
@@ -4091,7 +4213,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 440,
+      "portal": 449,
       "name": "Zydus Hospital",
       "city": "Ahmedabad",
       "addr": "Zydus Hospitals Road, Nr. Sola Bridge, Sarkhej - Gandhinagar Hwy, Ahmedabad",
@@ -4101,7 +4223,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 443,
+      "portal": 453,
       "name": "Zydus Cancer Center",
       "city": "Ahmedabad",
       "addr": "Zydus Hospitals Road, Thaltej, Ahmedabad",
@@ -4111,7 +4233,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 445,
+      "portal": 456,
       "name": "Shalby Hospital",
       "city": "Ahmedabad",
       "addr": "S.G.Highway, Opp. Karanavati Club, Ramdev Nagar, Ahmedabad, Gujarat",
@@ -4121,7 +4243,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 452,
+      "portal": 462,
       "name": "Krishna Shalby Hospital, Ghuma, Ahmedabad",
       "city": "Ahmedabad",
       "addr": "319, Green City, Bopal-Ghuma Road, Ghuma, Ahmedabad-380058",
@@ -4131,7 +4253,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 434,
+      "portal": 444,
       "name": "Bansal Hospital",
       "city": "Bhopal",
       "addr": "C Sector, Shahpura, Bhopal",
@@ -4141,7 +4263,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 444,
+      "portal": 454,
       "name": "Asg Hospital Pvt. Ltd.",
       "city": "Bhopal",
       "addr": "Mahadev Commercial Complex, Shivaji Nagar, Bhopal",
@@ -4151,7 +4273,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 447,
+      "portal": 458,
       "name": "Apollo Sage Hospital U/O M/S S.R. Associates",
       "city": "Bhopal",
       "addr": "E-8, Arera Colony, Bhopal 462016",
@@ -4161,7 +4283,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 448,
+      "portal": 459,
       "name": "K K Patel Super Speciality Hospital",
       "city": "Bhuj",
       "addr": "Near Kutch University, Mundra Road, Bhuj, Kachchh, Gujarat",
@@ -4171,7 +4293,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 437,
+      "portal": 447,
       "name": "Thunga Hospital",
       "city": "Boisar",
       "addr": "Midc Area, Boisar",
@@ -4181,67 +4303,67 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 435,
+      "portal": 445,
       "name": "Medanta Super Speciality Hospital",
       "city": "Indore",
       "addr": "Plot No:8, Pu 4, Scheme No 54, Vijaynagar Square, Ab Road, Indore",
-      "group": "Indore (3 Hospitals)",
+      "group": "Indore (2 Hospitals)",
       "region": "WR-II",
       "state": "Madhya Pradesh"
     },
     {
       "sl": 2,
-      "portal": 436,
+      "portal": 446,
       "name": "Bombay Hospital",
       "city": "Indore",
       "addr": "Ida Scheme No.94/95, Eastern Ring Road, Tulsi Nagar, Vijay Nagar, Indore",
-      "group": "Indore (3 Hospitals)",
-      "region": "WR-II",
-      "state": "Madhya Pradesh"
-    },
-    {
-      "sl": 3,
-      "portal": 449,
-      "name": "M/S Vishesh Jupiter Hospital (Jupiter Hospital Projects Private Limited)",
-      "city": "Indore",
-      "addr": "Ring Road, Scheme No.94, Sec-1, Gram Chitawad, Teen Imali Square, Indore, Madhya Pradesh-452020",
-      "group": "Indore (3 Hospitals)",
+      "group": "Indore (2 Hospitals)",
       "region": "WR-II",
       "state": "Madhya Pradesh"
     },
     {
       "sl": 1,
-      "portal": 433,
+      "portal": 443,
       "name": "Jabalpur Hospital & Research Center",
       "city": "Jabalpur",
       "addr": "Russel Crossing, Napier Town, Jabalpur",
-      "group": "Jabalpur (2 Hospitals)",
+      "group": "Jabalpur (4 Hospitals)",
       "region": "WR-II",
       "state": "Madhya Pradesh"
     },
     {
       "sl": 2,
       "portal": 450,
+      "name": "Shalby Hospital",
+      "city": "Jabalpur",
+      "addr": "Plot No.5, Street No. 5 , Ahinsa Chowk , Kanchan Vihar, Vijay Nagar, Jabalpur",
+      "group": "Jabalpur (4 Hospitals)",
+      "region": "WR-II",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "sl": 3,
+      "portal": 460,
       "name": "Baderia Metroprime Multi Speciality Hospital",
       "city": "Jabalpur",
       "addr": "Kuchaini Parisar, Damoh Nak, Jabalpur- Mp, 482002",
-      "group": "Jabalpur (2 Hospitals)",
+      "group": "Jabalpur (4 Hospitals)",
+      "region": "WR-II",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "sl": 4,
+      "portal": 463,
+      "name": "Apollo Jbp Hospitals",
+      "city": "Jabalpur",
+      "addr": "Global Institute of Medical Science & Healthcare (Gims) Global Square, Patan Rd, Karmeta, Jabalpur, Gcf Jabalpur, Madhya Pradesh 482002",
+      "group": "Jabalpur (4 Hospitals)",
       "region": "WR-II",
       "state": "Madhya Pradesh"
     },
     {
       "sl": 1,
-      "portal": 438,
-      "name": "Kokilaben Dhirubhai Ambani Hospital",
-      "city": "Mumbai",
-      "addr": "Rao Saheb Achutrao, Patwardhan Marg, Four Bunglows, Andheri West, Mumbai",
-      "group": "Mumbai (2 Hospitals)",
-      "region": "WR-II",
-      "state": "Maharashtra"
-    },
-    {
-      "sl": 1,
-      "portal": 427,
+      "portal": 437,
       "name": "Muljibhai Patel Urological Hospital",
       "city": "Nadiad",
       "addr": "Muljibhai Patel Urological Hospital, Dr. Virendra Desai Road, Nadiad",
@@ -4251,7 +4373,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 451,
+      "portal": 461,
       "name": "Minnerva the Medicity Private Limited",
       "city": "Rewa",
       "addr": "Old Bus Stand, Khanna Tower , Rewa, Madhya Pradesh, India,486001",
@@ -4261,7 +4383,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 432,
+      "portal": 442,
       "name": "Global Sunshine Hospital",
       "city": "Surat",
       "addr": "Dumas Rd, Beside Big Bazar, Piplod, Surat",
@@ -4271,7 +4393,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 441,
+      "portal": 451,
       "name": "M/S Kiran Hospital(Multi Super-Speciality Hospital and Research Centre)",
       "city": "Surat",
       "addr": "Plot No. M-6, T.P Scheme No.3, Gayatri Vehicle Depo Compound, Opposite Nagina Vadi Plot, Katargm Near Surnul Dairy, Surat",
@@ -4281,7 +4403,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 446,
+      "portal": 457,
       "name": "Metas Adventist Hospital",
       "city": "Surat",
       "addr": "Opp: K.P. Commerce College, 24 R K Desai Marg, Ram Nagar, Athwalines, Athwa Gate, Surat",
@@ -4291,7 +4413,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 429,
+      "portal": 439,
       "name": "Global Sunshine Hospital",
       "city": "Vadodara",
       "addr": "4, Manjalpur Road, Near Shreyas Vidhyalaya, Nalini House, Manjalpur, Vadodara",
@@ -4301,7 +4423,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 430,
+      "portal": 440,
       "name": "Sterling Hospital",
       "city": "Vadodara",
       "addr": "Race Course Road, Opposite Inox Cinema, Circle West, Hari Nagar, Abhishek Colony, Vadiwadi, Vadodara",
@@ -4311,7 +4433,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 431,
+      "portal": 441,
       "name": "Bhailal Amin General Hospital",
       "city": "Vadodara",
       "addr": "Bhailal Amin Marg, Opp. Alembic Post Office, Vadodara",
@@ -4321,7 +4443,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 442,
+      "portal": 452,
       "name": "M/S Zydus Hospitals and Health Care Research Pvt. Ltd.",
       "city": "Vadodara",
       "addr": "Near Akshar Chowk, Old Padra Road, Vadodara",
@@ -4331,7 +4453,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 279,
+      "portal": 281,
       "name": "Kims-Saveera Hospitals",
       "city": "Anantapur",
       "addr": "1-1348, Srinagar Colony, Anantapur",
@@ -4341,7 +4463,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 303,
+      "portal": 302,
       "name": "M/S Medicover Hospital, Warangal (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Hanamkonda",
       "addr": "Nexa Service Center, Opp Hunter Rd, Rahmath Nagar, Shyampet, Hanamkonda, Telangana 506001",
@@ -4351,221 +4473,221 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 240,
+      "portal": 242,
       "name": "Omega Hospitals",
       "city": "Hyderabad",
       "addr": "Mla Colony Main Road, Road No.12, Banjara Hills, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 2,
-      "portal": 246,
+      "portal": 248,
       "name": "Care Hospitals",
       "city": "Hyderabad",
       "addr": "Banjara Hills, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 3,
-      "portal": 247,
+      "portal": 249,
       "name": "Care Hospitals",
       "city": "Hyderabad",
       "addr": "Musheerabad, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 4,
-      "portal": 248,
+      "portal": 250,
       "name": "Care Hospitals",
       "city": "Hyderabad",
       "addr": "Nampally, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 5,
-      "portal": 249,
+      "portal": 251,
       "name": "Care Hospitals",
       "city": "Hyderabad",
       "addr": "Hitech City, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 6,
-      "portal": 251,
+      "portal": 253,
       "name": "Asian Institute of Gastronterology",
       "city": "Hyderabad",
       "addr": "6-3-661, Somajiguda, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 7,
-      "portal": 252,
+      "portal": 254,
       "name": "Kamineni Hospitals",
       "city": "Hyderabad",
       "addr": "L B Nagar, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 8,
-      "portal": 253,
+      "portal": 255,
       "name": "Yashoda Hospitals",
       "city": "Hyderabad",
       "addr": "Rajbhavan Road, Somajiguda, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 9,
-      "portal": 255,
+      "portal": 257,
       "name": "Yashoda Hospitals",
       "city": "Hyderabad",
       "addr": "Jamal Colony, Malakpet, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 10,
-      "portal": 256,
+      "portal": 258,
       "name": "Apollo Hospitals",
       "city": "Hyderabad",
       "addr": "Jubilee Hills, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 11,
-      "portal": 258,
+      "portal": 260,
       "name": "Continental Hospitals",
       "city": "Hyderabad",
       "addr": "Plot No.3, Road No.2, It & Financial District, Nanakramguda, Gachibowli, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 12,
-      "portal": 264,
+      "portal": 266,
       "name": "Basavatarakam Indo American Cancer Hospitals & Research Institute",
       "city": "Hyderabad",
       "addr": "Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 13,
-      "portal": 265,
+      "portal": 267,
       "name": "Dr. Agarwal's Health Care Ltd",
       "city": "Hyderabad",
       "addr": "Hans. No. 222 Part, Miyapur Alwin Cross Roads, Plot No. 11, Miyapur Main Rd, Hafeezpet, Madeenaguda",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 14,
-      "portal": 266,
+      "portal": 268,
       "name": "Dr. Agarwal's Health Care Ltd",
       "city": "Hyderabad",
       "addr": "Hanuman Towers, No. 9-71-214/1, 215, 217, Maruthi Nagar Santhosh Nagar Main Road Near Yadagiri Theater, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 15,
-      "portal": 267,
+      "portal": 269,
       "name": "Dr. Agarwal's Health Care Ltd",
       "city": "Hyderabad",
       "addr": "Chikoti Green Building, 16-11-477/7 to 26 Gaddiannaram , Dilsukhnagar, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 16,
-      "portal": 268,
+      "portal": 270,
       "name": "Apollo Hospitals",
       "city": "Hyderabad",
       "addr": "Dmrl Cross Rd, Kanchan Bagh, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 17,
-      "portal": 270,
+      "portal": 272,
       "name": "Apollo Hospitals",
       "city": "Hyderabad",
       "addr": "Near, Plot No. 3-5-836 to 838, Hyderguda-Basheerbagh Rd, Old Mla Quarters, King Koti, Hyderguda",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 18,
-      "portal": 274,
+      "portal": 276,
       "name": "Asian Institute of Gastronterology",
       "city": "Hyderabad",
       "addr": "Gachibowli, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 19,
-      "portal": 277,
+      "portal": 279,
       "name": "Dr. Agarwals Eye Hospital",
       "city": "Hyderabad",
       "addr": "6-3-712/80, Datla Pride, Panjagutta Officers Colony, Near Panjagutta Metro Station, Metro Pillar No.29, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 20,
-      "portal": 278,
+      "portal": 280,
       "name": "Yashoda Hospitals, Hi-Tech City Branch",
       "city": "Hyderabad",
       "addr": "Kothaguda, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 21,
-      "portal": 282,
-      "name": "Lv Prasad Eye Institute",
+      "portal": 284,
+      "name": "Omega Hospitals",
       "city": "Hyderabad",
-      "addr": "Kallam Anji Reddy Campus, Lv Prasad Marg, Opp Pvr, Park View Enclave, Banjara Hills, Hyderabad",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Sy No 18p, Gachibowli, Block 2, Seven Hill Colony Road No 1, Hyderabad, Telangana 500032",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 22,
       "portal": 285,
-      "name": "Omega Hospitals",
+      "name": "Dr Agarwal Health Care Ltd",
       "city": "Hyderabad",
-      "addr": "Sy No 18p, Gachibowli, Block 2, Seven Hill Colony Road No 1, Hyderabad, Telangana 500032",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "H.No 3-6-262, Old Mla Hostel Road, Himayat Nagar, Next to Ratnadeep Super Market, Hyderabad, Telangana 500029.",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
@@ -4574,104 +4696,124 @@ const COMPENDIUM_DATA = {
       "portal": 286,
       "name": "Dr Agarwal Health Care Ltd",
       "city": "Hyderabad",
-      "addr": "H.No 3-6-262, Old Mla Hostel Road, Himayat Nagar, Next to Ratnadeep Super Market, Hyderabad, Telangana 500029.",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Mumtaz Complex, Mehdipatnam, Rethibowli Junction, Hyderabad, Telangana 500028.",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 24,
       "portal": 287,
-      "name": "Dr Agarwal Health Care Ltd",
+      "name": "Rainbow Childrens Medicare Limited,Road No:22 Branch",
       "city": "Hyderabad",
-      "addr": "Mumtaz Complex, Mehdipatnam, Rethibowli Junction, Hyderabad, Telangana 500028.",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "8-2-120/120/103/1, Survey No.403, Road No.22, Banjara Hills, Hyderabd- 500034",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 25,
       "portal": 288,
-      "name": "Rainbow Childrens Medicare Limited,Road No:22 Branch",
+      "name": "Rainbow Childrens Medicare Limited,Road No:10 Branch",
       "city": "Hyderabad",
-      "addr": "8-2-120/120/103/1, Survey No.403, Road No.22, Banjara Hills, Hyderabd- 500034",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Plot No.22, Road-10, Banjara Hills, Hyderabad-500034",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 26,
       "portal": 289,
-      "name": "Rainbow Childrens Medicare Limited,Road No:10 Branch",
+      "name": "Rainbow Childrens Medicare Limited,Hydernagar Branch",
       "city": "Hyderabad",
-      "addr": "Plot No.22, Road-10, Banjara Hills, Hyderabad-500034",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Plot.No.1-2-20, Survey No.141,Hydernagar, Kukatpally, Hyderabad-500071",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 27,
       "portal": 290,
-      "name": "Rainbow Childrens Medicare Limited,Hydernagar Branch",
+      "name": "Rainbow Childrens Medicare Limited,Kondapur Branch",
       "city": "Hyderabad",
-      "addr": "Plot.No.1-2-20, Survey No.141,Hydernagar, Kukatpally, Hyderabad-500071",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Plot No.32 & 33, Opp: White Fields, Kondapur, Hyderabad-500084",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 28,
-      "portal": 291,
-      "name": "Rainbow Childrens Medicare Limited,Kondapur Branch",
+      "portal": 292,
+      "name": "Rainbow Childrens Medicare Limited,Lb Nagar Branch",
       "city": "Hyderabad",
-      "addr": "Plot No.32 & 33, Opp: White Fields, Kondapur, Hyderabad-500084",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Plot .No.73/C & 73/D, Survey No.52, Saraswathinagar Colony, Mansoorabad Village, Lb Nagar, Hyderabad-500074",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 29,
       "portal": 293,
-      "name": "Rainbow Childrens Medicare Limited,Lb Nagar Branch",
+      "name": "Rainbow Childrens Medicare Limited,Himayat Nagar Branch",
       "city": "Hyderabad",
-      "addr": "Plot .No.73/C & 73/D, Survey No.52, Saraswathinagar Colony, Mansoorabad Village, Lb Nagar, Hyderabad-500074",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "3-6-234, Himayatnagar,Hyderabad-500029",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 30,
-      "portal": 294,
-      "name": "Rainbow Childrens Medicare Limited,Himayat Nagar Branch",
+      "portal": 300,
+      "name": "M/S Medicover Hospital, Madhapur (Incl. Women & Child Care Unit, Hi-Tech City) (a Unit of Sahruday",
       "city": "Hyderabad",
-      "addr": "3-6-234, Himayatnagar,Hyderabad-500029",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Behind Cyber Towers, in the Lane of Ibis Hotels, Huda Techno Enclave, Hitec City, Hyderabad, Telangana 500082",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 31,
       "portal": 301,
-      "name": "M/S Medicover Hospital, Madhapur (Incl. Women & Child Care Unit, Hi-Tech City) (a Unit of Sahruday",
+      "name": "M/S Medicover Hospital, Chandanagar (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Hyderabad",
-      "addr": "Behind Cyber Towers, in the Lane of Ibis Hotels, Huda Techno Enclave, Hitec City, Hyderabad, Telangana 500082",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "Door No 22, Opposite Gandemma Temple, Near Bhel Circle Road, Chanda Nagar, Ramachandrapuram (Bhel Township), Hyderabad, Telangana 502032",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 32,
-      "portal": 302,
-      "name": "M/S Medicover Hospital, Chandanagar (a Unit of Sahrudaya Health Care Pvt.Ltd)",
+      "portal": 308,
+      "name": "M/S Sri Sri Holistic Hospitals, Nizampet",
       "city": "Hyderabad",
-      "addr": "Door No 22, Opposite Gandemma Temple, Near Bhel Circle Road, Chanda Nagar, Ramachandrapuram (Bhel Township), Hyderabad, Telangana 502032",
-      "group": "Hyderabad (32 Hospitals)",
+      "addr": "1-2, 49, 13b, Nizampet Rd, Survey 37, Nagarjuna Homes, Nizampet, Hyderabad, Telangana 500090",
+      "group": "Hyderabad (34 Hospitals)",
+      "region": "SR-I",
+      "state": "Telangana"
+    },
+    {
+      "sl": 33,
+      "portal": 309,
+      "name": "M/S Sri Sri Holistic Hospital, Kukatpally",
+      "city": "Hyderabad",
+      "addr": "Mig 113 & 114, Road No. 1, Kphb Colony, Kukatpally, Hyderabad, Telangana – 500072",
+      "group": "Hyderabad (34 Hospitals)",
+      "region": "SR-I",
+      "state": "Telangana"
+    },
+    {
+      "sl": 34,
+      "portal": 310,
+      "name": "M/S Sri Sri Holistic Hospital, Kondapur",
+      "city": "Hyderabad",
+      "addr": "Kalajyothi Rd, Next to Ryan International School, Masjid Banda, Sai Pruthvi Enclave, Kondapur, Telangana 500084",
+      "group": "Hyderabad (34 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 1,
-      "portal": 275,
+      "portal": 277,
       "name": "Apollo Hospitals",
       "city": "Kakinada",
       "addr": "13-1-13, Samudra Healthcare Enterprises Ltd, Suryarao Peta, Main Road, Kakinada",
@@ -4681,7 +4823,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 305,
+      "portal": 304,
       "name": "M/S Medicover Hospital, Kakinada (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Kakinada",
       "addr": "Adb Rd, Near Achampet Junction, Kakinada, Andhra Pradesh 533005",
@@ -4691,7 +4833,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 262,
+      "portal": 264,
       "name": "Gouri Gopal Hospital",
       "city": "Kurnool",
       "addr": "Knl Camp B, Kurnool",
@@ -4701,7 +4843,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 271,
+      "portal": 273,
       "name": "Kims Hospital",
       "city": "Kurnool",
       "addr": "69/213- K-9, Joharpuram Road, Joharpuram, Kurnool",
@@ -4711,7 +4853,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 306,
+      "portal": 305,
       "name": "M/S Medicover Hospital, Kurnool (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Kurnool",
       "addr": "D.No: 51/1e2, 51/1e3, 51/1e4, Near Rtc Bus Stand, Kurnool, Andhra Pradesh 518003",
@@ -4721,7 +4863,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 243,
+      "portal": 245,
       "name": "Kims",
       "city": "Nellore",
       "addr": "Dargamitta, Nellore",
@@ -4731,7 +4873,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 259,
+      "portal": 261,
       "name": "Apollo Superspeciality Hospital",
       "city": "Nellore",
       "addr": "Muthukur Road, Park Avenue Aea, Nellore",
@@ -4741,7 +4883,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 307,
+      "portal": 306,
       "name": "M/S Medicover Hospital, Nellore (a Unit of Abhayanjaneya Health Care Pvt.Ltd)",
       "city": "Nellore",
       "addr": "Nh-5, Chinthareddypalem Cross Road, Alahari Nagar, Chintareddy Palem, Nellore, Andhra Pradesh 524002",
@@ -4751,7 +4893,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 261,
+      "portal": 263,
       "name": "Kims(Bolineni) Hospitals",
       "city": "Rajahmundry",
       "addr": "Rahjamundry",
@@ -4761,7 +4903,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 295,
+      "portal": 294,
       "name": "Rainbow Childrens Medicare Limited,Ranga Reddy Branch",
       "city": "Ranga Reddy",
       "addr": "Survey No.74, Nanakramguda Villageserilingampally(M)Ranga Reddy District",
@@ -4771,7 +4913,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 241,
+      "portal": 243,
       "name": "Dr. Agarwal's Health Care Ltd",
       "city": "Secunderabad",
       "addr": "4th Floor, Mararani Sensation, 8-1-386&487, R P Road, Secunderabad",
@@ -4781,7 +4923,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 2,
-      "portal": 245,
+      "portal": 247,
       "name": "Kims Sunshine Hospitals",
       "city": "Secunderabad",
       "addr": "Pg Road, Paradise, Secunderabad",
@@ -4791,7 +4933,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 3,
-      "portal": 254,
+      "portal": 256,
       "name": "Yashoda Hospitals",
       "city": "Secunderabad",
       "addr": "Sp Road, Secuerabad",
@@ -4801,7 +4943,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 4,
-      "portal": 257,
+      "portal": 259,
       "name": "Kims Hospitals",
       "city": "Secunderabad",
       "addr": "Minister Road, Secunderabad",
@@ -4811,7 +4953,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 5,
-      "portal": 269,
+      "portal": 271,
       "name": "Apollo Hospitals",
       "city": "Secunderabad",
       "addr": "Pollicetty Towers, St. John's Road, Beside Keyes High School, Secunderabad",
@@ -4821,7 +4963,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 6,
-      "portal": 292,
+      "portal": 291,
       "name": "Rainbow Childrens Medicare Limited,Secunderabad Branch",
       "city": "Secunderabad",
       "addr": "Opp: New Karkhana Police Station,H.No.3-7-222 & 3-7-223, Sy No. 51to 54,Kharkahna Main Road, Kakaguda, Secunderabad-500009",
@@ -4831,7 +4973,7 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 7,
-      "portal": 300,
+      "portal": 299,
       "name": "M/S Medicover Hospitals, Secunderabad (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Secunderabad",
       "addr": "9, Sarojini Devi Rd, Regimental Bazaar, Shivaji Nagar, Hyderabad, Secunderabad, Telangana 500003",
@@ -4841,8 +4983,8 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 299,
-      "name": "M/S Kims Sai Seshadri Hospital, Srikakulam\u00a0(a Unit of Arunodaya Hospitals Pvt Ltd)",
+      "portal": 298,
+      "name": "M/S Kims Sai Seshadri Hospital, Srikakulam (a Unit of Arunodaya Hospitals Pvt Ltd)",
       "city": "Srikakulam",
       "addr": "P.N.Colony Junction, Near Datta Temple, New Bridge Road, Srikakulam - 532005, Andhra Pradesh, India",
       "group": "Srikakulam (1 Hospital)",
@@ -4851,157 +4993,137 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 260,
+      "portal": 262,
       "name": "Dr. Ramesh Cardiac and Multispeciality Hospital",
       "city": "Vijayawada",
       "addr": "Ring Road, Vijayawada",
-      "group": "Vijayawada (5 Hospitals)",
+      "group": "Vijayawada (4 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 2,
-      "portal": 276,
+      "portal": 278,
       "name": "Ayush Nri Lepl Health Care Pvt Ltd",
       "city": "Vijayawada",
       "addr": "Door No.48-13-3 & 3a, Opp Sidhartha Medical College, Near Ntr Health University, Currency Nagar, 1st Lane, Vijayawada",
-      "group": "Vijayawada (5 Hospitals)",
+      "group": "Vijayawada (4 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 3,
-      "portal": 281,
+      "portal": 283,
       "name": "Manipal Hospitals",
       "city": "Vijayawada",
       "addr": "12-570, Kanakadurga Varadhi, Tadepalle, Vijayawada",
-      "group": "Vijayawada (5 Hospitals)",
+      "group": "Vijayawada (4 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 4,
-      "portal": 283,
-      "name": "Lv Prasad Eye Institute",
-      "city": "Vijayawada",
-      "addr": "Kode Venkatadri Chowdary Campus, Penamaluru Road, Tadigadapa, Vijayawada",
-      "group": "Vijayawada (5 Hospitals)",
-      "region": "SR-I",
-      "state": "Andhra Pradesh"
-    },
-    {
-      "sl": 5,
-      "portal": 297,
+      "portal": 296,
       "name": "Rainbow Childrens Medicare Limited,Vijayawada Branch",
       "city": "Vijayawada",
       "addr": "48-10-12/2a, Service Road,Beside Aahaar Food Court,Currency Nagar, Vijayawada, Andhra Pradesh-520008",
-      "group": "Vijayawada (5 Hospitals)",
+      "group": "Vijayawada (4 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 1,
-      "portal": 242,
+      "portal": 244,
       "name": "Apollo Hospitals",
       "city": "Visakhapatnam",
       "addr": "Health City, Arileva, Chinagadhilli, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 2,
-      "portal": 244,
+      "portal": 246,
       "name": "Seven Hills Health Care Pvt Ltd",
       "city": "Visakhapatnam",
       "addr": "11-4-4/a, Rockdale Layout, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 3,
-      "portal": 250,
+      "portal": 252,
       "name": "Care Hospitals",
       "city": "Visakhapatnam",
       "addr": "Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 4,
-      "portal": 263,
+      "portal": 265,
       "name": "Dr. Agarwal's Health Care Ltd",
       "city": "Visakhapatnam",
       "addr": "49 Naga Chambers 12-1-16 S. No. 1051, Division, No. 19, Waltair Main Rd, Near Green Park Hotel, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 5,
-      "portal": 273,
+      "portal": 275,
       "name": "Apollo Hospitals",
       "city": "Visakhapatnam",
       "addr": "Ramnagar, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 6,
-      "portal": 280,
+      "portal": 282,
       "name": "Kims Icon Hospitals",
       "city": "Visakhapatnam",
       "addr": "32-11-02, Sheela Nagar, Bhpv Post, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 7,
-      "portal": 284,
-      "name": "Lv Prasad Eye Institute",
+      "portal": 295,
+      "name": "Rainbow Childrens Medicare Limited,Visakhapatnam Branch",
       "city": "Visakhapatnam",
-      "addr": "Gmr Varalakshmi Campus, 11-113/1, Hanumanthavaka Junction, Visakhapatnam",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "addr": "Plot No.15a, Survey No.21 & 27, Health City, Chinnagadilli, Visakhapatnam-530040",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 8,
-      "portal": 296,
-      "name": "Rainbow Childrens Medicare Limited,Visakhapatnam Branch",
+      "portal": 297,
+      "name": "Mgm Seven Hills Hospitals, Visakhapatnam (a Unit of Mgm Health Care Private Limited)",
       "city": "Visakhapatnam",
-      "addr": "Plot No.15a, Survey No.21 & 27, Health City, Chinnagadilli, Visakhapatnam-530040",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "addr": "D. No. 11-4-4/a, Rockdale Layout, Waltair Main Road, Ram Nagar, Visakhapatnam, Andhra Pradesh, 530002",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 9,
-      "portal": 298,
-      "name": "Mgm Seven Hills Hospitals, Visakhapatnam (a Unit of Mgm Health Care Private Limited)",
-      "city": "Visakhapatnam",
-      "addr": "D. No. 11-4-4/a, Rockdale Layout, Waltair Main Road, Ram Nagar, Visakhapatnam, Andhra Pradesh, 530002",
-      "group": "Visakhapatnam (10 Hospitals)",
-      "region": "SR-I",
-      "state": "Andhra Pradesh"
-    },
-    {
-      "sl": 10,
-      "portal": 304,
+      "portal": 303,
       "name": "M/S Medicover Hospital, Visakhapatnam (a Unit of Sahrudaya Health Care Pvt.Ltd)",
       "city": "Visakhapatnam",
       "addr": "Door No- 1-1-83, New Venkojipalem Mvp Sector 6 Nh16, Near Hp Petrol Bunk, Visakhapatnam, Andhra Pradesh 530022",
-      "group": "Visakhapatnam (10 Hospitals)",
+      "group": "Visakhapatnam (9 Hospitals)",
       "region": "SR-I",
       "state": "Andhra Pradesh"
     },
     {
       "sl": 1,
-      "portal": 308,
+      "portal": 307,
       "name": "M/S Medicover Hospital, Vizianagaram (a Unit of Sahrudaya Health Care (Vizianagaram) Pvt.Ltd)",
       "city": "Vizianagaram",
       "addr": "Prs Complex, Tirumala Hospitals Road, Near R.T.C. Complex, Vizianagaram, Andhra Pradesh 535003",
@@ -5011,17 +5133,27 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 272,
+      "portal": 274,
       "name": "Rohini Superspeciality Hospital",
       "city": "Warangal",
       "addr": "Subedari, Hanamkonda, Warangal",
-      "group": "Warangal (1 Hospital)",
+      "group": "Warangal (2 Hospitals)",
+      "region": "SR-I",
+      "state": "Telangana"
+    },
+    {
+      "sl": 2,
+      "portal": 313,
+      "name": "M/S Ajara Health Care & Research Centre Pvt. Ltd., Warangal",
+      "city": "Warangal",
+      "addr": "Ajara Cross Roads, Mulugu Road, Hanamkonda, Telangana State, 506007",
+      "group": "Warangal (2 Hospitals)",
       "region": "SR-I",
       "state": "Telangana"
     },
     {
       "sl": 1,
-      "portal": 202,
+      "portal": 205,
       "name": "Aadhar Health Institute",
       "city": "Hisar",
       "addr": "Tosham Road, Near South Bypass Crossing, Hisar",
@@ -5031,13 +5163,73 @@ const COMPENDIUM_DATA = {
     },
     {
       "sl": 1,
-      "portal": 419,
+      "portal": 429,
       "name": "Apollo Hospitals",
       "city": "Navi Mumbai",
       "addr": "Plot # 13, off Uran Road, Parsik Hill Rd, Sector 23, Cbd Belapur, Navi Mumbai",
       "group": "Navi Mumbai (1 Hospital)",
       "region": "WR-I",
       "state": "Maharashtra"
+    },
+    {
+      "sl": 1,
+      "portal": 311,
+      "name": "M/S Sri Sri Holistic Hospital, Kadapa",
+      "city": "Kadapa",
+      "addr": "Beside District Police Office Main Gate, Christian Line, Maria Puram, Kadapa, Andhra Pradesh-516001",
+      "group": "Kadapa (1 Hospital)",
+      "region": "SR-I",
+      "state": "Andhra Pradesh"
+    },
+    {
+      "sl": 1,
+      "portal": 312,
+      "name": "M/S Sri Sri Holistic Hospital, Proddatur",
+      "city": "Proddatur",
+      "addr": "H No. 10-236, Gandhi Road, Near Petrol Bunk, Proddutur, Kadapa, Andhra Pradesh 516360",
+      "group": "Proddatur (1 Hospital)",
+      "region": "SR-I",
+      "state": "Andhra Pradesh"
+    },
+    {
+      "sl": 1,
+      "portal": 314,
+      "name": "M/S Arogya Hospitals, Nizampet",
+      "city": "Khammam",
+      "addr": "8-2-32, Wyra Rd, Ramachandra Nagar Colony, Nizampet Khammam, Telangana 507001",
+      "group": "Khammam (1 Hospital)",
+      "region": "SR-I",
+      "state": "Telangana"
+    },
+    {
+      "sl": 1,
+      "portal": 315,
+      "name": "M/S Apollo Hospitals, Karimnagar",
+      "city": "Karimnagar",
+      "addr": "Railway Station Road, Road No. 2, Karimnagar, Telangana - 505001/505002",
+      "group": "Karimnagar (1 Hospital)",
+      "region": "SR-I",
+      "state": "Telangana"
+    },
+    {
+      "sl": 1,
+      "portal": 428,
+      "name": "Fortis O P Jindal Hospital & Research Centre",
+      "city": "Raigarh",
+      "addr": "Kharsia Road, Raigarh",
+      "group": "Raigarh (1 Hospital)",
+      "region": "WR-I",
+      "state": "Chhattisgarh"
+    },
+    {
+      "sl": 1,
+      "portal": 464,
+      "name": "M/S Rjn Apollo Spectra Hospitals",
+      "city": "Gwalior",
+      "addr": "18, Vikas Nagar, Near Sai Baba Mandir, Gwalior-474002",
+      "group": "Gwalior (1 Hospital)",
+      "region": "WR-II",
+      "state": "Madhya Pradesh"
     }
   ],
   "labs": [
@@ -5068,7 +5260,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 4,
       "city": "Bangalore",
-      "addr": "197/a, Ground Floor, Double Road, Opp. Hdfc Bank Lane, Cmh Road, Indiranagar, Bangalore \u2013560080, Karnataka",
+      "addr": "197/a, Ground Floor, Double Road, Opp. Hdfc Bank Lane, Cmh Road, Indiranagar, Bangalore –560080, Karnataka",
       "group": "Bangalore (15 Centres)",
       "region": "SR2",
       "state": "Karnataka"
@@ -5092,7 +5284,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 7,
       "city": "Bangalore",
-      "addr": "Ground Floor, Site No.3, 1st Phase, 2nd Stage,Oppo. Ias Colony Ground, Btm Layout,Bengaluru \u2013 560 068,Karnataka.",
+      "addr": "Ground Floor, Site No.3, 1st Phase, 2nd Stage,Oppo. Ias Colony Ground, Btm Layout,Bengaluru – 560 068,Karnataka.",
       "group": "Bangalore (15 Centres)",
       "region": "SR2",
       "state": "Karnataka"
@@ -5204,7 +5396,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 1,
       "city": "Mysore",
-      "addr": "C/1, Sigma Complex, Near Kpr Suzuki Showroom, New Kanthraj Urs Road, Kuvempunagar, Mysore \u2013 570023",
+      "addr": "C/1, Sigma Complex, Near Kpr Suzuki Showroom, New Kanthraj Urs Road, Kuvempunagar, Mysore – 570023",
       "group": "Mysore (1 Centre)",
       "region": "SR2",
       "state": "Karnataka"
@@ -5396,7 +5588,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 10,
       "city": "Delhi",
-      "addr": "Shop No. G-3,4,5 , Sikka Plaza-Ii , Next to Caf\u00e9 Coffee Day ,Mayur Vihar Phase \u2013 I, New Delhi- 110092.",
+      "addr": "Shop No. G-3,4,5 , Sikka Plaza-Ii , Next to Café Coffee Day ,Mayur Vihar Phase – I, New Delhi- 110092.",
       "group": "Delhi (34 Centres)",
       "region": "CC",
       "state": "Delhi"
@@ -5412,7 +5604,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 12,
       "city": "Delhi",
-      "addr": "Plot No. 60, Sec-12b,Beside Bal Bharati School, Dwarka,Newdelhi Pin Code \u2013 110075",
+      "addr": "Plot No. 60, Sec-12b,Beside Bal Bharati School, Dwarka,Newdelhi Pin Code – 110075",
       "group": "Delhi (34 Centres)",
       "region": "CC",
       "state": "Delhi"
@@ -5732,7 +5924,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 1,
       "city": "Sonipat",
-      "addr": "Scf \u2013 3, Sector \u2013 14, Main Market, Sonipat-131001-Haryana",
+      "addr": "Scf – 3, Sector – 14, Main Market, Sonipat-131001-Haryana",
       "group": "Sonipat (1 Centre)",
       "region": "NR-I",
       "state": "Haryana"
@@ -6012,7 +6204,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 3,
       "city": "Pune",
-      "addr": "Shop No. 40, Ground Floor, Sacred Heart Town Shoppingcomplex,75/2/2, Wananwadi, Pune \u2013 411040",
+      "addr": "Shop No. 40, Ground Floor, Sacred Heart Town Shoppingcomplex,75/2/2, Wananwadi, Pune – 411040",
       "group": "Pune (3 Centres)",
       "region": "WR-I",
       "state": "Maharashtra"
@@ -6148,7 +6340,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 4,
       "city": "Ludhiana",
-      "addr": "Dr. B.D. Sabharwal, # 907/19, Adj School for Deaf and Dumb Children, Tagore Nagar\u2013 a,Ludhiana-141001-Punjab",
+      "addr": "Dr. B.D. Sabharwal, # 907/19, Adj School for Deaf and Dumb Children, Tagore Nagar– a,Ludhiana-141001-Punjab",
       "group": "Ludhiana (5 Centres)",
       "region": "NR-II",
       "state": "Punjab"
@@ -6396,7 +6588,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 2,
       "city": "Noida",
-      "addr": "B-1/1, Central Market, Sector \u2013 50, Noida-201301, U.P.",
+      "addr": "B-1/1, Central Market, Sector – 50, Noida-201301, U.P.",
       "group": "Noida (4 Centres)",
       "region": "NR-III",
       "state": "Uttar Pradesh"
@@ -6492,7 +6684,7 @@ const COMPENDIUM_DATA = {
     {
       "sl": 4,
       "city": "Kolkata",
-      "addr": "1st Floor, Siddhi Appartments, 71 Vip Road, Adjacent Tohotel Rupassi Bangla, Teghoria, Kolkata \u2013 700059",
+      "addr": "1st Floor, Siddhi Appartments, 71 Vip Road, Adjacent Tohotel Rupassi Bangla, Teghoria, Kolkata – 700059",
       "group": "Kolkata (7 Centres)",
       "region": "ER-II",
       "state": "West Bengal"
