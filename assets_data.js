@@ -5,7 +5,7 @@ const COMPENDIUM_DATA = {
       "sl": 1,
       "subject": "Modification in PRMB Rules – Retention of Medical Claim Records / Time Limit",
       "highlight": null,
-      "note": "Inserts Clause 13.0 (iv) & (v) under Chapter-8 of PRMB Rules; retired employee must retain original bills/prescriptions till 30th Sept of next FY; penalty of 2x (non-production within 21 working days) or 4x (false claim) of the claimed amount, recoverable from dues payable.",
+      "note": null,
       "ref": "Corporate HR Circular No. 692/2026 (Ref: CC/HR/Policy/5.2/2026)",
       "date": "03-Nov-2026",
       "pages": 2,
@@ -14,7 +14,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
       "color": "#1a4a7a",
       "pdf": "circular_34.pdf",
-      "pageInFullCompendium": null,
+      "pageInFullCompendium": 14,
       "region": "SR2",
       "recentUpdate": true,
       "tickerExtra": "New: Modification in PRMB Rules – retention of medical claim records & time limit for producing originals."
@@ -32,7 +32,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
       "color": "#1a4a7a",
       "pdf": "circular_01.pdf",
-      "pageInFullCompendium": 15,
+      "pageInFullCompendium": 16,
       "region": "SR2"
     },
     {
@@ -48,7 +48,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
       "color": "#1a4a7a",
       "pdf": "circular_02.pdf",
-      "pageInFullCompendium": 66,
+      "pageInFullCompendium": 67,
       "region": "SR2"
     },
     {
@@ -64,7 +64,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
       "color": "#1a4a7a",
       "pdf": "circular_03.pdf",
-      "pageInFullCompendium": 89,
+      "pageInFullCompendium": 90,
       "region": "SR2"
     },
     {
@@ -80,7 +80,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "MEDICAL ATTENDANCE & TREATMENT RULES",
       "color": "#1a4a7a",
       "pdf": "circular_04.pdf",
-      "pageInFullCompendium": 92,
+      "pageInFullCompendium": 93,
       "region": "SR2"
     },
     {
@@ -96,7 +96,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_05.pdf",
-      "pageInFullCompendium": 97,
+      "pageInFullCompendium": 98,
       "region": "SR2",
       "recentUpdate": true,
       "tickerExtra": "Holy Family Hospital rates revised for 2026-28 — the earlier Sl No 9 circular now stands superseded."
@@ -114,7 +114,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_06.pdf",
-      "pageInFullCompendium": 227,
+      "pageInFullCompendium": 228,
       "region": "SR2"
     },
     {
@@ -130,7 +130,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_07.pdf",
-      "pageInFullCompendium": 241,
+      "pageInFullCompendium": 242,
       "region": "SR2"
     },
     {
@@ -146,7 +146,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_08.pdf",
-      "pageInFullCompendium": 257,
+      "pageInFullCompendium": 258,
       "region": "SR2"
     },
     {
@@ -162,7 +162,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_09.pdf",
-      "pageInFullCompendium": 265,
+      "pageInFullCompendium": 266,
       "region": "SR2",
       "struckThrough": true,
       "supersededNote": "(Superseded by Circular at Sl No 6)",
@@ -181,7 +181,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_10.pdf",
-      "pageInFullCompendium": 401,
+      "pageInFullCompendium": 402,
       "region": "SR2"
     },
     {
@@ -197,7 +197,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_11.pdf",
-      "pageInFullCompendium": 402,
+      "pageInFullCompendium": 403,
       "region": "SR2"
     },
     {
@@ -213,7 +213,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_12.pdf",
-      "pageInFullCompendium": 544,
+      "pageInFullCompendium": 545,
       "region": "SR2"
     },
     {
@@ -229,7 +229,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_13.pdf",
-      "pageInFullCompendium": 550,
+      "pageInFullCompendium": 551,
       "region": "SR2"
     },
     {
@@ -245,7 +245,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_14.pdf",
-      "pageInFullCompendium": 652,
+      "pageInFullCompendium": 653,
       "region": "SR2"
     },
     {
@@ -261,7 +261,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_15.pdf",
-      "pageInFullCompendium": 653,
+      "pageInFullCompendium": 654,
       "region": "SR2"
     },
     {
@@ -277,7 +277,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_16.pdf",
-      "pageInFullCompendium": 664,
+      "pageInFullCompendium": 665,
       "region": "SR2"
     },
     {
@@ -293,14 +293,14 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "APPROVED RATES / TARIFFS",
       "color": "#2f7d3c",
       "pdf": "circular_17.pdf",
-      "pageInFullCompendium": 665,
+      "pageInFullCompendium": 666,
       "region": "SR2"
     },
     {
       "sl": 19,
       "subject": "Inclusion of Additional Cancer-Screening Tests under ‘Preventive Health Check-up Scheme’",
       "highlight": null,
-      "note": "Adds CEA (Carcinoembryonic Antigen), CA-125 and AFP (Alpha-Fetoprotein) to the existing list of tests under the Preventive Health Check-up Scheme; also applicable to retired employees, spouse and dependent parents within the annual OPD limit. Revised package rates to be negotiated with empanelled hospitals; existing packages continue till then.",
+      "note": null,
       "ref": "Corporate HR Circular No. 684/2026 (Ref: CC/HR/Policy/5.3/2026)",
       "date": "31-Jul-2026",
       "pages": 1,
@@ -309,7 +309,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
       "color": "#128089",
       "pdf": "circular_31.pdf",
-      "pageInFullCompendium": null,
+      "pageInFullCompendium": 759,
       "region": "SR2",
       "recentUpdate": true,
       "tickerExtra": "New: Cancer-screening tests (CEA, CA-125, AFP) added to the Preventive Health Check-up Scheme."
@@ -327,7 +327,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
       "color": "#128089",
       "pdf": "circular_18.pdf",
-      "pageInFullCompendium": 758,
+      "pageInFullCompendium": 760,
       "region": "SR2"
     },
     {
@@ -343,7 +343,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
       "color": "#128089",
       "pdf": "circular_19.pdf",
-      "pageInFullCompendium": 762,
+      "pageInFullCompendium": 764,
       "region": "SR2"
     },
     {
@@ -359,7 +359,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
       "color": "#128089",
       "pdf": "circular_20.pdf",
-      "pageInFullCompendium": 764,
+      "pageInFullCompendium": 766,
       "region": "SR2"
     },
     {
@@ -375,7 +375,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PREVENTIVE HEALTH CHECK-UP",
       "color": "#128089",
       "pdf": "circular_21.pdf",
-      "pageInFullCompendium": 765,
+      "pageInFullCompendium": 767,
       "region": "SR2"
     },
     {
@@ -391,7 +391,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "DAY-CARE PROCEDURES",
       "color": "#c07f0e",
       "pdf": "circular_22.pdf",
-      "pageInFullCompendium": 771,
+      "pageInFullCompendium": 773,
       "region": "SR2"
     },
     {
@@ -407,7 +407,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "DAY-CARE PROCEDURES",
       "color": "#c07f0e",
       "pdf": "circular_23.pdf",
-      "pageInFullCompendium": 772,
+      "pageInFullCompendium": 774,
       "region": "SR2"
     },
     {
@@ -423,7 +423,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "DEPENDENT COVERAGE",
       "color": "#a13a2f",
       "pdf": "circular_24.pdf",
-      "pageInFullCompendium": 774,
+      "pageInFullCompendium": 776,
       "region": "SR2"
     },
     {
@@ -439,7 +439,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "DEPENDENT COVERAGE",
       "color": "#a13a2f",
       "pdf": "circular_25.pdf",
-      "pageInFullCompendium": 779,
+      "pageInFullCompendium": 781,
       "region": "SR2"
     },
     {
@@ -455,14 +455,14 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "DEPENDENT COVERAGE",
       "color": "#a13a2f",
       "pdf": "circular_26.pdf",
-      "pageInFullCompendium": 780,
+      "pageInFullCompendium": 782,
       "region": "SR2"
     },
     {
       "sl": 29,
       "subject": "SOP – Travel Advance / Wellness Assistance Claim via ESS Portal",
       "highlight": null,
-      "note": "Step-by-step SOP for raising a Transfer Travel Advance & Claim / Wellness Assistance request through ESS: Employee Self Service > Reimbursement Module – Claims/Advances > Create > select Reimbursement Type > Transfer Travel Advance & Claim > add line details > Review & Submit.",
+      "note": null,
       "ref": "SOP – TA / Wellness Assistance Claim via ESS",
       "date": "09-Oct-2026",
       "pages": 4,
@@ -471,7 +471,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
       "color": "#5c3d99",
       "pdf": "circular_32.pdf",
-      "pageInFullCompendium": null,
+      "pageInFullCompendium": 784,
       "region": "SR2",
       "recentUpdate": true,
       "tickerExtra": "New: SOP for filing a Travel Advance / Wellness Assistance claim through the ESS Portal."
@@ -480,7 +480,7 @@ const COMPENDIUM_DATA = {
       "sl": 30,
       "subject": "SOP – Access to ESS Portal by Retired Users Post-Retirement",
       "highlight": null,
-      "note": "Post-retirement, ESS access is only through the InstaSafe Application. Covers requesting InstaSafe credentials (email to urvashichauhan@powergrid.in, rudreshwar@powergrid.in, ztnasupport@powergrid.in with Name/Mobile No./Date of Retirement), setting the InstaSafe password, installing the InstaSafe app and connecting before accessing ESS.",
+      "note": null,
       "ref": "SOP – Access to ESS Portal by Retired Users Post-Retirement",
       "date": "07-Oct-2026",
       "pages": 4,
@@ -489,7 +489,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
       "color": "#5c3d99",
       "pdf": "circular_33.pdf",
-      "pageInFullCompendium": null,
+      "pageInFullCompendium": 788,
       "region": "SR2",
       "recentUpdate": true,
       "tickerExtra": "New: SOP for retired employees to access the ESS Portal via InstaSafe after retirement."
@@ -507,7 +507,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
       "color": "#5c3d99",
       "pdf": "circular_27.pdf",
-      "pageInFullCompendium": 782,
+      "pageInFullCompendium": 792,
       "region": "SR2"
     },
     {
@@ -523,7 +523,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
       "color": "#5c3d99",
       "pdf": "circular_28.pdf",
-      "pageInFullCompendium": 792,
+      "pageInFullCompendium": 802,
       "region": "SR2"
     },
     {
@@ -539,7 +539,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "PORTAL / SYSTEM CIRCULARS",
       "color": "#5c3d99",
       "pdf": "circular_29.pdf",
-      "pageInFullCompendium": 794,
+      "pageInFullCompendium": 804,
       "region": "SR2"
     },
     {
@@ -555,7 +555,7 @@ const COMPENDIUM_DATA = {
       "sectionLabel": "NON-DEPENDENT COVERAGE",
       "color": "#8e2a68",
       "pdf": "circular_30.pdf",
-      "pageInFullCompendium": 797,
+      "pageInFullCompendium": 807,
       "region": "SR2",
       "recentUpdate": true
     }
