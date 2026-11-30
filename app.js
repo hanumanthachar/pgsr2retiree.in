@@ -684,6 +684,17 @@
     // copy #1 began -- the loop is seamless, no visible jump.
     track.innerHTML = itemsHtml + itemsHtml;
     wrap.style.display = "";
+
+    // Keep the scroll speed steady (pixels/second) no matter how many items
+    // are flagged recentUpdate -- a fixed time duration would make the
+    // ticker visibly speed up every time more items get added to it. The
+    // track holds the list twice (see note above), so it only needs to
+    // travel half its total width for a seamless loop.
+    var PIXELS_PER_SECOND = 45;
+    var MIN_DURATION = 25; // seconds -- don't let a short list fly past too fast
+    var halfWidth = track.scrollWidth / 2;
+    var duration = Math.max(MIN_DURATION, Math.round(halfWidth / PIXELS_PER_SECOND));
+    track.style.animationDuration = duration + "s";
   }
 
   /* ---------- boot ---------- */

@@ -84,7 +84,10 @@ body {
   display: inline-flex;
   white-space: nowrap;
   width: max-content;
-  animation: ticker-scroll 35s linear infinite;
+  /* Duration is set in px/sec terms by app.js (renderTicker), so the
+     scroll speed stays steady no matter how many items are flagged
+     recentUpdate. The 60s here is only a fallback in case JS hasn't run. */
+  animation: ticker-scroll 60s linear infinite;
 }
 /* pause on hover/focus so it's readable */
 .ticker-wrap:hover .ticker-track,
