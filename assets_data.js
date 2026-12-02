@@ -6732,6 +6732,13 @@ const COMPENDIUM_DATA = {
       "category": "Income Tax"
     },
     {
+      "id": "other-06",
+      "title": "Tax Slabs-FY-2026-27",
+      "description": "Applicable income tax slab rates for the Financial Year 2026-27 under the Income-tax Act, 2025 (New & Old Regime slabs, rebate, surcharge, cess, standard & family pension deduction) — new Act section numbers shown with the corresponding old Act sections in brackets.",
+      "file": "Income_Tax_Slabs_FY_202627.pdf",
+      "category": "Tax Slabs FY 2026-27"
+    },
+    {
       "id": "other-03",
       "title": "EPS-2026-Gazette",
       "description": "EPS-2026-Gazette Notification dt 29-06-2026.",
