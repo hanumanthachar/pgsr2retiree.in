@@ -6719,9 +6719,9 @@ const COMPENDIUM_DATA = {
   "otherInfo": [
     {
       "id": "other-01",
-      "title": "Incometax-89(1)-Relief",
-      "description": "Computation of PF-Arrears-Tax Releif",
-      "file": "89(1)RELIEF-FY-2025-26-FINAL.xlsx",
+      "title": "Tax Relief u∕s 157 [earlier Sec 89(1)] for the F.Y. 2026-27",
+      "description": "Computation of PF/EPS-Arrears Tax Relief under Section 157 (erstwhile Section 89(1)) — revised to carry FY 2025-26 as an arrears year and FY 2026-27 as the current/receipt year.",
+      "file": "Tax Relief u∕s 157 [earlier Sec 89(1)] for the F.Y. 2026-27.xlsx",
       "category": "Income Tax"
     },
     {
@@ -6736,7 +6736,7 @@ const COMPENDIUM_DATA = {
       "title": "Tax Slabs-FY-2026-27",
       "description": "Applicable income tax slab rates for the Financial Year 2026-27 under the Income-tax Act, 2025 (New & Old Regime slabs, rebate, surcharge, cess, standard & family pension deduction) — new Act section numbers shown with the corresponding old Act sections in brackets.",
       "file": "Income_Tax_Slabs_FY_202627.pdf",
-      "category": "Tax Slabs FY 2026-27"
+      "category": "Income Tax"
     },
     {
       "id": "other-03",
