@@ -1,0 +1,542 @@
+/* POWERGRID Retired Employees Information — Retiree Assistant (chatbot)
+   A fully static, client-side "smart FAQ / search" widget. No API keys, no
+   backend, no network calls: it just builds a searchable index out of the
+   same COMPENDIUM_DATA that drives the rest of the site (plus the narrative
+   text of the static tabs: AABHAAR, Cross-Reference Notes, Downloads,
+   Preface/About/Disclaimer), scores it against whatever the retiree types,
+   and surfaces the best matches as clickable cards.
+
+   This file is intentionally independent of app.js's internals: wherever it
+   needs to reuse app.js's own tab-switching / search-filtering logic, it
+   does so by clicking the real tab button / dispatching a real "input"
+   event on the real search box, rather than duplicating that logic. */
+
+(function () {
+  "use strict";
+
+  var DATA = (typeof COMPENDIUM_DATA !== "undefined" ? COMPENDIUM_DATA : null) ||
+    { circulars: [], sections: {}, hospitals: [], labs: [], faqs: [], otherInfo: [] };
+
+  /* ---------- tiny html-escape helper (same behaviour as app.js's) ---------- */
+
+  function escapeHtml(str) {
+    if (str === null || str === undefined) return "";
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function stripHtml(html) {
+    var div = document.createElement("div");
+    div.innerHTML = html || "";
+    return (div.textContent || div.innerText || "").replace(/\s+/g, " ").trim();
+  }
+
+  function truncate(text, max) {
+    text = text || "";
+    if (text.length <= max) return text;
+    return text.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 1. Build the search index                                          */
+  /* ------------------------------------------------------------------ */
+
+  var INDEX = [];
+
+  function addDoc(doc) {
+    doc._titleNorm = " " + String(doc.title || "").toLowerCase() + " ";
+    doc._bodyNorm = " " + String(doc.snippet || "").toLowerCase() + " ";
+    INDEX.push(doc);
+  }
+
+  function buildCircularDocs() {
+    (DATA.circulars || []).forEach(function (c) {
+      addDoc({
+        type: "circular",
+        title: c.subject,
+        snippet: (c.sectionLabel || "") + " · " + (c.ref || "") + " · " + (c.date || ""),
+        file: c.pdf,
+        badgeColor: c.color,
+        badgeText: c.type,
+        score0: c.recentUpdate ? 1 : 0
+      });
+    });
+  }
+
+  function buildOtherInfoDocs() {
+    (DATA.otherInfo || []).forEach(function (it) {
+      addDoc({
+        type: "download",
+        title: it.title,
+        snippet: it.description,
+        file: it.file
+      });
+    });
+  }
+
+  function buildFaqDocs() {
+    (DATA.faqs || []).forEach(function (f) {
+      addDoc({
+        type: "faq",
+        title: f.question,
+        snippet: truncate(stripHtml(f.answer), 180),
+        rawQuery: f.question
+      });
+    });
+  }
+
+  function buildHospitalDocs() {
+    (DATA.hospitals || []).forEach(function (h) {
+      addDoc({
+        type: "hospital",
+        title: h.name + " — " + h.city,
+        snippet: h.addr + (h.group ? " · " + h.group : ""),
+        rawQuery: h.name
+      });
+    });
+    (DATA.labs || []).forEach(function (l) {
+      addDoc({
+        type: "lab",
+        title: "Dr. Lal PathLabs – " + l.city,
+        snippet: l.addr,
+        rawQuery: l.city
+      });
+    });
+  }
+
+  // A handful of direct links for the "card-page" style tabs (AABHAAR,
+  // Cross-Reference Notes, Downloads, Preface/About) that aren't otherwise
+  // modelled as arrays in COMPENDIUM_DATA.
+  function buildStaticDownloadDocs() {
+    [
+      {
+        title: "AABHAAR Scheme (PDF, 7 pages)",
+        snippet: "Felicitation scheme for superannuated employees — monetary rewards for age milestones (65–100), Annual Raising Day felicitation with family, doorstep delivery for senior/aged beneficiaries.",
+        file: "aabhaar_scheme.pdf"
+      },
+      {
+        title: "Cross-Reference Notes (PDF)",
+        snippet: "Notes linking circulars that overlap in subject, or where a later circular's content is already substantially covered by an earlier base document.",
+        file: "crossref_notes.pdf"
+      },
+      {
+        title: "Full Compendium (PDF, 672 pages)",
+        snippet: "All circulars, hospitals list, dividers and the AABHAAR Scheme, in a single downloadable file.",
+        file: "full_compendium.pdf"
+      },
+      {
+        title: "Index Sheet (PDF)",
+        snippet: "A printable summary of every circular — its reference, date and page number in the Full Compendium.",
+        file: "index_sheet.pdf"
+      },
+      {
+        title: "Preface (PDF)",
+        snippet: "Background and purpose of this Compendium, how it's organised, and acknowledgements.",
+        file: "preface.pdf"
+      }
+    ].forEach(function (d) {
+      addDoc({ type: "download", title: d.title, snippet: d.snippet, file: d.file });
+    });
+  }
+
+  // Scrape the narrative text of the static, non-array-driven tabs so the
+  // assistant can still answer "what is the AABHAAR scheme" / "what's in
+  // the disclaimer" style questions even though that content only exists
+  // as plain paragraphs in index.html, not as structured data.
+  function scrapeStaticPageDocs() {
+    var tabTitles = {
+      aabhaar: "AABHAAR Scheme",
+      crossref: "Cross-Reference Notes",
+      downloads: "Downloads",
+      about: "Preface / About / Disclaimer"
+    };
+    Object.keys(tabTitles).forEach(function (tabName) {
+      var panel = document.getElementById("tab-" + tabName);
+      if (!panel) return;
+      var currentHeading = tabTitles[tabName];
+      var nodes = panel.querySelectorAll("h2, h3, p, li");
+      nodes.forEach(function (node) {
+        var tag = node.tagName.toLowerCase();
+        var text = node.textContent.replace(/\s+/g, " ").trim();
+        if (!text) return;
+        if (tag === "h2" || tag === "h3") {
+          currentHeading = text;
+          return;
+        }
+        if (text.length < 25) return; // skip trivial fragments (labels, stray short lines)
+        addDoc({
+          type: "page",
+          title: currentHeading,
+          snippet: truncate(text, 220),
+          tab: tabName
+        });
+      });
+    });
+  }
+
+  function buildIndex() {
+    INDEX = [];
+    buildCircularDocs();
+    buildOtherInfoDocs();
+    buildFaqDocs();
+    buildHospitalDocs();
+    buildStaticDownloadDocs();
+    scrapeStaticPageDocs();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 2. Scoring / search                                                 */
+  /* ------------------------------------------------------------------ */
+
+  var STOPWORDS = {
+    the: 1, is: 1, are: 1, a: 1, an: 1, of: 1, for: 1, to: 1, in: 1, on: 1,
+    and: 1, or: 1, what: 1, whats: 1, how: 1, do: 1, does: 1, did: 1, i: 1,
+    my: 1, me: 1, can: 1, please: 1, you: 1, about: 1, under: 1, which: 1,
+    where: 1, when: 1, there: 1, this: 1, that: 1, with: 1, any: 1, all: 1,
+    am: 1, be: 1, it: 1, its: 1, was: 1, were: 1
+  };
+
+  function tokenize(q) {
+    return q
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter(function (t) { return t && !STOPWORDS[t]; });
+  }
+
+  // Retirees ask in everyday words; the circulars/FAQs use the term the
+  // scheme document happens to use. A plain word-match misses "spectacles"
+  // when the source text says "glasses", or "pension" when it says "EPS" —
+  // so a few common lay-term <-> scheme-term pairs are expanded both ways
+  // before scoring. Keep this small and deliberate, not a general thesaurus.
+  var SYNONYMS = {
+    spectacles: ["glasses"], specs: ["glasses"], eyeglasses: ["glasses"],
+    glasses: ["spectacles"],
+    dependant: ["dependent"], dependants: ["dependents"],
+    doctor: ["physician", "practitioner"],
+    pension: ["eps"], eps: ["pension"],
+    opd: ["outpatient"], outpatient: ["opd"],
+    ipd: ["hospitalisation", "hospitalization", "indoor"],
+    teeth: ["dental"], tooth: ["dental"],
+    eye: ["ophthalmic", "ophthalmologist", "cataract"],
+    ear: ["hearing"]
+  };
+
+  function expandWithSynonyms(tokens) {
+    var out = tokens.slice();
+    tokens.forEach(function (t) {
+      (SYNONYMS[t] || []).forEach(function (syn) {
+        if (out.indexOf(syn) === -1) out.push(syn);
+      });
+    });
+    return out;
+  }
+
+  function escapeRegex(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  // Word-boundary matching, not plain substring: a short token like "aid"
+  // must not match inside unrelated words such as "Chakshaid" or "Maidan"
+  // (both real hospital/lab address fragments in this data) just because
+  // the letters happen to appear in sequence.
+  function tokenRegex(t) {
+    return new RegExp("\\b" + escapeRegex(t) + "\\b");
+  }
+
+  function scoreDoc(doc, qRegexes, fullQueryNorm) {
+    var score = 0;
+    qRegexes.forEach(function (re) {
+      if (re.test(doc._titleNorm)) score += 3;
+      if (re.test(doc._bodyNorm)) score += 1;
+    });
+    if (fullQueryNorm.length > 3) {
+      if (doc._titleNorm.indexOf(fullQueryNorm) !== -1) score += 8;
+      if (doc._bodyNorm.indexOf(fullQueryNorm) !== -1) score += 4;
+    }
+    // score0 (e.g. "recentUpdate" circulars) is only ever a tie-breaker
+    // among genuine matches — it must never be what makes an otherwise
+    // irrelevant doc pass the score > 0 threshold on its own.
+    if (score > 0 && doc.score0) score += doc.score0;
+    return score;
+  }
+
+  function runSearch(query) {
+    var qTokens = tokenize(query);
+    var fullQueryNorm = " " + query.toLowerCase().trim() + " ";
+    if (qTokens.length === 0) return [];
+    var qRegexes = expandWithSynonyms(qTokens).map(tokenRegex);
+    var scored = INDEX
+      .map(function (d) { return { doc: d, score: scoreDoc(d, qRegexes, fullQueryNorm) }; })
+      .filter(function (x) { return x.score > 0; })
+      .sort(function (a, b) { return b.score - a.score; });
+    return scored;
+  }
+
+  var TYPE_CAPS = { circular: 4, download: 4, faq: 4, page: 3, hospital: 4, lab: 3 };
+  var TYPE_ORDER = ["circular", "download", "faq", "page", "hospital", "lab"];
+  var TYPE_LABELS = {
+    circular: "Circulars Index",
+    hospital: "Hospitals & Labs",
+    lab: "Hospitals & Labs",
+    faq: "FAQs",
+    download: "Other Useful Information / Downloads",
+    page: "site"
+  };
+
+  var OVERALL_CAP = 10;
+
+  // Walk the list in true relevance order (it's already sorted by score) and
+  // greedily take each doc as long as its type hasn't hit its own display
+  // cap yet. This is deliberately NOT "fill circulars' quota first, then
+  // downloads', then..." — doing it type-by-type let a handful of weak,
+  // barely-relevant matches of an earlier type in TYPE_ORDER crowd out
+  // strongly-relevant matches of a later type (e.g. a generic circular that
+  // just happens to mention "hospitals" outranking actual hospital listings
+  // for a "hospitals in <city>" query, purely because of bucket order).
+  function selectResults(scored) {
+    var capUsed = {};
+    var picked = [];
+    var overflow = {};
+
+    scored.forEach(function (x) {
+      var t = x.doc.type;
+      var cap = TYPE_CAPS[t] || 3;
+      capUsed[t] = capUsed[t] || 0;
+      if (picked.length >= OVERALL_CAP || capUsed[t] >= cap) {
+        overflow[t] = (overflow[t] || 0) + 1;
+        return;
+      }
+      picked.push(x);
+      capUsed[t]++;
+    });
+
+    return { picked: picked, overflow: overflow };
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 3. Rendering                                                        */
+  /* ------------------------------------------------------------------ */
+
+  var messagesEl, panelEl, toggleEl, formEl, inputEl, chipsEl;
+  var opened = false;
+
+  function scrollMessagesToBottom() {
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  function addUserMessage(text) {
+    var div = document.createElement("div");
+    div.className = "cb-msg cb-msg-user";
+    div.textContent = text;
+    messagesEl.appendChild(div);
+    scrollMessagesToBottom();
+  }
+
+  function addBotHtml(html) {
+    var div = document.createElement("div");
+    div.className = "cb-msg cb-msg-bot";
+    div.innerHTML = html;
+    messagesEl.appendChild(div);
+    scrollMessagesToBottom();
+    return div;
+  }
+
+  function cardHtml(doc) {
+    var action = "";
+    if (doc.type === "circular" || doc.type === "download") {
+      action = '<a class="btn-view cb-btn" href="' + escapeHtml(doc.file) +
+        '" target="_blank" rel="noopener">View / Download' + (doc.type === "circular" ? " PDF" : "") + "</a>";
+    } else if (doc.type === "faq") {
+      action = '<button type="button" class="btn-view cb-btn cb-action" data-tab="faqs" data-input="faqSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">Open in FAQs</button>';
+    } else if (doc.type === "hospital") {
+      action = '<button type="button" class="btn-view cb-btn cb-action" data-tab="hospitals" data-group="hospitals" data-input="hospSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">Open in Hospitals &amp; Labs</button>';
+    } else if (doc.type === "lab") {
+      action = '<button type="button" class="btn-view cb-btn cb-action" data-tab="hospitals" data-group="labs" data-input="hospSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">Open in Hospitals &amp; Labs</button>';
+    } else if (doc.type === "page") {
+      action = '<button type="button" class="btn-view cb-btn cb-action" data-tab="' + escapeHtml(doc.tab) + '">Open tab</button>';
+    }
+    var badge = doc.badgeColor
+      ? '<span class="circ-type-badge cb-result-badge" style="background:' + doc.badgeColor + '">' + escapeHtml(doc.badgeText || "") + "</span>"
+      : "";
+    return (
+      '<div class="cb-result">' + badge +
+      '<div class="cb-result-title">' + escapeHtml(doc.title) + "</div>" +
+      '<div class="cb-result-snippet">' + escapeHtml(doc.snippet) + "</div>" +
+      action +
+      "</div>"
+    );
+  }
+
+  var GREETING_RE = /^(hi|hello|hey|hiya|good\s*(morning|afternoon|evening)|namaste|greetings)[!.\s]*$/i;
+
+  var SUGGESTIONS = [
+    "Hearing aid reimbursement rate",
+    "OPD ceiling limit",
+    "AABHAAR scheme",
+    "PRMB life certificate",
+    "Hospitals in Bangalore",
+    "Dependent coverage",
+    "Preventive health checkup",
+    "Tax slabs FY 2026-27"
+  ];
+
+  function renderChips() {
+    chipsEl.innerHTML = SUGGESTIONS.map(function (s) {
+      return '<button type="button" class="chip cb-chip">' + escapeHtml(s) + "</button>";
+    }).join("");
+  }
+
+  function welcomeHtml() {
+    return (
+      "<p style=\"margin:0 0 4px 0;\"><strong>Hello! I'm the Retiree Assistant.</strong></p>" +
+      '<p style="margin:0;">Ask me about circulars, reimbursement rates, hospitals/labs, the AABHAAR scheme, ' +
+      "or any of the downloads on this site — or tap a suggestion below.</p>"
+    );
+  }
+
+  function fallbackHtml(query) {
+    return (
+      '<p style="margin:0 0 6px 0;">I couldn’t find anything matching <strong>' + escapeHtml(query) +
+      "</strong> in the circulars, FAQs, hospitals/labs or downloads on this site.</p>" +
+      '<p style="margin:0;">Try different or fewer keywords, or browse directly: <strong>Circulars Index</strong>, ' +
+      "<strong>Hospitals &amp; Labs</strong>, <strong>FAQs</strong>, or <strong>Other Useful Information</strong>. " +
+      "For anything not covered here, please check the official Retired Employees Portal or your HR Department." +
+      "</p>"
+    );
+  }
+
+  function overflowNoteHtml(overflow) {
+    var parts = [];
+    TYPE_ORDER.forEach(function (t) {
+      if (!overflow[t]) return;
+      var label = TYPE_LABELS[t] || t;
+      parts.push("+" + overflow[t] + " more in " + escapeHtml(label));
+    });
+    if (parts.length === 0) return "";
+    return '<div class="cb-overflow-note">' + parts.join(" · ") + "</div>";
+  }
+
+  function handleQuery(query) {
+    addUserMessage(query);
+    inputEl.value = "";
+
+    if (GREETING_RE.test(query.trim())) {
+      addBotHtml(welcomeHtml());
+      return;
+    }
+
+    var scored = runSearch(query);
+    if (scored.length === 0) {
+      addBotHtml(fallbackHtml(query));
+      return;
+    }
+
+    var sel = selectResults(scored);
+    var html = '<p style="margin:0 0 8px 0;">Here’s what I found for <strong>' + escapeHtml(query) + "</strong>:</p>";
+    html += sel.picked.map(function (x) { return cardHtml(x.doc); }).join("");
+    html += overflowNoteHtml(sel.overflow);
+    addBotHtml(html);
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 4. Wiring: reuse app.js's own tab/search behaviour                  */
+  /* ------------------------------------------------------------------ */
+
+  function openTabWithSearch(tabName, groupName, inputId, query) {
+    var tabBtn = document.querySelector('.tab-btn[data-tab="' + tabName + '"]');
+    if (tabBtn) tabBtn.click();
+
+    if (groupName) {
+      var groupChip = document.querySelector('.chip[data-hgroup="' + groupName + '"]');
+      if (groupChip) groupChip.click();
+    }
+
+    if (inputId && query) {
+      var inp = document.getElementById(inputId);
+      if (inp) {
+        inp.value = query;
+        inp.dispatchEvent(new Event("input", { bubbles: true }));
+      }
+    }
+    closePanel();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 5. Panel open/close + event bindings                                */
+  /* ------------------------------------------------------------------ */
+
+  function openPanel() {
+    panelEl.classList.add("cb-panel-open");
+    toggleEl.setAttribute("aria-expanded", "true");
+    if (!opened) {
+      opened = true;
+      addBotHtml(welcomeHtml());
+      renderChips();
+    }
+    setTimeout(function () { inputEl.focus(); }, 50);
+  }
+
+  function closePanel() {
+    panelEl.classList.remove("cb-panel-open");
+    toggleEl.setAttribute("aria-expanded", "false");
+  }
+
+  function togglePanel() {
+    if (panelEl.classList.contains("cb-panel-open")) closePanel();
+    else openPanel();
+  }
+
+  function init() {
+    messagesEl = document.getElementById("cbMessages");
+    panelEl = document.getElementById("cbPanel");
+    toggleEl = document.getElementById("cbToggle");
+    formEl = document.getElementById("cbForm");
+    inputEl = document.getElementById("cbInput");
+    chipsEl = document.getElementById("cbChips");
+    if (!messagesEl || !panelEl || !toggleEl || !formEl || !inputEl || !chipsEl) return;
+
+    buildIndex();
+
+    toggleEl.addEventListener("click", togglePanel);
+    document.getElementById("cbClose").addEventListener("click", closePanel);
+
+    formEl.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var q = inputEl.value.trim();
+      if (!q) return;
+      handleQuery(q);
+    });
+
+    chipsEl.addEventListener("click", function (e) {
+      var chip = e.target.closest(".cb-chip");
+      if (!chip) return;
+      handleQuery(chip.textContent);
+    });
+
+    messagesEl.addEventListener("click", function (e) {
+      var btn = e.target.closest(".cb-action");
+      if (!btn) return;
+      openTabWithSearch(
+        btn.getAttribute("data-tab"),
+        btn.getAttribute("data-group"),
+        btn.getAttribute("data-input"),
+        btn.getAttribute("data-query")
+      );
+    });
+
+    // Esc closes the panel
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && panelEl.classList.contains("cb-panel-open")) closePanel();
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", init);
+})();

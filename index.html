@@ -170,7 +170,7 @@
       without having to search through multiple individual documents.</p>
       <p><em>This compilation is based on the circulars, office memoranda and scheme documents hosted
       on the Retired Employees Portal (<strong>https://tejas.powergrid.in/ex-employee/</strong>) as on
-      30-06-2026.</em></p>
+      30-11-2026.</em></p>
       <h3>Usefulness of this Compendium to Retired Employees</h3>
       <ul>
         <li><strong>Single-window reference:</strong> All circulars relating to Preventive Health
@@ -233,7 +233,7 @@
       <p class="compiler-block">
         Compiler: A Hanumantha Char<br>
         Retired DGM(F)&amp;A, SRTS&nbsp;II Bangalore<br>
-        Circulars issued up to 30-06-2026
+        Circulars issued up to 30-11-2026
       </p>
     </div>
   </section>
@@ -253,7 +253,30 @@
 
 <footer class="site-footer">pgsr2ret.in &middot; PG Retired Employees Information &middot; For use by Retired Employees under PRMB Scheme &middot; Not an official POWERGRID publication</footer>
 
+<!-- RETIREE ASSISTANT (client-side search chatbot — see chatbot.js) -->
+<button type="button" id="cbToggle" class="cb-toggle" aria-expanded="false" aria-controls="cbPanel" aria-label="Ask the Retiree Assistant">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="cb-toggle-label">Ask a question</span>
+</button>
+
+<div id="cbPanel" class="cb-panel" role="dialog" aria-label="Retiree Assistant chat">
+  <div class="cb-header">
+    <div>
+      <div class="cb-title">Retiree Assistant</div>
+      <div class="cb-subtitle">Searches Circulars, FAQs, Hospitals &amp; Downloads on this site</div>
+    </div>
+    <button type="button" id="cbClose" class="cb-close" aria-label="Close chat">&times;</button>
+  </div>
+  <div id="cbMessages" class="cb-messages" aria-live="polite"></div>
+  <div id="cbChips" class="cb-chips"></div>
+  <form id="cbForm" class="cb-form">
+    <input type="text" id="cbInput" placeholder="Ask about hearing aid rate, OPD ceiling, hospitals…" autocomplete="off">
+    <button type="submit" class="cb-send" aria-label="Send">&#10148;</button>
+  </form>
+</div>
+
 <script src="assets_data.js"></script>
 <script src="app.js"></script>
+<script src="chatbot.js"></script>
 </body>
 </html>

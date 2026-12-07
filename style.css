@@ -435,3 +435,174 @@ body {
   .hosp-row .hosp-portal { grid-column: 2 / 3; }
   .lab-row { grid-template-columns: 28px 1fr; }
 }
+
+/* ============================================================
+   RETIREE ASSISTANT — floating client-side search chatbot
+   ============================================================ */
+
+.cb-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 28px;
+  padding: 13px 18px 13px 15px;
+  box-shadow: 0 6px 20px rgba(15, 42, 77, 0.35);
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  font-family: inherit;
+}
+.cb-toggle:hover { background: var(--gold); color: var(--navy); }
+.cb-toggle-label { white-space: nowrap; }
+
+.cb-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 86px;
+  z-index: 1000;
+  width: 380px;
+  max-width: 92vw;
+  height: 540px;
+  max-height: 75vh;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 14px 44px rgba(15, 42, 77, 0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(14px) scale(0.98);
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.cb-panel.cb-panel-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.cb-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 13px 14px 13px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+.cb-title { font-size: 14.5px; font-weight: 800; }
+.cb-subtitle { font-size: 11.5px; color: #cfd8e3; margin-top: 2px; line-height: 1.4; }
+.cb-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+.cb-close:hover { color: var(--gold); }
+
+.cb-messages {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  background: var(--bg-soft);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cb-msg { font-size: 13px; line-height: 1.5; max-width: 90%; }
+.cb-msg-user {
+  align-self: flex-end;
+  background: var(--navy);
+  color: #fff;
+  padding: 9px 13px;
+  border-radius: 14px 14px 3px 14px;
+}
+.cb-msg-bot {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 10px 13px;
+  border-radius: 14px 14px 14px 3px;
+  max-width: 94%;
+}
+.cb-msg-bot p { font-size: 13px; line-height: 1.55; }
+
+.cb-result {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 11px;
+  margin-top: 8px;
+  background: var(--bg-soft);
+}
+.cb-result:first-of-type { margin-top: 2px; }
+.cb-result-badge { display: block; margin-bottom: 5px; }
+.cb-result-title { font-weight: 700; color: var(--navy); font-size: 12.5px; line-height: 1.4; }
+.cb-result-snippet { color: var(--muted); font-size: 11.5px; margin: 3px 0 7px 0; line-height: 1.45; }
+.cb-btn { font-size: 11.5px !important; padding: 5px 11px !important; }
+.cb-overflow-note { color: var(--muted); font-size: 11.5px; font-style: italic; margin-top: 8px; }
+
+.cb-chips {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px 0 12px;
+}
+.cb-chip { font-size: 11.5px; padding: 5px 10px; }
+
+.cb-form {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.cb-form input {
+  flex: 1 1 auto;
+  padding: 9px 13px;
+  font-size: 13.5px;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  outline: none;
+  font-family: inherit;
+}
+.cb-form input:focus { border-color: var(--gold); }
+.cb-send {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: var(--navy);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+.cb-send:hover { background: var(--gold); color: var(--navy); }
+
+@media (max-width: 480px) {
+  .cb-toggle-label { display: none; }
+  .cb-toggle { padding: 14px; border-radius: 50%; }
+  .cb-panel {
+    right: 10px;
+    left: 10px;
+    bottom: 78px;
+    width: auto;
+    max-width: none;
+    height: 72vh;
+  }
+}

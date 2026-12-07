@@ -6715,7 +6715,314 @@
     }
   ],
   "aabhaarStart": 799,
-  "faqs": [],
+  "faqs": [
+    {
+      "id": "faq-01",
+      "category": "Preventive Health Check-up Scheme",
+      "question": "How often can a serving employee avail a Preventive Health Check-up?",
+      "answer": "Employees between 25 and 40 years of age can avail the check-up once in 5 years, and those above 40 years once in 3 years. CGM and above level employees can avail it once every year (for self).<div class=\"faq-related\">Source: Preventive Health Check-up Scheme, Doc ID H08-019; Circular 591/2023 dt. 05.12.2023</div>"
+    },
+    {
+      "id": "faq-02",
+      "category": "Preventive Health Check-up Scheme",
+      "question": "Are retired employees, spouses and dependent parents covered under the Preventive Health Check-up Scheme?",
+      "answer": "Yes. Retired employees, their spouse and dependent parents are covered, subject to: reimbursement allowed once a year; the same list of tests as serving employees; expenditure booked/reduced from the retired employee's annual OPD ceiling limit; and the reimbursement rate restricted to the amount finalised for serving employees.<div class=\"faq-related\">Source: Circular 591/2023 dt. 05.12.2023, Annexure-I; Circular dt. 11.01.2019</div>"
+    },
+    {
+      "id": "faq-03",
+      "category": "Preventive Health Check-up Scheme",
+      "question": "Is there a separate check-up plan for retired CGM/GM-and-above level employees?",
+      "answer": "Yes. Plan A (Annexure-II) applies to employees who retired as Chief GM/GM-Functional Head and above, and includes additional consultations such as Cardiologist and General Surgeon. Plan B (Annexure-III) applies to all other retired employees, spouses and dependent parents.<div class=\"faq-related\">Source: Corporate HR Circular No. 429/2018 dt. 10.01.2019</div>"
+    },
+    {
+      "id": "faq-04",
+      "category": "Preventive Health Check-up Scheme",
+      "question": "Is a dependent parent's preventive health check-up reimbursable if they don't live with the retired employee?",
+      "answer": "No. Reimbursement of preventive health check-up expenditure for dependent parents is allowed only if the parents are residing with the retired employee.<div class=\"faq-related\">Source: Corporate HR Circular No. 429/2018 dt. 10.01.2019</div>"
+    },
+    {
+      "id": "faq-05",
+      "category": "Preventive Health Check-up Scheme",
+      "question": "What kind of tests are included in the Preventive Health Check-up?",
+      "answer": "The package covers Blood Profile, Liver and Kidney function tests, Diabetes and Thyroid profile, Heart health tests (Lipid profile, ECG, 2D Echo, TMT, Carotid IMT), Cancer screening (PSA/Pap smear/Mammography as applicable), Ultrasound whole abdomen, X-Ray, PFT/Spirometry, Bone Densitometry, Nutrition profile, and specialist consultations (Internal Medicine, Dietician, Ophthalmologist, Dentist, ENT, Obstetrician &amp; Gynaecologist, Psychological assessment).<div class=\"faq-related\">Source: Preventive Health Check-up Scheme, Annexure-A</div>"
+    },
+    {
+      "id": "faq-06",
+      "category": "Hearing Aid Reimbursement",
+      "question": "What is the reimbursement ceiling for a hearing aid?",
+      "answer": "Serving employees and their dependent family members are eligible for reimbursement up to Rs. 60,000/- or 90% of the cost of the device (inclusive of taxes), whichever is lower, per ear.<div class=\"faq-related\">Source: Circular No. 524/2022 dt. 25.01.2022</div>"
+    },
+    {
+      "id": "faq-07",
+      "category": "Hearing Aid Reimbursement",
+      "question": "How frequently can a hearing aid be reimbursed, and what documentation is needed?",
+      "answer": "Once in five years per ear, based on prescription from an ENT Specialist at an empanelled or government hospital, an audiogram report, recommendation of the Medical Committee, and approval of the Competent Authority.<div class=\"faq-related\">Source: Circular No. 524/2022 dt. 25.01.2022</div>"
+    },
+    {
+      "id": "faq-08",
+      "category": "Hearing Aid Reimbursement",
+      "question": "Is the cost of hearing aid batteries reimbursed, and does the aid count as a company asset?",
+      "answer": "No reimbursement is made for cell/battery costs. After 5 years or on separation of the employee, the hearing aid is written off without any recovery, and it is not treated as a company asset in the employee's name. This provision also applies to retired employees and dependents within their annual OPD ceiling under the PRMB Scheme.<div class=\"faq-related\">Source: Circular No. 524/2022 dt. 25.01.2022</div>"
+    },
+    {
+      "id": "faq-09",
+      "category": "Cataract Surgery – Intra Ocular Lens (IOL)",
+      "question": "What is the current reimbursement ceiling for the lens used in cataract surgery?",
+      "answer": "Effective 26th June 2019, the ceiling for Intra Ocular Lens (IOL) is Rs. 16,500/- per lens for the MICS package and Rs. 11,000/- per lens for the Phaco package, subject to actuals. (This revised the earlier flat ceiling of Rs. 5,000/- per lens.)<div class=\"faq-related\">Source: Circular Ref. CC:HR: Med:2019 dt. 09.07.2019</div>"
+    },
+    {
+      "id": "faq-10",
+      "category": "Cataract Surgery – Intra Ocular Lens (IOL)",
+      "question": "Does the IOL ceiling depend on the type of surgical package used?",
+      "answer": "Yes — the ceiling differs by package type: Rs. 16,500/- for MICS and Rs. 11,000/- for Phaco, each subject to actual expenditure.<div class=\"faq-related\">Source: Circular Ref. CC:HR: Med:2019 dt. 09.07.2019</div>"
+    },
+    {
+      "id": "faq-11",
+      "category": "Cataract Surgery – Intra Ocular Lens (IOL)",
+      "question": "From which clause of the Medical Attendance & Treatment Rules does the IOL reimbursement provision derive?",
+      "answer": "It falls under Clause 2.9, Note 11 (Reimbursement of expenses incurred towards Intra Ocular Lens) of the Medical Attendance and Treatment Rules.<div class=\"faq-related\">Source: Circular Ref. CC:HR:Med:2019 dt. 09.07.2019</div>"
+    },
+    {
+      "id": "faq-12",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "Who bears the maintenance cost of an artificial appliance, and how often can it be re-issued?",
+      "answer": "Maintenance cost is borne by the beneficiary. Appliances are eligible for re-issue on completion of 5 years for adults and 2 years for children, except motorised wheelchairs and tricycles, which are re-issued after 5 years irrespective of age.<div class=\"faq-related\">Source: OM No. S-11011/25/2014/CGHS-(P) dt. 08.07.2014, Annexure-IV</div>"
+    },
+    {
+      "id": "faq-13",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "What are the categories of appliances covered, and where are their rates listed?",
+      "answer": "Three categories are covered: Annexure-I (Prosthetics — artificial limbs, further split into Annexures IA-IE by type/age), Annexure-II (Orthotics — spinal, lower and upper extremity braces, split into IIA-IIC) and Annexure-III (Mobility Aids, e.g. wheelchairs, walkers, tricycles).<div class=\"faq-related\">Source: OM No. S-11011/25/2014/CGHS-(P) dt. 08.07.2014</div>"
+    },
+    {
+      "id": "faq-14",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "Who is eligible for high-end/sophisticated prosthetic appliances?",
+      "answer": "High-end prosthetics are reimbursed only for: (a) Govt. servants/dependents participating in State-level sports activities (duly certified); or (b) military/paramilitary personnel certified by their Medical Board to have sustained an injury or amputation while on field duty. The upper age limit for sophisticated prosthetic appliances is 45 years.<div class=\"faq-related\">Source: OM No. S-11011/25/2014/CGHS-(P) dt. 08.07.2014</div>"
+    },
+    {
+      "id": "faq-15",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "Who can prescribe an artificial appliance for reimbursement purposes?",
+      "answer": "It must be prescribed by a Professor/Senior Specialist/Specialist of equivalent rank in a Government hospital, in the specialty of Physical Medicine &amp; Rehabilitation (PMR) or Orthopaedic Surgery. The prescription must be in generic (not proprietary) name.<div class=\"faq-related\">Source: OM No. S-11011/25/2014/CGHS-(P) dt. 08.07.2014</div>"
+    },
+    {
+      "id": "faq-16",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "Is prior permission required for costlier appliances not listed in the Annexures?",
+      "answer": "Yes. Items costing below Rs. 50,000/- can be purchased with three quotations, with HOD's permission. For items above Rs. 50,000/-, prior permission must be obtained from the Additional Director, CGHS (or the concerned DDG) based on three quotations and Technical Standing Committee approval.<div class=\"faq-related\">Source: OM No. S-11011/25/2014/CGHS-(P) dt. 08.07.2014</div>"
+    },
+    {
+      "id": "faq-17",
+      "category": "Artificial Appliances, Prosthetics, Orthotics & Mobility Aids",
+      "question": "What is the reimbursement for Prescription Glasses/Contact Lenses, and how does the ‘block of 2 years’ work?",
+      "answer": "Rs. 12,000/- per employee (including self &amp; dependents) in a block of 2 financial years, running from FY 2023-24 (so FY2023-24 &amp; FY2024-25 formed the first block, and FY2025-26 &amp; FY2026-27 form the current block). It must be on the recommendation of an ophthalmologist (prescription valid for 2 years), claimed directly in ESS along with GST bills, and is subject to the retired employee's/dependent's annual OPD ceiling limit. No relaxation of this rate is permitted through the Medical Committee. (Separately, eye-sight testing itself - not the cost of the glasses - may be reimbursed once every 3 years on the AMA's recommendation.)<div class=\"faq-related\">Source: Medical Attendance and Treatment Rules (Document ID H08-016, last updated 26.12.2023), Note 8, Sl. No. 7 of the table — Corporate Circular No. 595/2023 dt. 26.12.2023</div>"
+    },
+    {
+      "id": "faq-18",
+      "category": "Ayurveda Treatment",
+      "question": "Is Ayurveda treatment reimbursable under POWERGRID's medical rules?",
+      "answer": "Yes. IPD/day-care Ayurveda treatment is reimbursable, restricted to procedures/treatments mentioned under CGHS Rules and at applicable CGHS rates.<div class=\"faq-related\">Source: Corporate HR Circular No. 647/2025 dt. 20.03.2025</div>"
+    },
+    {
+      "id": "faq-19",
+      "category": "Ayurveda Treatment",
+      "question": "Is there any advisory on choice of hospital for Ayurveda treatment?",
+      "answer": "Yes — employees are advised to obtain IPD/day-care Ayurveda treatment from NABH-accredited hospitals. Hospitals empanelled for Ayurveda treatment are restricted to only CGHS-approved treatments/procedures, at CGHS rates.<div class=\"faq-related\">Source: Corporate HR Circular No. 647/2025 dt. 20.03.2025</div>"
+    },
+    {
+      "id": "faq-20",
+      "category": "Ayurveda Treatment",
+      "question": "What is included in the 'unit cost' of an Ayurvedic therapy for reimbursement purposes?",
+      "answer": "The unit cost of each therapy/intervention is inclusive of materials, medicines, accessories, equipment maintenance, manpower (medical, paramedical, nursing) and diet — but excludes room rent of hospitalisation. Pre- and post-procedure cost is chargeable separately at Rs. 75/- per day.<div class=\"faq-related\">Source: Revised CGHS Rates and Guidelines for Ayurvedic treatment, attached to Circular 647/2025</div>"
+    },
+    {
+      "id": "faq-21",
+      "category": "Ayurveda Treatment",
+      "question": "What is the room rent applicable for Ayurveda IPD treatment?",
+      "answer": "Rs. 1,000/- for General Ward, Rs. 2,000/- for Semi-Private Ward, and Rs. 3,000/- for Private Ward.<div class=\"faq-related\">Source: Room Rent Table, attached to Circular 647/2025</div>"
+    },
+    {
+      "id": "faq-22",
+      "category": "Dental Treatment",
+      "question": "Where can an employee find the approved rates for dental treatment?",
+      "answer": "Approved Dental Rates (e.g., from the empanelled hospital's Annexure D) list rates for each procedure along with its Batra Code, covering procedures from simple restorations to crowns, root canal treatment, dentures, implants and oral surgery.<div class=\"faq-related\">Source: Approved Dental Rates, Annexure D</div>"
+    },
+    {
+      "id": "faq-23",
+      "category": "Dental Treatment",
+      "question": "Are cosmetic dental procedures covered?",
+      "answer": "Cosmetic-only procedures (e.g., certain Porcelain/Ceramic FPDs specifically marked 'Cosmetic') are excluded from standard reimbursement rates as per the approved rate list.<div class=\"faq-related\">Source: Approved Dental Rates, Annexure D</div>"
+    },
+    {
+      "id": "faq-24",
+      "category": "Dental Treatment",
+      "question": "Is Root Canal Treatment reimbursed at a flat rate regardless of tooth type?",
+      "answer": "No — the approved rate differs by tooth type: Root Canal Treatment of an anterior tooth and a posterior tooth are listed at different rates in the approved schedule, reflecting the differing complexity of treatment.<div class=\"faq-related\">Source: Approved Dental Rates, Annexure D</div>"
+    },
+    {
+      "id": "faq-25",
+      "category": "Day-Care Procedures",
+      "question": "What procedures were newly classified as 'day care' (treated as indoor treatment)?",
+      "answer": "Colonoscopy (with/without biopsy), Hysteroscopy/Cystoscopy, Ophthalmic Surgery (intraocular/extraocular), and Post-Organ-Transplant follow-up/examinations required as day-care (for up to 1 year after the transplant date).<div class=\"faq-related\">Source: Corporate HR Circular No. 667/2025 dt. 16.09.2025</div>"
+    },
+    {
+      "id": "faq-26",
+      "category": "Day-Care Procedures",
+      "question": "Does the day-care procedure addition apply to retired employees under PRMB?",
+      "answer": "Yes. The modification is explicitly stated to also apply to beneficiaries under the Post-Retirement Medical Benefit (PRMB) Scheme.<div class=\"faq-related\">Source: Corporate HR Circular No. 667/2025 dt. 16.09.2025</div>"
+    },
+    {
+      "id": "faq-27",
+      "category": "Day-Care Procedures",
+      "question": "How is a day-care procedure claimed at an empanelled vs. non-empanelled hospital?",
+      "answer": "At empanelled hospitals, the treatment/investigation may be availed through an authorisation/hospitalisation letter. At non-empanelled hospitals, it is reimbursed under IPD/hospitalisation.<div class=\"faq-related\">Source: Corporate HR Circular No. 667/2025 dt. 16.09.2025</div>"
+    },
+    {
+      "id": "faq-28",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "Is the cost of vaccination reimbursable for employees and dependents?",
+      "answer": "Yes. Employees (self and dependent family members) are eligible for reimbursement towards the cost of vaccination (within India), up to the MRP of the vaccine plus administration charges, for vaccines listed in the admissible list, subject to prescription by a doctor (minimum MBBS)/vaccination schedule for children/Universal Immunization Programme/Government Directives.<div class=\"faq-related\">Source: Corporate HR Circular No. 543/2022 dt. 22.08.2022, Clause A</div>"
+    },
+    {
+      "id": "faq-29",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "Which vaccines are on the admissible list?",
+      "answer": "23 vaccines are listed, including Diphtheria, Pertusis, Tetanus, Polio, BCG, Mumps, Measles, Rubella, Hepatitis A &amp; B, Hib, Varicella, Influenza, Pneumococcal, Meningococcal, Rotavirus, Zoster, HPV, Rabies, Japanese Encephalitis, Typhoid, Yellow Fever and COVID — and combination vaccines containing any mix of these are also eligible.<div class=\"faq-related\">Source: List of Admissible Vaccination, attached to Circular 543/2022</div>"
+    },
+    {
+      "id": "faq-30",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "Who can prescribe physiotherapy treatment for it to be reimbursable?",
+      "answer": "Reimbursement for physiotherapy is allowed only on prescription of a Specialist/Super Specialist doctor — meaning a medical practitioner with a minimum post-graduate qualification in the modern system of medicine (Allopathy).<div class=\"faq-related\">Source: Corporate HR Circular No. 543/2022 dt. 22.08.2022, Clause B</div>"
+    },
+    {
+      "id": "faq-31",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "How long can medicine be prescribed at one time for a chronic ailment?",
+      "answer": "For chronic ailments such as Diabetes, Hypertension, Asthma, Arthritis, High Cholesterol, Thyroid, heart ailments, Neurological ailments and Cancer-related conditions, medicine may be prescribed for up to 6 months. In other cases, a prescription is valid for only 3 months at a time.<div class=\"faq-related\">Source: Corporate HR Circular No. 543/2022 dt. 22.08.2022, Clause C</div>"
+    },
+    {
+      "id": "faq-32",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "Can Ayurveda and Homeopathy practitioners now be consulted for reimbursable OPD treatment?",
+      "answer": "Yes. The revised rule allows reimbursement for OPD treatment from registered private medical practitioners — including MBBS/BDS practitioners (modern medicine) as well as Ayurveda (minimum BAMS) and Homeopathy (minimum BHMS) practitioners — at their residence, clinic/hospital, or through teleconsultation. The earlier exclusion of Ayurvedic, Unani and Homeopathic practitioners has been deleted.<div class=\"faq-related\">Source: Corporate HR Circular No. 543/2022 dt. 22.08.2022, Clause D</div>"
+    },
+    {
+      "id": "faq-33",
+      "category": "Vaccination, Physiotherapy, Chronic Ailment Medicines & Private Practitioners",
+      "question": "Are trainees eligible for medical benefits during their training period?",
+      "answer": "Yes — trainees engaged under the company's own training scheme are eligible for medical benefits for self only, during their training period.<div class=\"faq-related\">Source: Corporate HR Circular No. 543/2022 dt. 22.08.2022, Clause E</div>"
+    },
+    {
+      "id": "faq-34",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "Up to what age are sons covered as dependents, and on what conditions?",
+      "answer": "Sons are eligible up to 30 years of age, provided they are unmarried, earning below Rs. 30,000/month, and not availing medical benefits elsewhere.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-35",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "Is there an age limit for daughters to remain covered as dependents?",
+      "answer": "No — daughters have no age limit, but must meet the same income criteria (below Rs. 30,000/month) if unmarried.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-36",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "Are divorced or widowed daughters eligible for coverage?",
+      "answer": "Yes, if their total income (including maintenance) does not exceed Rs. 30,000/- per month; a divorce decree must be uploaded as supporting document.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-37",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "Are children with a Benchmark Disability (PwBD) subject to the age limit?",
+      "answer": "No — PwBD children are covered without any age restriction, subject to submission of a valid PwBD certificate.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-38",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "What is the income eligibility criterion for dependent parents?",
+      "answer": "A combined monthly income (of both parents) up to Rs. 50,000/- (excluding pension and interest income) is required for eligibility. However, there is no income limit for parents above 70 years of age.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-39",
+      "category": "PRMB Dependent Coverage & Eligibility",
+      "question": "Until when do PRMB medical benefits remain admissible to dependents?",
+      "answer": "Benefits to dependents are admissible till either the ex-employee or his/her spouse is alive, and cease upon the death of both the ex-employee and the spouse.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-40",
+      "category": "Medical Facilities for Dependents of Deceased Employees",
+      "question": "What medical facility is available to the spouse of an employee who dies while in service?",
+      "answer": "The spouse of a deceased employee is eligible for medical facilities (OPD within the annual ceiling limit, plus IPD) for life, subject to conditions.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018</div>"
+    },
+    {
+      "id": "faq-41",
+      "category": "Medical Facilities for Dependents of Deceased Employees",
+      "question": "How long do dependent parents and children of a deceased employee remain covered?",
+      "answer": "They continue to avail medical facility (OPD within the annual ceiling + IPD) till the notional date of retirement of the deceased employee (had he/she been alive), subject to fulfilment of the usual dependency criteria under the Medical Attendance &amp; Treatment Rules.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018</div>"
+    },
+    {
+      "id": "faq-42",
+      "category": "Medical Facilities for Dependents of Deceased Employees",
+      "question": "In what circumstances does the spouse of a deceased employee lose eligibility for medical facility?",
+      "answer": "The facility is not admissible if the spouse is employed in a Central/State Government/Public Sector Undertaking, or is in receipt of medical facility elsewhere. It also ceases on the spouse's remarriage or on becoming a dependent of a son/daughter.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018</div>"
+    },
+    {
+      "id": "faq-43",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "How does a retired employee update their medical dependents in the ex-employee portal?",
+      "answer": "Log in to the POWER-Setu Portal, go to 'My Medical Dependents', click 'Add New Dependent' if not visible, update the relevant details, upload supporting documents, then download the auto-filled 'Life Certificate Format', sign it, get it attested, and upload it via 'View/Upload New Life Certificate'.<div class=\"faq-related\">Source: Steps to Update Medical Dependents in Ex-Employee Portal, dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-44",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "How often must the PRMB Life Certificate be submitted, and by when?",
+      "answer": "It must be submitted every year, on or after the retired employee's date of birth, in the prescribed format or video mode, on the POWER-Setu Portal.<div class=\"faq-related\">Source: Circular Ref. CC/HR-RC/PRMB/2025 dt. 11.06.2025</div>"
+    },
+    {
+      "id": "faq-45",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "How does a retired employee request an IPD authorisation letter for hospital admission?",
+      "answer": "Login to the POWER-Setu Portal, click 'Request IPD Letter', enter patient and treatment details (admission date can be 7 days before/after the request date), upload the patient's photo (mandatory) and the doctor's prescription, then click 'Submit Authorisation Request'. The letter is sent to the concerned POWERGRID coordinator for approval, and status can be tracked via 'View Previous Authorisation Letter'.<div class=\"faq-related\">Source: Steps for System Generation of IPD Letter, Annexure A</div>"
+    },
+    {
+      "id": "faq-46",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "What happens if the patient's photo is not uploaded when requesting an IPD letter?",
+      "answer": "The authorisation letter will not be generated. The portal displays the message: 'Patient Photo is not uploaded. IPD letter cannot be generated.'<div class=\"faq-related\">Source: Steps for System Generation of IPD Letter, Annexure A</div>"
+    },
+    {
+      "id": "faq-47",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "What is the AABHAAR Scheme, and what is the deadline for the felicitation life certificate?",
+      "answer": "AABHAAR is a scheme to felicitate and reward superannuated employees on achieving age milestones. For the reward under this scheme, the life certificate must be made on or after the date of birth in the milestone year, but not later than 6 months from that birthday — certificates issued after 6 months are not accepted for this purpose.<div class=\"faq-related\">Source: Circular Ref. CC/HR/RC/Aabhaar2025 dt. 22.05.2025</div>"
+    },
+    {
+      "id": "faq-48",
+      "category": "Power Setu Portal, Life Certificate, IPD Letter & AABHAAR",
+      "question": "Within how many days are reimbursement claims typically processed on the portal?",
+      "answer": "As per the POWER-Setu Portal's stated service standard, claims are processed within seven working days from the date of submission.<div class=\"faq-related\">Source: POWER-Setu Portal (Ex-Employee Login) notice</div>"
+    },
+    {
+      "id": "faq-49",
+      "category": "General Rules & Process",
+      "question": "Is robotic surgery reimbursable, and for which conditions?",
+      "answer": "Reimbursement of expenditure towards robotic surgery is allowed in cases of renal and prostate cancer. In all other cases, it can be considered only on a case-to-case basis after review by the Medical Relaxation Committee.<div class=\"faq-related\">Source: Corporate HR Circular No. 429/2018 dt. 10.01.2019, Clause (b)</div>"
+    },
+    {
+      "id": "faq-50",
+      "category": "General Rules & Process",
+      "question": "Are physiotherapy sessions at a non-empanelled hospital/practitioner reimbursed at full private rates?",
+      "answer": "No. Reimbursement is restricted to the rates of Holy Family Hospital, New Delhi, or the claimed amount — whichever is lower — and further restricted based on city classification (100% of Holy Family rates in X-class cities, 80% in Y-class, 60% in Z-class), subject to prescription by a registered orthopaedic practitioner and a maximum treatment period of 2 weeks (extendable only with Medical Relaxation Committee approval).<div class=\"faq-related\">Source: Corporate HR Circular No. 429/2018 dt. 10.01.2019, Clause (a)</div>"
+    },
+    {
+      "id": "faq-51",
+      "category": "General Rules & Process",
+      "question": "Can medical rules be relaxed in genuinely deserving individual cases?",
+      "answer": "Yes — provisions typically empower the Chairman and Managing Director (or, for specific matters, the Medical Relaxation Committee) to make minor relaxations in the rules, keeping in view the principles of Equity, Fairness and the Interest of the Company.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Cl. 3.0; various circulars</div>"
+    }
+  ],
   "otherInfo": [
     {
       "id": "other-01",
@@ -6757,6 +7064,13 @@
       "title": "OPD Reimbursement -- Ceiling & Disallowance Guide",
       "description": "Common reasons OPD medical bills are disallowed or deducted under the Medical Attendance and Treatment Rules, plus retiree-specific observations from the PRMB Trust Rules (Circular Sl No 2) and an Annexure giving the annual OPD ceiling limit by grade at retirement (Workmen/Supervisors/Executives).",
       "file": "OPD_Reimbursement_Ceiling_and_Disallowance_Guide.pdf",
+      "category": "Medical Reimbursement"
+    },
+    {
+      "id": "other-07",
+      "title": "Medical Reimbursement FAQs Booklet (51 FAQs)",
+      "description": "The full FAQ booklet as a printable PDF — 51 questions and answers across 12 topics (Preventive Health Check-up, Hearing Aid, Cataract/IOL, Artificial Appliances, Ayurveda, Dental, Day-Care, Vaccination/Physiotherapy, PRMB Dependent Coverage, Deceased Employee Dependents, Power Setu/Life Certificate/AABHAAR, and General Rules), each answer with its source circular. The same content is also searchable directly on the FAQs tab.",
+      "file": "POWERGRID_Medical_FAQs.pdf",
       "category": "Medical Reimbursement"
     }
   ]
