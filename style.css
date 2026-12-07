@@ -553,6 +553,26 @@ body {
 .cb-result-snippet { color: var(--muted); font-size: 11.5px; margin: 3px 0 7px 0; line-height: 1.45; }
 .cb-btn { font-size: 11.5px !important; padding: 5px 11px !important; }
 .cb-overflow-note { color: var(--muted); font-size: 11.5px; font-style: italic; margin-top: 8px; }
+.cb-answer-text { color: var(--text); font-size: 12.5px; line-height: 1.55; margin: 5px 0 9px 0; }
+.cb-answer-text .faq-related { margin-top: 6px; font-size: 11px; }
+.cb-related-line {
+  color: var(--muted);
+  font-size: 11.5px;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+.cb-inline-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-size: 11.5px;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.cb-inline-link:hover { color: var(--gold); }
 
 .cb-chips {
   flex: 0 0 auto;

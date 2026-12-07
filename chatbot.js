@@ -84,7 +84,8 @@
         type: "faq",
         title: f.question,
         snippet: truncate(stripHtml(f.answer), 180),
-        rawQuery: f.question
+        rawQuery: f.question,
+        fullAnswerHtml: f.answer
       });
     });
   }
@@ -277,46 +278,13 @@
     return scored;
   }
 
-  var TYPE_CAPS = { circular: 4, download: 4, faq: 4, page: 3, hospital: 4, lab: 3 };
-  var TYPE_ORDER = ["circular", "download", "faq", "page", "hospital", "lab"];
-  var TYPE_LABELS = {
-    circular: "Circulars Index",
-    hospital: "Hospitals & Labs",
-    lab: "Hospitals & Labs",
-    faq: "FAQs",
-    download: "Other Useful Information / Downloads",
-    page: "site"
-  };
-
-  var OVERALL_CAP = 10;
-
-  // Walk the list in true relevance order (it's already sorted by score) and
-  // greedily take each doc as long as its type hasn't hit its own display
-  // cap yet. This is deliberately NOT "fill circulars' quota first, then
-  // downloads', then..." — doing it type-by-type let a handful of weak,
-  // barely-relevant matches of an earlier type in TYPE_ORDER crowd out
-  // strongly-relevant matches of a later type (e.g. a generic circular that
-  // just happens to mention "hospitals" outranking actual hospital listings
-  // for a "hospitals in <city>" query, purely because of bucket order).
-  function selectResults(scored) {
-    var capUsed = {};
-    var picked = [];
-    var overflow = {};
-
-    scored.forEach(function (x) {
-      var t = x.doc.type;
-      var cap = TYPE_CAPS[t] || 3;
-      capUsed[t] = capUsed[t] || 0;
-      if (picked.length >= OVERALL_CAP || capUsed[t] >= cap) {
-        overflow[t] = (overflow[t] || 0) + 1;
-        return;
-      }
-      picked.push(x);
-      capUsed[t]++;
-    });
-
-    return { picked: picked, overflow: overflow };
-  }
+  // How many "also relevant" links to offer alongside the one main answer,
+  // and how close to the top score something has to be to count as
+  // genuinely relevant rather than a weak, tangential match worth leaving
+  // out entirely. `scored` is already sorted high-to-low, so the loop that
+  // builds this list can stop at the first doc that falls below the ratio.
+  var MAX_RELATED = 3;
+  var RELATED_SCORE_RATIO = 0.55;
 
   /* ------------------------------------------------------------------ */
   /* 3. Rendering                                                        */
@@ -375,6 +343,46 @@
     );
   }
 
+  // The ONE main answer shown for a query. For an FAQ this inlines the full
+  // answer text right in the chat (that's the whole point of asking a
+  // question — get the answer, not a link to go find it); every other type
+  // falls back to the same compact card used elsewhere, with its one
+  // direct action (download / open tab).
+  function topAnswerHtml(doc) {
+    if (doc.type === "faq") {
+      return (
+        '<div class="cb-result">' +
+        '<div class="cb-result-title">' + escapeHtml(doc.title) + "</div>" +
+        '<div class="cb-answer-text">' + doc.fullAnswerHtml + "</div>" +
+        '<button type="button" class="btn-view cb-btn cb-action" data-tab="faqs" data-input="faqSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">Open in FAQs</button>' +
+        "</div>"
+      );
+    }
+    return cardHtml(doc);
+  }
+
+  // A compact, plain-text alternative to a full card — used for the handful
+  // of "also relevant" matches so a reply never turns into a stack of boxes.
+  function relatedLinkHtml(doc) {
+    if (doc.type === "circular" || doc.type === "download") {
+      return '<a class="cb-inline-link" href="' + escapeHtml(doc.file) + '" target="_blank" rel="noopener">' +
+        escapeHtml(doc.title) + "</a>";
+    }
+    if (doc.type === "faq") {
+      return '<button type="button" class="cb-inline-link cb-action" data-tab="faqs" data-input="faqSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">' + escapeHtml(doc.title) + "</button>";
+    }
+    if (doc.type === "hospital" || doc.type === "lab") {
+      var group = doc.type === "hospital" ? "hospitals" : "labs";
+      return '<button type="button" class="cb-inline-link cb-action" data-tab="hospitals" data-group="' + group +
+        '" data-input="hospSearch" data-query="' +
+        escapeHtml(doc.rawQuery || doc.title) + '">' + escapeHtml(doc.title) + "</button>";
+    }
+    return '<button type="button" class="cb-inline-link cb-action" data-tab="' + escapeHtml(doc.tab) + '">' +
+      escapeHtml(doc.title) + "</button>";
+  }
+
   var GREETING_RE = /^(hi|hello|hey|hiya|good\s*(morning|afternoon|evening)|namaste|greetings)[!.\s]*$/i;
 
   var SUGGESTIONS = [
@@ -413,15 +421,37 @@
     );
   }
 
-  function overflowNoteHtml(overflow) {
-    var parts = [];
-    TYPE_ORDER.forEach(function (t) {
-      if (!overflow[t]) return;
-      var label = TYPE_LABELS[t] || t;
-      parts.push("+" + overflow[t] + " more in " + escapeHtml(label));
-    });
-    if (parts.length === 0) return "";
-    return '<div class="cb-overflow-note">' + parts.join(" · ") + "</div>";
+  // Builds the whole reply: ONE main answer, up to MAX_RELATED compact
+  // "also relevant" links (only for matches genuinely close to the top
+  // score — nothing weak gets padded in just to fill space), and a single
+  // plain-count note for whatever's left over. This replaces an earlier
+  // version that rendered every type's top few matches as full cards,
+  // which in practice looked like a wall of menus instead of an answer.
+  function answerHtml(scored, query) {
+    var top = scored[0].doc;
+    var topScore = scored[0].score;
+
+    var html = topAnswerHtml(top);
+
+    var related = [];
+    for (var i = 1; i < scored.length && related.length < MAX_RELATED; i++) {
+      if (scored[i].score < topScore * RELATED_SCORE_RATIO) break; // sorted, so the rest are weaker still
+      related.push(scored[i].doc);
+    }
+
+    if (related.length > 0) {
+      html += '<div class="cb-related-line">Also relevant: ' +
+        related.map(relatedLinkHtml).join(" &middot; ") +
+        "</div>";
+    }
+
+    var remaining = scored.length - 1 - related.length;
+    if (remaining > 0) {
+      html += '<div class="cb-overflow-note">+' + remaining + " more result" + (remaining === 1 ? "" : "s") +
+        " — try narrowing your question for a more specific answer.</div>";
+    }
+
+    return html;
   }
 
   function handleQuery(query) {
@@ -439,11 +469,7 @@
       return;
     }
 
-    var sel = selectResults(scored);
-    var html = '<p style="margin:0 0 8px 0;">Here’s what I found for <strong>' + escapeHtml(query) + "</strong>:</p>";
-    html += sel.picked.map(function (x) { return cardHtml(x.doc); }).join("");
-    html += overflowNoteHtml(sel.overflow);
-    addBotHtml(html);
+    addBotHtml(answerHtml(scored, query));
   }
 
   /* ------------------------------------------------------------------ */
