@@ -406,6 +406,13 @@
 
   var messagesEl, panelEl, toggleEl, formEl, inputEl, chipsEl;
   var opened = false;
+  // Whether the suggestion chips have already been offered once this visit.
+  // They're a "here's what you can ask" hint for a brand-new user — useful
+  // the very first time the widget is opened, but showing that same row of
+  // buttons again every single time the panel is reopened reads as a menu
+  // popping up on top of the question box, so once it's been shown it stays
+  // gone for the rest of this page load.
+  var chipsOfferedOnce = false;
 
   function scrollMessagesToBottom() {
     messagesEl.scrollTop = messagesEl.scrollHeight;
@@ -678,7 +685,10 @@
     if (!opened) {
       opened = true;
       addBotHtml(welcomeHtml());
-      renderChips();
+      if (!chipsOfferedOnce) {
+        chipsOfferedOnce = true;
+        renderChips();
+      }
     }
     setTimeout(function () { inputEl.focus(); }, 50);
   }
@@ -688,11 +698,13 @@
     toggleEl.setAttribute("aria-expanded", "false");
     // Closing the widget ends that session: wipe the conversation and any
     // unsent draft so the next time it's opened it's a fresh start (welcome
-    // message + suggestion chips) instead of the whole earlier chat still
-    // sitting there.
+    // message) instead of the whole earlier chat still sitting there. The
+    // suggestion chips are deliberately NOT re-added on reopen (see
+    // chipsOfferedOnce above) — clear them here too so they don't linger.
     messagesEl.innerHTML = "";
     inputEl.value = "";
     opened = false;
+    chipsEl.innerHTML = "";
   }
 
   function togglePanel() {
