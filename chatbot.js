@@ -686,6 +686,13 @@
   function closePanel() {
     panelEl.classList.remove("cb-panel-open");
     toggleEl.setAttribute("aria-expanded", "false");
+    // Closing the widget ends that session: wipe the conversation and any
+    // unsent draft so the next time it's opened it's a fresh start (welcome
+    // message + suggestion chips) instead of the whole earlier chat still
+    // sitting there.
+    messagesEl.innerHTML = "";
+    inputEl.value = "";
+    opened = false;
   }
 
   function togglePanel() {
