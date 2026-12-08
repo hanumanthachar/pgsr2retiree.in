@@ -494,11 +494,12 @@ body {
   color: #fff;
   padding: 13px 14px 13px 16px;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 10px;
   flex: 0 0 auto;
 }
+.cb-header > div { flex: 1 1 auto; min-width: 0; }
 .cb-title { font-size: 14.5px; font-weight: 800; }
 .cb-subtitle { font-size: 11.5px; color: #cfd8e3; margin-top: 2px; line-height: 1.4; }
 .cb-close {
@@ -509,8 +510,29 @@ body {
   line-height: 1;
   cursor: pointer;
   padding: 0 2px;
+  flex: 0 0 auto;
 }
 .cb-close:hover { color: var(--gold); }
+
+/* ---------- the little owl mascot ---------- */
+.cb-owl { flex: 0 0 auto; animation: cb-owl-bob 2.4s ease-in-out infinite; transform-origin: center; }
+.cb-owl-static { animation: none; }
+.cb-owl-eye, .cb-owl-pupil {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cb-owl-blink 4.5s ease-in-out infinite;
+}
+@keyframes cb-owl-bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-3px) rotate(-4deg); }
+}
+@keyframes cb-owl-blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cb-owl, .cb-owl-eye, .cb-owl-pupil { animation: none; }
+}
 
 .cb-messages {
   flex: 1 1 auto;
