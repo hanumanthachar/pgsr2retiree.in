@@ -49,7 +49,12 @@
 
   function addDoc(doc) {
     doc._titleNorm = " " + String(doc.title || "").toLowerCase() + " ";
-    doc._bodyNorm = " " + String(doc.snippet || "").toLowerCase() + " ";
+    // Most doc types search on exactly what's shown (doc.snippet). A few
+    // (rate-card items) need extra words indexed for matching — e.g. the
+    // source card's name — without cluttering the visible snippet, so they
+    // set doc.searchText instead and that's what gets indexed here.
+    var bodyForSearch = doc.searchText !== undefined ? doc.searchText : doc.snippet;
+    doc._bodyNorm = " " + String(bodyForSearch || "").toLowerCase() + " ";
     INDEX.push(doc);
   }
 
@@ -105,6 +110,38 @@
         title: "Dr. Lal PathLabs – " + l.city,
         snippet: l.addr,
         rawQuery: l.city
+      });
+    });
+  }
+
+  // Rate-card line items (e.g. Batra Hospital's approved dental rates):
+  // one doc per procedure, so a specific question ("rate for root canal
+  // anterior tooth") can surface the actual figure instead of just a link
+  // to the source PDF. searchText folds in the card's own title (and a
+  // few generic words like "rate"/"rates"/"cost"/"charges") so a query
+  // that also names the hospital/scheme still matches — without putting
+  // that boilerplate into the visible snippet.
+  function buildRateDocs() {
+    (DATA.rateCards || []).forEach(function (card) {
+      (card.items || []).forEach(function (it) {
+        var snippetParts = [it.rate];
+        if (it.code) snippetParts.push("Code: " + it.code);
+        if (it.remarks) snippetParts.push(it.remarks);
+        addDoc({
+          type: "rate",
+          title: it.name,
+          snippet: snippetParts.join(" · "),
+          searchText: [
+            card.title, "rate rates cost cost of charges charge price fees fee amount",
+            it.name, it.remarks || ""
+          ].join(" "),
+          file: card.sourceFile,
+          rate: it.rate,
+          code: it.code,
+          remarks: it.remarks,
+          cardTitle: card.title,
+          effectiveFrom: card.effectiveFrom
+        });
       });
     });
   }
@@ -185,6 +222,7 @@
     buildOtherInfoDocs();
     buildFaqDocs();
     buildHospitalDocs();
+    buildRateDocs();
     buildStaticDownloadDocs();
     scrapeStaticPageDocs();
   }
@@ -198,7 +236,9 @@
     and: 1, or: 1, what: 1, whats: 1, how: 1, do: 1, does: 1, did: 1, i: 1,
     my: 1, me: 1, can: 1, please: 1, you: 1, about: 1, under: 1, which: 1,
     where: 1, when: 1, there: 1, this: 1, that: 1, with: 1, any: 1, all: 1,
-    am: 1, be: 1, it: 1, its: 1, was: 1, were: 1
+    am: 1, be: 1, it: 1, its: 1, was: 1, were: 1,
+    as: 1, per: 1, much: 1, kindly: 1, tell: 1, know: 1, want: 1, would: 1,
+    will: 1, let: 1, at: 1
   };
 
   function tokenize(q) {
@@ -306,6 +346,32 @@
     return matched;
   }
 
+  // A query naming a specific procedure ("root canal treatment anterior
+  // tooth", optionally plus "batra hospital dental rates") should surface
+  // that exact rate, not the source circular's cover page — even though
+  // the circular's title ("Approved Dental Rates of Batra Hospital, New
+  // Delhi") also matches every one of those generic words and can
+  // otherwise out-score the specific line item by a point or two (the
+  // same failure mode fixed above for hospital/lab directory browsing).
+  // So, as with findDirectoryMatches, every query token must match a rate
+  // doc (title or its folded-in search text) before that doc counts — but
+  // unlike directory mode this only takes over when it's genuinely
+  // narrowed things down to a handful of items, not when a very generic
+  // word (just "rate" on its own) trivially matches all of them.
+  function findRateMatches(query) {
+    var qTokens = tokenize(query);
+    if (qTokens.length === 0) return [];
+    var qRegexes = qTokens.map(tokenRegex);
+    var fullQueryNorm = " " + query.toLowerCase().trim() + " ";
+    var matched = INDEX.filter(function (d) {
+      if (d.type !== "rate") return false;
+      return qRegexes.every(function (re) { return re.test(d._titleNorm) || re.test(d._bodyNorm); });
+    });
+    return matched
+      .map(function (d) { return { doc: d, score: scoreDoc(d, qRegexes, fullQueryNorm) }; })
+      .sort(function (a, b) { return b.score - a.score; });
+  }
+
   // Which single query word to hand to the Hospitals & Labs tab's own
   // search box for the "see the full list" action — the word that shows up
   // in these matched docs' NAMES most consistently (e.g. "manipal", not
@@ -378,6 +444,9 @@
         escapeHtml(doc.rawQuery || doc.title) + '">Open in Hospitals &amp; Labs</button>';
     } else if (doc.type === "page") {
       action = '<button type="button" class="btn-view cb-btn cb-action" data-tab="' + escapeHtml(doc.tab) + '">Open tab</button>';
+    } else if (doc.type === "rate") {
+      action = '<a class="btn-view cb-btn" href="' + escapeHtml(doc.file) +
+        '" target="_blank" rel="noopener">View official rate list (PDF)</a>';
     }
     var badge = doc.badgeColor
       ? '<span class="circ-type-badge cb-result-badge" style="background:' + doc.badgeColor + '">' + escapeHtml(doc.badgeText || "") + "</span>"
@@ -407,6 +476,20 @@
         "</div>"
       );
     }
+    if (doc.type === "rate") {
+      return (
+        '<div class="cb-result">' +
+        '<div class="cb-result-title">' + escapeHtml(doc.title) + "</div>" +
+        '<div class="cb-rate-amount">' + escapeHtml(doc.rate) + "</div>" +
+        (doc.code ? '<div class="cb-rate-meta">Batra Code: ' + escapeHtml(doc.code) + "</div>" : "") +
+        (doc.remarks ? '<div class="cb-rate-meta">' + escapeHtml(doc.remarks) + "</div>" : "") +
+        '<div class="cb-rate-source">As per ' + escapeHtml(doc.cardTitle || "") +
+        (doc.effectiveFrom ? " — effective " + escapeHtml(doc.effectiveFrom) : "") + "</div>" +
+        '<a class="btn-view cb-btn" href="' + escapeHtml(doc.file) +
+        '" target="_blank" rel="noopener">View official rate list (PDF)</a>' +
+        "</div>"
+      );
+    }
     return cardHtml(doc);
   }
 
@@ -427,6 +510,10 @@
         '" data-input="hospSearch" data-query="' +
         escapeHtml(doc.rawQuery || doc.title) + '">' + escapeHtml(doc.title) + "</button>";
     }
+    if (doc.type === "rate") {
+      return '<a class="cb-inline-link" href="' + escapeHtml(doc.file) + '" target="_blank" rel="noopener">' +
+        escapeHtml(doc.title) + " (" + escapeHtml(doc.rate) + ")</a>";
+    }
     return '<button type="button" class="cb-inline-link cb-action" data-tab="' + escapeHtml(doc.tab) + '">' +
       escapeHtml(doc.title) + "</button>";
   }
@@ -441,7 +528,8 @@
     "Hospitals in Bangalore",
     "Dependent coverage",
     "Preventive health checkup",
-    "Tax slabs FY 2026-27"
+    "Tax slabs FY 2026-27",
+    "Root canal treatment rate (Batra Hospital)"
   ];
 
   function renderChips() {
@@ -538,6 +626,13 @@
     var dirMatches = findDirectoryMatches(query);
     if (dirMatches.length >= 2) {
       addBotHtml(directoryAnswerHtml(query, dirMatches));
+      return;
+    }
+
+    var rateMatches = findRateMatches(query);
+    var totalRateDocs = INDEX.filter(function (d) { return d.type === "rate"; }).length;
+    if (rateMatches.length >= 1 && rateMatches.length < totalRateDocs) {
+      addBotHtml(answerHtml(rateMatches, query));
       return;
     }
 

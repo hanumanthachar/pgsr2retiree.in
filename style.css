@@ -596,6 +596,16 @@ body {
 }
 .cb-inline-link:hover { color: var(--gold); }
 
+.cb-rate-amount {
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 800;
+  margin: 6px 0 4px 0;
+  line-height: 1.3;
+}
+.cb-rate-meta { color: var(--text); font-size: 11.5px; margin: 1px 0; line-height: 1.4; }
+.cb-rate-source { color: var(--muted); font-size: 11px; font-style: italic; margin: 6px 0 9px 0; }
+
 .cb-directory-list { list-style: none; margin: 0 0 9px 0; padding: 0; }
 .cb-directory-list li {
   padding: 7px 0;
