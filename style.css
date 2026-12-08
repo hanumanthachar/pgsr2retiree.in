@@ -574,6 +574,15 @@ body {
 }
 .cb-inline-link:hover { color: var(--gold); }
 
+.cb-directory-list { list-style: none; margin: 0 0 9px 0; padding: 0; }
+.cb-directory-list li {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+.cb-directory-list li:last-child { border-bottom: none; }
+.cb-directory-name { font-weight: 700; color: var(--navy); font-size: 12.5px; }
+.cb-directory-addr { color: var(--muted); font-size: 11.5px; margin-top: 2px; line-height: 1.4; }
+
 .cb-chips {
   flex: 0 0 auto;
   display: flex;

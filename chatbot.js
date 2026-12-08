@@ -278,6 +278,54 @@
     return scored;
   }
 
+  // A query naming a hospital/lab brand or a city ("manipal hospitals
+  // bangalore", "dr lal labs kolkata") is asking to browse the directory,
+  // not asking a question. The generic single-answer scoring above can't
+  // tell those apart from a circular whose title happens to string the
+  // same words together (a real circular is literally titled "...
+  // Empanelment of Manipal Hospitals, Bangalore", which out-scores every
+  // individual Manipal hospital entry on its own). So directory intent is
+  // detected separately and takes over first: every query token (no OR,
+  // no synonym expansion — this wants precision, not recall) must appear
+  // in a hospital/lab doc's name or address for it to count, and two or
+  // more such doc enables directory mode.
+  function findDirectoryMatches(query) {
+    var qTokens = tokenize(query);
+    if (qTokens.length === 0) return [];
+    var qRegexes = qTokens.map(tokenRegex);
+    var matched = INDEX.filter(function (d) {
+      if (d.type !== "hospital" && d.type !== "lab") return false;
+      return qRegexes.every(function (re) { return re.test(d._titleNorm) || re.test(d._bodyNorm); });
+    });
+    function titleHitCount(d) {
+      return qRegexes.reduce(function (n, re) { return n + (re.test(d._titleNorm) ? 1 : 0); }, 0);
+    }
+    matched.sort(function (a, b) {
+      return titleHitCount(b) - titleHitCount(a) || a.title.localeCompare(b.title);
+    });
+    return matched;
+  }
+
+  // Which single query word to hand to the Hospitals & Labs tab's own
+  // search box for the "see the full list" action — the word that shows up
+  // in these matched docs' NAMES most consistently (e.g. "manipal", not
+  // "bangalore" or "hospitals") makes the best standalone search term,
+  // since that tab's search box does a plain whole-string match rather
+  // than this file's per-word scoring.
+  function pickBrandToken(qTokens, docs) {
+    var best = null, bestFrac = -1;
+    qTokens.forEach(function (t) {
+      var re = tokenRegex(t);
+      var hits = docs.filter(function (d) { return re.test(d._titleNorm); }).length;
+      var frac = docs.length ? hits / docs.length : 0;
+      if (frac > bestFrac || (frac === bestFrac && best && t.length > best.length)) {
+        bestFrac = frac;
+        best = t;
+      }
+    });
+    return best;
+  }
+
   // How many "also relevant" links to offer alongside the one main answer,
   // and how close to the top score something has to be to count as
   // genuinely relevant rather than a weak, tangential match worth leaving
@@ -421,6 +469,30 @@
     );
   }
 
+  var DIRECTORY_SHOW_CAP = 8;
+
+  function directoryAnswerHtml(query, docs) {
+    var shown = docs.slice(0, DIRECTORY_SHOW_CAP);
+    var html = '<p style="margin:0 0 8px 0;">Found <strong>' + docs.length + "</strong> matching " +
+      (docs.length === 1 ? "entry" : "entries") + " in Hospitals &amp; Labs:</p>";
+    html += '<ul class="cb-directory-list">' +
+      shown.map(function (d) {
+        return "<li><div class=\"cb-directory-name\">" + escapeHtml(d.title) + "</div>" +
+          '<div class="cb-directory-addr">' + escapeHtml(d.snippet) + "</div></li>";
+      }).join("") +
+      "</ul>";
+    if (docs.length > DIRECTORY_SHOW_CAP) {
+      html += '<div class="cb-overflow-note">+' + (docs.length - DIRECTORY_SHOW_CAP) +
+        " more — open the full, filterable list below.</div>";
+    }
+    var allLabs = docs.every(function (d) { return d.type === "lab"; });
+    var brandToken = pickBrandToken(tokenize(query), docs) || query;
+    html += '<button type="button" class="btn-view cb-btn cb-action" data-tab="hospitals" data-group="' +
+      (allLabs ? "labs" : "hospitals") + '" data-input="hospSearch" data-query="' + escapeHtml(brandToken) +
+      '">Open in Hospitals &amp; Labs</button>';
+    return html;
+  }
+
   // Builds the whole reply: ONE main answer, up to MAX_RELATED compact
   // "also relevant" links (only for matches genuinely close to the top
   // score — nothing weak gets padded in just to fill space), and a single
@@ -460,6 +532,12 @@
 
     if (GREETING_RE.test(query.trim())) {
       addBotHtml(welcomeHtml());
+      return;
+    }
+
+    var dirMatches = findDirectoryMatches(query);
+    if (dirMatches.length >= 2) {
+      addBotHtml(directoryAnswerHtml(query, dirMatches));
       return;
     }
 
