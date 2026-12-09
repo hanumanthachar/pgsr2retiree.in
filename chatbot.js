@@ -179,10 +179,28 @@
       {
         title: "OPD Ceiling Limits w.e.f 01-01-2017 (PDF)",
         snippet: "Annual OPD ceiling amount by grade (Executives, Supervisors, Workmen) — the maximum of each level's pay scale, as referenced from the Preventive Health Check-up, Hearing Aid and Deceased-Employee-Dependent FAQs.",
+        // A separate "Other Useful Information" entry (OPD Reimbursement —
+        // Ceiling & Disallowance Guide) also talks about "the annual OPD
+        // ceiling limit by grade" in its own description, and because that
+        // phrase runs on with a space ("limit by"), it was winning the
+        // generic scorer's exact-phrase bonus over this doc's own title
+        // ("...Limits w.e.f...", no space after "limit") for the plain
+        // query "OPD ceiling limit(s)" — even though that other guide's PDF
+        // isn't actually uploaded yet. This searchText spells out both the
+        // singular and plural phrasing with a trailing space so this doc
+        // gets that same bonus and wins instead.
+        searchText: "opd ceiling limit opd ceiling limits annual opd ceiling limit by grade " +
+          "ceiling amount executives supervisors workmen pay scale w.e.f 01-01-2017",
+        // Tie-breaker only (scoreDoc only ever adds this on top of an
+        // already-positive score) — this doc is a verified, actually-
+        // uploaded PDF, so on an exact score tie against another doc it
+        // should still come first, not just come first by luck of array
+        // order.
+        score0: 3,
         file: "OPD_Ceiling_Limits_01-01-2017.pdf"
       }
     ].forEach(function (d) {
-      addDoc({ type: "download", title: d.title, snippet: d.snippet, file: d.file });
+      addDoc({ type: "download", title: d.title, snippet: d.snippet, searchText: d.searchText, score0: d.score0, file: d.file });
     });
   }
 
