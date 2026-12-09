@@ -175,6 +175,11 @@
         title: "Preface (PDF)",
         snippet: "Background and purpose of this Compendium, how it's organised, and acknowledgements.",
         file: "preface.pdf"
+      },
+      {
+        title: "OPD Ceiling Limits w.e.f 01-01-2017 (PDF)",
+        snippet: "Annual OPD ceiling amount by grade (Executives, Supervisors, Workmen) — the maximum of each level's pay scale, as referenced from the Preventive Health Check-up, Hearing Aid and Deceased-Employee-Dependent FAQs.",
+        file: "OPD_Ceiling_Limits_01-01-2017.pdf"
       }
     ].forEach(function (d) {
       addDoc({ type: "download", title: d.title, snippet: d.snippet, file: d.file });
@@ -189,6 +194,7 @@
     var tabTitles = {
       aabhaar: "AABHAAR Scheme",
       crossref: "Cross-Reference Notes",
+      opdceiling: "OPD Ceiling Limits w.e.f 01-01-2017",
       downloads: "Downloads",
       about: "Preface / About / Disclaimer"
     };

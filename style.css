@@ -419,6 +419,26 @@ body {
 .dl-title { font-weight: 700; color: var(--navy); margin-bottom: 2px; }
 .dl-desc { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
 
+.ceiling-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 22px 0;
+  font-size: 13.5px;
+}
+.ceiling-table th, .ceiling-table td {
+  border: 1px solid var(--border);
+  padding: 7px 10px;
+  text-align: center;
+}
+.ceiling-table th {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+}
+.ceiling-table td.desig { text-align: left; }
+.ceiling-table tbody tr:nth-child(even) { background: var(--bg-soft); }
+.ceiling-table .ceil-amt { font-weight: 700; color: var(--navy); }
+
 .site-footer {
   text-align: center;
   font-size: 11px;

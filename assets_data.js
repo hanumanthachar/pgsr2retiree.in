@@ -6726,7 +6726,7 @@ const COMPENDIUM_DATA = {
       "id": "faq-02",
       "category": "Preventive Health Check-up Scheme",
       "question": "Are retired employees, spouses and dependent parents covered under the Preventive Health Check-up Scheme?",
-      "answer": "Yes. Retired employees, their spouse and dependent parents are covered, subject to: reimbursement allowed once a year; the same list of tests as serving employees; expenditure booked/reduced from the retired employee's annual OPD ceiling limit; and the reimbursement rate restricted to the amount finalised for serving employees.<div class=\"faq-related\">Source: Circular 591/2023 dt. 05.12.2023, Annexure-I; Circular dt. 11.01.2019</div>"
+      "answer": "Yes. Retired employees, their spouse and dependent parents are covered, subject to: reimbursement allowed once a year; the same list of tests as serving employees; expenditure booked/reduced from the retired employee's annual OPD ceiling limit; and the reimbursement rate restricted to the amount finalised for serving employees.<div class=\"faq-related\">Source: Circular 591/2023 dt. 05.12.2023, Annexure-I; Circular dt. 11.01.2019 &middot; See grade-wise <a href=\"javascript:void(0)\" onclick=\"document.querySelector('.tab-btn[data-tab=opdceiling]').click()\">OPD Ceiling Limits (w.e.f 01-01-2017)</a></div>"
     },
     {
       "id": "faq-03",
@@ -6762,7 +6762,7 @@ const COMPENDIUM_DATA = {
       "id": "faq-08",
       "category": "Hearing Aid Reimbursement",
       "question": "Is the cost of hearing aid batteries reimbursed, and does the aid count as a company asset?",
-      "answer": "No reimbursement is made for cell/battery costs. After 5 years or on separation of the employee, the hearing aid is written off without any recovery, and it is not treated as a company asset in the employee's name. This provision also applies to retired employees and dependents within their annual OPD ceiling under the PRMB Scheme.<div class=\"faq-related\">Source: Circular No. 524/2022 dt. 25.01.2022</div>"
+      "answer": "No reimbursement is made for cell/battery costs. After 5 years or on separation of the employee, the hearing aid is written off without any recovery, and it is not treated as a company asset in the employee's name. This provision also applies to retired employees and dependents within their annual OPD ceiling under the PRMB Scheme.<div class=\"faq-related\">Source: Circular No. 524/2022 dt. 25.01.2022 &middot; See grade-wise <a href=\"javascript:void(0)\" onclick=\"document.querySelector('.tab-btn[data-tab=opdceiling]').click()\">OPD Ceiling Limits (w.e.f 01-01-2017)</a></div>"
     },
     {
       "id": "faq-09",
@@ -6954,13 +6954,13 @@ const COMPENDIUM_DATA = {
       "id": "faq-40",
       "category": "Medical Facilities for Dependents of Deceased Employees",
       "question": "What medical facility is available to the spouse of an employee who dies while in service?",
-      "answer": "The spouse of a deceased employee is eligible for medical facilities (OPD within the annual ceiling limit, plus IPD) for life, subject to conditions.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018</div>"
+      "answer": "The spouse of a deceased employee is eligible for medical facilities (OPD within the annual ceiling limit, plus IPD) for life, subject to conditions.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018 &middot; See grade-wise <a href=\"javascript:void(0)\" onclick=\"document.querySelector('.tab-btn[data-tab=opdceiling]').click()\">OPD Ceiling Limits (w.e.f 01-01-2017)</a></div>"
     },
     {
       "id": "faq-41",
       "category": "Medical Facilities for Dependents of Deceased Employees",
       "question": "How long do dependent parents and children of a deceased employee remain covered?",
-      "answer": "They continue to avail medical facility (OPD within the annual ceiling + IPD) till the notional date of retirement of the deceased employee (had he/she been alive), subject to fulfilment of the usual dependency criteria under the Medical Attendance &amp; Treatment Rules.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018</div>"
+      "answer": "They continue to avail medical facility (OPD within the annual ceiling + IPD) till the notional date of retirement of the deceased employee (had he/she been alive), subject to fulfilment of the usual dependency criteria under the Medical Attendance &amp; Treatment Rules.<div class=\"faq-related\">Source: Scheme for Medical Facilities to Dependents of Deceased Employees, Doc ID H08-018 &middot; See grade-wise <a href=\"javascript:void(0)\" onclick=\"document.querySelector('.tab-btn[data-tab=opdceiling]').click()\">OPD Ceiling Limits (w.e.f 01-01-2017)</a></div>"
     },
     {
       "id": "faq-42",
