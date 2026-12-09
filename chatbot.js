@@ -327,14 +327,43 @@
   // individual Manipal hospital entry on its own). So directory intent is
   // detected separately and takes over first: every query token (no OR,
   // no synonym expansion — this wants precision, not recall) must appear
-  // in a hospital/lab doc's name or address for it to count, and two or
-  // more such doc enables directory mode.
+  // in a hospital/lab doc's name or address for it to count, and one or
+  // more such match enables directory mode — even a single precisely
+  // matched entry (e.g. a town with only one empanelled hospital) must
+  // still win over the generic scorer, since a plural "hospitals" in some
+  // other city's name/group-label ("...Hospitals & Health City", "(22
+  // Hospitals)") can otherwise tie or beat that one real match on score.
+  // Generic category words ("hospital(s)", "lab(s)", "centre(s)"...) add no
+  // selectivity here — every doc this function looks at already IS a
+  // hospital or lab, by the type filter below — so requiring them to
+  // literally appear in that doc's own text only breaks things: a single-
+  // hospital town is labelled "(1 Hospital)", singular, and Dr. Lal
+  // PathLabs' own entries never contain the standalone word "lab"/"labs"
+  // at all (its group label says "Centres", and "labs" doesn't word-
+  // boundary-match inside the compound "PathLabs"). So these are dropped
+  // from the precision match entirely, leaving only the words that
+  // actually narrow down a brand or place (e.g. "manipal", "koppal").
+  var DIRECTORY_GENERIC_WORDS = {
+    hospital: 1, hospitals: 1, lab: 1, labs: 1, laboratory: 1, laboratories: 1,
+    centre: 1, centres: 1, center: 1, centers: 1, pathlab: 1, pathlabs: 1
+  };
+
   function findDirectoryMatches(query) {
-    var qTokens = tokenize(query);
+    var rawTokens = tokenize(query);
+    // The generic word itself still carries one bit of real meaning — which
+    // kind of place the retiree is after — even though it can't be matched
+    // against doc text (see above). So "hospitals" / "labs" narrow the
+    // TYPE filter directly instead, rather than being thrown away outright.
+    var mentionsHospital = rawTokens.indexOf("hospital") !== -1 || rawTokens.indexOf("hospitals") !== -1;
+    var mentionsLab = ["lab", "labs", "laboratory", "laboratories", "pathlab", "pathlabs",
+      "centre", "centres", "center", "centers"].some(function (w) { return rawTokens.indexOf(w) !== -1; });
+    var qTokens = rawTokens.filter(function (t) { return !DIRECTORY_GENERIC_WORDS[t]; });
     if (qTokens.length === 0) return [];
     var qRegexes = qTokens.map(tokenRegex);
     var matched = INDEX.filter(function (d) {
       if (d.type !== "hospital" && d.type !== "lab") return false;
+      if (mentionsHospital && !mentionsLab && d.type !== "hospital") return false;
+      if (mentionsLab && !mentionsHospital && d.type !== "lab") return false;
       return qRegexes.every(function (re) { return re.test(d._titleNorm) || re.test(d._bodyNorm); });
     });
     function titleHitCount(d) {
@@ -631,7 +660,7 @@
     }
 
     var dirMatches = findDirectoryMatches(query);
-    if (dirMatches.length >= 2) {
+    if (dirMatches.length >= 1) {
       addBotHtml(directoryAnswerHtml(query, dirMatches));
       return;
     }
